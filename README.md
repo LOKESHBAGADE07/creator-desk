@@ -118,6 +118,13 @@ Brand Ki File: automatic production and publication after machine checks. Orbit 
 Status comes from native publication receipts. A proposed cloud slot is not a confirmed platform schedule. Report refreshes happen after workflows and every 6 hours.
 
 
+## Format samples
+
+Demonstrations are separate from the confirmed publishing queue.
+
+- [Brand Ki File: motion and Hindi pacing sample](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/format-samples-2026-11-04) — 1080p landscape · 50 seconds. Demonstration only. New renderer deployed for future unrendered Brand episodes. Existing schedules preserved.
+- [Inception: original Hindi ending analysis](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/format-samples-2026-11-04) — 1080p portrait · 51 seconds. Sample only; not publicly posted or scheduled. Original diagrams and narration. Contains spoilers.
+
 ## Pilot archive · Brand Ki File
 
 **Kodak ne digital camera banaya. Phir business kyun gira?**
