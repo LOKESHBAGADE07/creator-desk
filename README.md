@@ -94,3 +94,14 @@ YouTube ads eligibility generally requires 1,000 subscribers plus 4,000 qualifie
 ## Schedule details
 
 The source files under `data/` contain the latest receipts-derived snapshots. Publishing credentials stay in their original private repos. The dashboard reporting keys can write only this queue repository and cannot publish to Facebook or YouTube.
+
+
+## Pilot review · Brand Ki File
+
+**Kodak ne digital camera banaya. Phir business kyun gira?**
+
+Pilot ready for your review. Synthetic Hindi narration, licensed illustrative footage and original data graphics.
+
+[Watch / download pilot files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/kodak-pilot-v1)
+
+Film: 257s. Vertical cut: 36s. Destination: not connected. Publication: not scheduled.

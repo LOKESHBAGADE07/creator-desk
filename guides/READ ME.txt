@@ -1,0 +1,42 @@
+CREATOR DESK — APNA POORA QUEUE
+
+Bookmark this private page while signed in to LOKESHBAGADE07 on GitHub:
+https://github.com/LOKESHBAGADE07/creator-desk
+
+Is page par milega
+- Kaunsa video, kis channel/Page par, kis date aur time ko.
+- Published video ka link, ready video ki review files.
+- Meta mein confirmed schedule vs cloud upload ka target time.
+- Sirf script-ready episodes, editorial review mein drafts, aur publisher failures.
+- Har channel ka last refresh time. Saare times IST hain.
+
+Cloud publisher ke run ke baad, queue changes par aur har 6 ghante report refresh hoti hai.
+Page browser mein refresh karna. Laptop off ho sakta hai. GitHub cron delay kar sakta hai.
+Purana timestamp dikh raha ho toh publisher/Sync Creator Desk runs check karo.
+
+Abhi connected
+Orbit Desk -> YouTube only.
+Ghar Ka Cut -> Facebook only.
+Orbit Desk ke Facebook companion files ready hain, lekin Facebook destination connected nahi hai.
+Brand Ki File -> business documentary pilot under review; naya channel/Page abhi connected nahi.
+
+Important difference
+Meta scheduled = Meta ne video receive karke exact future time confirm kiya hai.
+Cloud slot = job us waqt start hogi; render/upload/processing ke baad video public hoga.
+Script ready = video render abhi nahi hua. Render at slot ya preview workflow se hoga.
+Published = publication receipt mili. Green job alone views/publication ka proof nahi hai.
+
+Views, subscribers, retention, watch hours aur earnings ke liye
+YouTube Studio: https://studio.youtube.com/
+Meta Business Suite: https://business.facebook.com/latest/home
+Sahi channel/Page select karo. Dashboard abhi live analytics fetch nahi karta.
+
+Current scheduled targets
+05 Nov 2026, 19:00: Ghar Ka Cut, five-minute meeting, Meta scheduled.
+07 Nov 2026, 18:30: Orbit Desk DART, approved cloud upload start.
+07 Nov 2026, 19:00: Ghar Ka Cut, ice-cream box, Meta scheduled.
+10 Nov 2026, 18:00: Orbit Desk weekly Short, cloud research/render/upload start.
+21 Nov 2026, 18:30: Orbit Desk Vikram, approved cloud upload start.
+
+Ghar Ka Cut has 12 authored scripts including the public pilot. Later generated drafts need review.
+Meta Page data access may need renewal around 02 Feb 2027, 00:41 IST, or earlier if revoked.
