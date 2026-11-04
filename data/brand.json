@@ -1,0 +1,195 @@
+{
+  "key": "brand",
+  "channel": "Brand Ki File",
+  "platform": "YouTube + Facebook",
+  "public": "https://www.youtube.com/@BrandKiFileHindi",
+  "repo": "LOKESHBAGADE07/brand-ki-file",
+  "updated": "2026-11-04T09:48:19.518398+05:30",
+  "cadence": "Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.",
+  "warnings": [
+    "Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.",
+    "Facebook Page: https://www.facebook.com/profile.php?id=61596424252057",
+    "Future topics are proposed slots until rendered. The source bank rotates through distinct angles; exhausted or unavailable sources stop that episode and appear in workflow failures.",
+    "Gemini uses a free-tier project; quota, GitHub runner allowances and platform restrictions can delay production."
+  ],
+  "runs": [
+    {
+      "name": "Brand Ki File production",
+      "status": "in_progress",
+      "conclusion": null,
+      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/41772379006",
+      "created_at": "2026-11-04T04:18:15Z"
+    },
+    {
+      "name": "Brand Ki File publishing",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/41771633460",
+      "created_at": "2026-11-04T04:11:00Z"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Kodak ne digital camera banaya. Phir business kyun gira?",
+      "format": "YouTube Film",
+      "when": "2026-11-06T19:30:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://youtu.be/f-Gl3d1wFBY",
+      "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-001",
+      "note": "Native confirmed time"
+    },
+    {
+      "title": "Kodak ne digital camera banaya. Phir business kyun gira?",
+      "format": "Facebook Reel",
+      "when": "2026-11-06T20:00:00+05:30",
+      "status": "Facebook scheduled",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-001",
+      "note": "Native confirmed time"
+    },
+    {
+      "title": "Kodak ne digital camera banaya. Phir business kyun gira?",
+      "format": "YouTube Short",
+      "when": "2026-11-08T19:30:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://youtu.be/G_eeRLwkl2Y",
+      "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-001",
+      "note": "Native confirmed time"
+    },
+    {
+      "title": "IKEA · automatic documentary slot",
+      "format": "YouTube Film",
+      "when": "2026-11-13T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "IKEA · automatic documentary slot",
+      "format": "Facebook Reel",
+      "when": "2026-11-13T20:00:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "IKEA · automatic documentary slot",
+      "format": "YouTube Short",
+      "when": "2026-11-15T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "Costco · automatic documentary slot",
+      "format": "YouTube Film",
+      "when": "2026-11-20T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "Costco · automatic documentary slot",
+      "format": "Facebook Reel",
+      "when": "2026-11-20T20:00:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "Costco · automatic documentary slot",
+      "format": "YouTube Short",
+      "when": "2026-11-22T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "Nintendo · automatic documentary slot",
+      "format": "YouTube Film",
+      "when": "2026-11-27T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "Nintendo · automatic documentary slot",
+      "format": "Facebook Reel",
+      "when": "2026-11-27T20:00:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "Nintendo · automatic documentary slot",
+      "format": "YouTube Short",
+      "when": "2026-11-29T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "LEGO · automatic documentary slot",
+      "format": "YouTube Film",
+      "when": "2026-12-04T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "LEGO · automatic documentary slot",
+      "format": "Facebook Reel",
+      "when": "2026-12-04T20:00:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "LEGO · automatic documentary slot",
+      "format": "YouTube Short",
+      "when": "2026-12-06T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "IKEA · automatic documentary slot",
+      "format": "YouTube Film",
+      "when": "2026-12-11T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "IKEA · automatic documentary slot",
+      "format": "Facebook Reel",
+      "when": "2026-12-11T20:00:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    },
+    {
+      "title": "IKEA · automatic documentary slot",
+      "format": "YouTube Short",
+      "when": "2026-12-13T19:30:00+05:30",
+      "status": "Automatic research + render pending",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; content is not yet uploaded"
+    }
+  ]
+}

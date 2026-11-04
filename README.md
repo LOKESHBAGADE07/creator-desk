@@ -8,6 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 04 Nov 2026, 09:48 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 04 Nov 2026, 08:52 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 04 Nov 2026, 08:52 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
@@ -16,17 +17,50 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
 | 05 Nov 2026, 19:00 | Ghar Ka Cut | Meeting jo sirf paanch minute ki thi | Meta scheduled |
+| 06 Nov 2026, 19:30 | Brand Ki File | Kodak ne digital camera banaya. Phir business kyun gira? | YouTube scheduled |
+| 06 Nov 2026, 20:00 | Brand Ki File | Kodak ne digital camera banaya. Phir business kyun gira? | Facebook scheduled |
 | 07 Nov 2026, 18:30 | Orbit Desk | NASA ne asteroid ko dhakka diya. Dharti se kaise pata chala? / DART in Hindi | Approved · cloud upload pending |
 | 07 Nov 2026, 19:00 | Ghar Ka Cut | Ghar ka asli password: dabba | Meta scheduled |
+| 08 Nov 2026, 19:30 | Brand Ki File | Kodak ne digital camera banaya. Phir business kyun gira? | YouTube scheduled |
 | 10 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-10 | Automatic research + render at slot |
 | 10 Nov 2026, 19:00 | Ghar Ka Cut | Mute ka asli matlab | Script ready · render at slot |
 | 12 Nov 2026, 19:00 | Ghar Ka Cut | Family photo mein ek aadmi kam | Script ready · render at slot |
+| 13 Nov 2026, 19:30 | Brand Ki File | IKEA · automatic documentary slot | Automatic research + render pending |
+| 13 Nov 2026, 20:00 | Brand Ki File | IKEA · automatic documentary slot | Automatic research + render pending |
 | 14 Nov 2026, 19:00 | Ghar Ka Cut | Attachment abhi bhej raha hoon | Script ready · render at slot |
-| 17 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-17 | Automatic research + render at slot |
-| 17 Nov 2026, 19:00 | Ghar Ka Cut | Shopping list ko bhi shopping chahiye | Script ready · render at slot |
-| 19 Nov 2026, 19:00 | Ghar Ka Cut | Print ek baar hi dabaya tha | Script ready · render at slot |
-| 21 Nov 2026, 18:30 | Orbit Desk | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Approved · cloud upload pending |
-| 21 Nov 2026, 19:00 | Ghar Ka Cut | Alarm kisliye lagaya tha | Script ready · render at slot |
+
+## Brand Ki File · YouTube + Facebook
+
+Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
+
+- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/41772379006) — in_progress / pending · 04 Nov 2026, 09:48
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/41771633460) — completed / success · 04 Nov 2026, 09:41
+
+| Video | Format | Target time (IST) | State | Open |
+|---|---|---|---|---|
+| Kodak ne digital camera banaya. Phir business kyun gira? | YouTube Film | 06 Nov 2026, 19:30 | YouTube scheduled | [Watch](https://youtu.be/f-Gl3d1wFBY) |
+| Kodak ne digital camera banaya. Phir business kyun gira? | Facebook Reel | 06 Nov 2026, 20:00 | Facebook scheduled | [Review files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-001) |
+| Kodak ne digital camera banaya. Phir business kyun gira? | YouTube Short | 08 Nov 2026, 19:30 | YouTube scheduled | [Watch](https://youtu.be/G_eeRLwkl2Y) |
+| IKEA · automatic documentary slot | YouTube Film | 13 Nov 2026, 19:30 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | Facebook Reel | 13 Nov 2026, 20:00 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | YouTube Short | 15 Nov 2026, 19:30 | Automatic research + render pending | — |
+| Costco · automatic documentary slot | YouTube Film | 20 Nov 2026, 19:30 | Automatic research + render pending | — |
+| Costco · automatic documentary slot | Facebook Reel | 20 Nov 2026, 20:00 | Automatic research + render pending | — |
+| Costco · automatic documentary slot | YouTube Short | 22 Nov 2026, 19:30 | Automatic research + render pending | — |
+| Nintendo · automatic documentary slot | YouTube Film | 27 Nov 2026, 19:30 | Automatic research + render pending | — |
+| Nintendo · automatic documentary slot | Facebook Reel | 27 Nov 2026, 20:00 | Automatic research + render pending | — |
+| Nintendo · automatic documentary slot | YouTube Short | 29 Nov 2026, 19:30 | Automatic research + render pending | — |
+| LEGO · automatic documentary slot | YouTube Film | 04 Dec 2026, 19:30 | Automatic research + render pending | — |
+| LEGO · automatic documentary slot | Facebook Reel | 04 Dec 2026, 20:00 | Automatic research + render pending | — |
+| LEGO · automatic documentary slot | YouTube Short | 06 Dec 2026, 19:30 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | YouTube Film | 11 Dec 2026, 19:30 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | Facebook Reel | 11 Dec 2026, 20:00 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | YouTube Short | 13 Dec 2026, 19:30 | Automatic research + render pending | — |
+
+- Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.
+- Facebook Page: https://www.facebook.com/profile.php?id=61596424252057
+- Future topics are proposed slots until rendered. The source bank rotates through distinct angles; exhausted or unavailable sources stop that episode and appear in workflow failures.
+- Gemini uses a free-tier project; quota, GitHub runner allowances and platform restrictions can delay production.
 
 ## Ghar Ka Cut · Facebook
 
@@ -75,25 +109,13 @@ Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films currently dat
 - YouTube Studio will show cloud films after upload starts. These are not native YouTube scheduled uploads.
 - Facebook versions are files only until a destination is connected.
 
-## Next channel · Business documentaries (pilot development)
+## Controls and performance
 
-**Working brand: Brand Ki File.** Hindi stories about business decisions, using licensed footage, documents and original analysis. No YouTube channel / Facebook Page has been connected or scheduled yet.
+Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
 
-- Pilot: Kodak invented digital photography. Why was the business still in trouble?
-- Next candidates: Nokia’s platform problem; Costco membership economics; IKEA’s flat-pack business; Netflix’s DVD-to-streaming transition. Each needs its own evidence and footage rights.
-- Pilot review comes before publication. Keep this brand separate from Orbit Desk science and Ghar Ka Cut comedy.
+[YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
-## What to measure
-
-[YouTube Studio](https://studio.youtube.com/) → Analytics / Earn. [Meta Business Suite](https://business.facebook.com/latest/home) → Content / Insights / Monetization. Choose the right channel or Page first.
-
-This dashboard tracks production and queue receipts. It does not invent live views, subscribers, watch hours or monetization eligibility. Review 48-hour and 7-day reach, retention, returning viewers and subscribers gained.
-
-YouTube ads eligibility generally requires 1,000 subscribers plus 4,000 qualified public long-form hours in 12 months, or 10 million qualified Shorts views in 90 days, followed by review. Short-feed watch time does not count towards the 4,000 hours. [Official rules](https://support.google.com/youtube/answer/72851). Facebook Content Monetization is invite-only at this check. No niche guarantees views or acceptance.
-
-## Schedule details
-
-The source files under `data/` contain the latest receipts-derived snapshots. Publishing credentials stay in their original private repos. The dashboard reporting keys can write only this queue repository and cannot publish to Facebook or YouTube.
+Status comes from native publication receipts. A proposed cloud slot is not a confirmed platform schedule. Report refreshes happen after workflows and every 6 hours.
 
 
 ## Pilot review · Brand Ki File
@@ -104,4 +126,4 @@ Pilot ready for your review. Synthetic Hindi narration, licensed illustrative fo
 
 [Watch / download pilot files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/kodak-pilot-v1)
 
-Film: 257s. Vertical cut: 36s. Destination: not connected. Publication: not scheduled.
+Film: 257s. Vertical cut: 36s. See Brand Ki File queue above for native schedules.
