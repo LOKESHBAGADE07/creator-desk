@@ -9,7 +9,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 04 Nov 2026, 08:41 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 04 Nov 2026, 08:41 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 04 Nov 2026, 08:48 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -66,7 +66,7 @@ Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films currently dat
 | DART vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Review files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v2) |
 | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Long film | 21 Nov 2026, 18:30 | Approved · cloud upload pending | [Review files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v2) |
 | VIKRAM vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Review files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v2) |
-| Weekly space Short · 2026-11-03 | Short | 03 Nov 2026, 18:00 | Published | [Watch](https://youtu.be/BCJtwS0ICoc) |
+| Weekly space Short · 2026-11-03 | Short | 03 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/BCJtwS0ICoc) |
 | JPL asteroid weekly edition · 2026-11-10 | Short | 10 Nov 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-11-17 | Short | 17 Nov 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-11-24 | Short | 24 Nov 2026, 18:00 | Automatic research + render at slot | — |
