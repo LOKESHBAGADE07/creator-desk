@@ -9,7 +9,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 04 Nov 2026, 09:49 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 04 Nov 2026, 08:52 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 04 Nov 2026, 09:49 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 04 Nov 2026, 08:52 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -122,8 +122,8 @@ Status comes from native publication receipts. A proposed cloud slot is not a co
 
 **Kodak ne digital camera banaya. Phir business kyun gira?**
 
-Pilot ready for your review. Synthetic Hindi narration, licensed illustrative footage and original data graphics.
+Approved by user. Exact Kodak film and Reel are natively scheduled on Brand Ki File. Future Brand episodes automatically pass machine checks and publish without human approval.
 
-[Watch / download pilot files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/kodak-pilot-v1)
+[Watch / download pilot files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-001)
 
 Film: 257s. Vertical cut: 36s. See Brand Ki File queue above for native schedules.
