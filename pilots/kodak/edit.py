@@ -10,7 +10,7 @@ sys.path.insert(0,str(ROOT.parent/'orbit-cloud'))
 from film_voice import soundtrack,FPS
 from longfilm import verify_cut
 OUT=BASE/'outputs/Brand-Ki-File/Kodak';OUT.mkdir(parents=True,exist_ok=True)
-ART=ROOT/'edit-v2';ART.mkdir(exist_ok=True)
+ART=ROOT/'edit-v3';ART.mkdir(exist_ok=True)
 FF=imageio_ffmpeg.get_ffmpeg_exe()
 FONT=ROOT.parent/'orbit-cloud/longform/fonts/Devanagari.ttf'
 shutil.copyfile(FONT,ART/'Devanagari.ttf')
@@ -132,7 +132,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     clip=s.get('clips',['lens','darkroom','phone'])[(n+si)%len(s.get('clips',['lens','darkroom','phone']))]
     path=ROOT/'assets'/f'{clip}.mp4'
     inputs=['-stream_loop','-1','-i',str(path),'-loop','1','-i',str(ov)]
-    filt=f'[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps=24,eq=contrast=1.04:saturation=0.88[v];[v][1:v]overlay=0:0:shortest=1[out]'
+    crop=f'crop={w}:{h}:(iw-ow)*0.12:(ih-oh)/2' if vertical and clip=='phone' else f'crop={w}:{h}'
+    filt=f'[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,{crop},setsar=1,fps=24,eq=contrast=1.04:saturation=0.88[v];[v][1:v]overlay=0:0:shortest=1[out]'
     edl.append(dict(section=si,clip=clip,duration=segdur,purpose='Illustrative footage'))
    else:
     art=tmp/f'{idx:03}-card.png';graphic(s,w,h,n).save(art)
