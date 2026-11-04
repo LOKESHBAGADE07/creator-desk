@@ -4,7 +4,7 @@
   "platform": "YouTube + Facebook",
   "public": "https://www.youtube.com/@BrandKiFileHindi",
   "repo": "LOKESHBAGADE07/brand-ki-file",
-  "updated": "2026-11-04T10:27:09.548852+05:30",
+  "updated": "2026-11-04T10:28:32.564548+05:30",
   "cadence": "Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.",
   "warnings": [
     "Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.",
@@ -15,8 +15,8 @@
   "runs": [
     {
       "name": "Brand Ki File publishing",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/41776241295",
       "created_at": "2026-11-04T04:57:02Z"
     },
@@ -60,28 +60,28 @@
       "title": "IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya?",
       "format": "YouTube Film",
       "when": "2026-11-13T19:30:00+05:30",
-      "status": "Rendered · scheduling pending",
-      "url": null,
+      "status": "YouTube scheduled",
+      "url": "https://youtu.be/vCI8TunIYKg",
       "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-002",
-      "note": "Cloud target; content is not yet uploaded"
+      "note": "Native confirmed time"
     },
     {
       "title": "IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya?",
       "format": "Facebook Reel",
       "when": "2026-11-13T20:00:00+05:30",
-      "status": "Rendered · scheduling pending",
+      "status": "Facebook scheduled",
       "url": null,
       "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-002",
-      "note": "Cloud target; content is not yet uploaded"
+      "note": "Native confirmed time"
     },
     {
       "title": "IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya?",
       "format": "YouTube Short",
       "when": "2026-11-15T19:30:00+05:30",
-      "status": "Rendered · scheduling pending",
-      "url": null,
+      "status": "YouTube scheduled",
+      "url": "https://youtu.be/kkpw7LcMrTw",
       "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-002",
-      "note": "Cloud target; content is not yet uploaded"
+      "note": "Native confirmed time"
     },
     {
       "title": "Costco · automatic documentary slot",
