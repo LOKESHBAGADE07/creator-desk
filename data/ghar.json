@@ -1,0 +1,141 @@
+{
+  "key": "ghar",
+  "channel": "Ghar Ka Cut",
+  "platform": "Facebook",
+  "public": "https://www.facebook.com/profile.php?id=61596157083305",
+  "repo": "LOKESHBAGADE07/ghar-ka-cut",
+  "updated": "2026-11-04T08:39:34.056978+05:30",
+  "cadence": "Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.",
+  "warnings": [
+    "Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.",
+    "Business documentaries are not connected to this comedy Page."
+  ],
+  "runs": [
+    {
+      "name": "Ghar Ka Cut Reels",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/41762416709",
+      "created_at": "2026-11-04T02:41:48Z"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Wi-Fi ka password kya hai, Maa?",
+      "format": "Reel",
+      "when": null,
+      "status": "Published",
+      "url": "https://www.facebook.com/reel/1479839800724243",
+      "media": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-001",
+      "note": "Pilot"
+    },
+    {
+      "title": "Meeting jo sirf paanch minute ki thi",
+      "format": "Reel",
+      "when": "2026-11-05T19:00:00+05:30",
+      "status": "Meta scheduled",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-002",
+      "note": "Exact native Meta time"
+    },
+    {
+      "title": "Ghar ka asli password: dabba",
+      "format": "Reel",
+      "when": "2026-11-07T19:00:00+05:30",
+      "status": "Meta scheduled",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-003",
+      "note": "Exact native Meta time"
+    },
+    {
+      "title": "Mute ka asli matlab",
+      "format": "Reel",
+      "when": "2026-11-10T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Family photo mein ek aadmi kam",
+      "format": "Reel",
+      "when": "2026-11-12T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Attachment abhi bhej raha hoon",
+      "format": "Reel",
+      "when": "2026-11-14T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Shopping list ko bhi shopping chahiye",
+      "format": "Reel",
+      "when": "2026-11-17T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Print ek baar hi dabaya tha",
+      "format": "Reel",
+      "when": "2026-11-19T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Alarm kisliye lagaya tha",
+      "format": "Reel",
+      "when": "2026-11-21T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Office ki kursi ka promotion",
+      "format": "Reel",
+      "when": "2026-11-24T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Kapdon ka remote control",
+      "format": "Reel",
+      "when": "2026-11-26T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Camera on ka naya tareeka",
+      "format": "Reel",
+      "when": "2026-11-28T19:00:00+05:30",
+      "status": "Script ready · render at slot",
+      "url": null,
+      "media": null,
+      "note": "Cloud target; rendering/retries can delay it"
+    },
+    {
+      "title": "Episode 13 onwards",
+      "format": "Reels",
+      "when": null,
+      "status": "Editorial review required",
+      "url": null,
+      "media": null,
+      "note": "Generated drafts cannot publish without an approved exact cut. Old episode-007/008 test drafts are excluded."
+    }
+  ]
+}

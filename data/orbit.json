@@ -1,0 +1,112 @@
+{
+  "key": "orbit",
+  "channel": "Orbit Desk",
+  "platform": "YouTube",
+  "public": "https://www.youtube.com/@OrbitDeskHindi",
+  "repo": "LOKESHBAGADE07/orbit-desk-studio",
+  "updated": "2026-11-04T08:39:31.696029+05:30",
+  "cadence": "Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films currently dated 7 and 21 November.",
+  "warnings": [
+    "YouTube Studio will show cloud films after upload starts. These are not native YouTube scheduled uploads.",
+    "Facebook versions are files only until a destination is connected."
+  ],
+  "runs": [
+    {
+      "name": "Orbit Desk weekly Short",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/41719818498",
+      "created_at": "2026-11-03T21:13:25Z"
+    },
+    {
+      "name": "Orbit Desk long films",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/41670401251",
+      "created_at": "2026-11-03T16:04:30Z"
+    }
+  ],
+  "rows": [
+    {
+      "title": "NASA ne asteroid ko dhakka diya. Dharti se kaise pata chala? | DART in Hindi",
+      "format": "Long film",
+      "when": "2026-11-07T18:30:00+05:30",
+      "status": "Approved · cloud upload pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v2",
+      "note": "Upload begins at the cloud slot; YouTube processing can delay public availability."
+    },
+    {
+      "title": "DART vertical companion",
+      "format": "Facebook-ready cut",
+      "when": null,
+      "status": "Rendered · destination not connected",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v2",
+      "note": "File exists in private release. No Facebook publication is scheduled."
+    },
+    {
+      "title": "Vikram ko kaise pata tha ki woh sideways phisal raha hai? | Chandrayaan-3",
+      "format": "Long film",
+      "when": "2026-11-21T18:30:00+05:30",
+      "status": "Approved · cloud upload pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v2",
+      "note": "Upload begins at the cloud slot; YouTube processing can delay public availability."
+    },
+    {
+      "title": "VIKRAM vertical companion",
+      "format": "Facebook-ready cut",
+      "when": null,
+      "status": "Rendered · destination not connected",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v2",
+      "note": "File exists in private release. No Facebook publication is scheduled."
+    },
+    {
+      "title": "Weekly space Short · 2026-11-03",
+      "format": "Short",
+      "when": "2026-11-03T18:00:00+05:30",
+      "status": "Published",
+      "url": "https://youtu.be/BCJtwS0ICoc",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "JPL asteroid weekly edition · 2026-11-10",
+      "format": "Short",
+      "when": "2026-11-10T18:00:00+05:30",
+      "status": "Automatic research + render at slot",
+      "url": null,
+      "media": null,
+      "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
+    },
+    {
+      "title": "JPL asteroid weekly edition · 2026-11-17",
+      "format": "Short",
+      "when": "2026-11-17T18:00:00+05:30",
+      "status": "Automatic research + render at slot",
+      "url": null,
+      "media": null,
+      "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
+    },
+    {
+      "title": "JPL asteroid weekly edition · 2026-11-24",
+      "format": "Short",
+      "when": "2026-11-24T18:00:00+05:30",
+      "status": "Automatic research + render at slot",
+      "url": null,
+      "media": null,
+      "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
+    },
+    {
+      "title": "JPL asteroid weekly edition · 2026-12-01",
+      "format": "Short",
+      "when": "2026-12-01T18:00:00+05:30",
+      "status": "Automatic research + render at slot",
+      "url": null,
+      "media": null,
+      "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
+    }
+  ]
+}
