@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-06T00:28:18.654177+05:30",
+  "updated": "2026-11-06T00:29:34.631095+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films are staged ahead on YouTube; queue check daily, with weekend publication confirmation.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -12,18 +12,18 @@
   ],
   "runs": [
     {
+      "name": "Orbit Desk long films",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42089369676",
+      "created_at": "2026-11-05T18:58:22Z"
+    },
+    {
       "name": "Orbit Desk weekly Short",
       "status": "completed",
       "conclusion": "success",
       "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/41902368156",
       "created_at": "2026-11-04T20:00:14Z"
-    },
-    {
-      "name": "Orbit Desk long films",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/41670401251",
-      "created_at": "2026-11-03T16:04:30Z"
     }
   ],
   "rows": [
@@ -31,10 +31,10 @@
       "title": "NASA ne asteroid ko dhakka diya. Dharti se kaise pata chala? | DART in Hindi",
       "format": "Long film",
       "when": "2026-11-07T18:30:00+05:30",
-      "status": "Approved · cloud upload pending",
-      "url": null,
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=kKNPQ9ZxkI4",
       "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v2",
-      "note": "Pending cloud upload; no native schedule confirmed yet."
+      "note": "Exact native YouTube time; uploaded and processed"
     },
     {
       "title": "DART vertical companion",
