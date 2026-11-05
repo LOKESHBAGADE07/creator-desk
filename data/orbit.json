@@ -4,10 +4,10 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-05T12:15:16.816103+05:30",
-  "cadence": "Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films currently dated 7 and 21 November.",
+  "updated": "2026-11-06T00:28:18.654177+05:30",
+  "cadence": "Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films are staged ahead on YouTube; queue check daily, with weekend publication confirmation.",
   "warnings": [
-    "YouTube Studio will show cloud films after upload starts. These are not native YouTube scheduled uploads.",
+    "Only rows marked YouTube scheduled have a confirmed platform publication time.",
     "Facebook versions are files only until a destination is connected."
   ],
   "runs": [
@@ -34,7 +34,7 @@
       "status": "Approved · cloud upload pending",
       "url": null,
       "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v2",
-      "note": "Upload begins at the cloud slot; YouTube processing can delay public availability."
+      "note": "Pending cloud upload; no native schedule confirmed yet."
     },
     {
       "title": "DART vertical companion",
@@ -52,7 +52,7 @@
       "status": "Approved · cloud upload pending",
       "url": null,
       "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v2",
-      "note": "Upload begins at the cloud slot; YouTube processing can delay public availability."
+      "note": "Pending cloud upload; no native schedule confirmed yet."
     },
     {
       "title": "VIKRAM vertical companion",
