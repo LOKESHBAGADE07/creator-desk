@@ -9,14 +9,14 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 05 Nov 2026, 18:04 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 05 Nov 2026, 12:15 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 06 Nov 2026, 00:23 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 05 Nov 2026, 12:15 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 05 Nov 2026, 19:00 | Ghar Ka Cut | Meeting jo sirf paanch minute ki thi | Meta scheduled |
+| 05 Nov 2026, 19:00 | Ghar Ka Cut | Meeting jo sirf paanch minute ki thi | Awaiting publication confirmation |
 | 06 Nov 2026, 19:30 | Brand Ki File | Kodak ne digital camera banaya. Phir business kyun gira? | YouTube scheduled |
 | 06 Nov 2026, 20:00 | Brand Ki File | Kodak ne digital camera banaya. Phir business kyun gira? | Facebook scheduled |
 | 07 Nov 2026, 18:30 | Orbit Desk | NASA ne asteroid ko dhakka diya. Dharti se kaise pata chala? / DART in Hindi | Approved · cloud upload pending |
@@ -67,12 +67,12 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 
 Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
-- [Ghar Ka Cut Reels](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/41762416709) — completed / success · 04 Nov 2026, 08:11
+- [Ghar Ka Cut Reels](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/42088610194) — completed / failure · 06 Nov 2026, 00:23
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
 | Wi-Fi ka password kya hai, Maa? | Reel | Not scheduled | Published | [Watch](https://www.facebook.com/reel/1479839800724243) |
-| Meeting jo sirf paanch minute ki thi | Reel | 05 Nov 2026, 19:00 | Meta scheduled | [Open files](https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-002) |
+| Meeting jo sirf paanch minute ki thi | Reel | 05 Nov 2026, 19:00 | Awaiting publication confirmation | [Open files](https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-002) |
 | Ghar ka asli password: dabba | Reel | 07 Nov 2026, 19:00 | Meta scheduled | [Open files](https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-003) |
 | Mute ka asli matlab | Reel | 10 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Family photo mein ek aadmi kam | Reel | 12 Nov 2026, 19:00 | Script ready · render at slot | — |
