@@ -123,6 +123,7 @@ Status comes from native publication receipts. A proposed cloud slot is not a co
 
 Demonstrations are separate from the confirmed publishing queue.
 
+- [Orbit Desk: full DART documentary editing revision](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v3) — 1920x1080 · 24 fps · 5 min 15 sec. Unpublished revised cut. Original Blender orbit model, larger short Hindi captions, archive reframing and original sound mix. Existing DART YouTube schedule is still the previously approved cut until publication preference is resolved.
 - [Brand Ki File: motion and Hindi pacing sample](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/format-samples-2026-11-04) — 1080p landscape · 50 seconds. Demonstration only. New renderer deployed for future unrendered Brand episodes. Existing schedules preserved.
 - [Inception: original Hindi ending analysis](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/format-samples-2026-11-04) — 1080p portrait · 51 seconds. Sample only; not publicly posted or scheduled. Original diagrams and narration. Contains spoilers.
 
