@@ -10,7 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 06 Nov 2026, 03:38 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 06 Nov 2026, 03:03 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 11:44 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 11:51 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -25,7 +25,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 12 Nov 2026, 19:00 | Ghar Ka Cut | Family photo mein ek aadmi kam | Script ready · render at slot |
 | 13 Nov 2026, 19:30 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube scheduled |
 | 13 Nov 2026, 20:00 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Facebook scheduled |
-| 14 Nov 2026, 18:30 | Orbit Desk | Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | Source script ready · automatic render pending |
+| 14 Nov 2026, 18:30 | Orbit Desk | Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | YouTube scheduled |
 | 14 Nov 2026, 19:00 | Ghar Ka Cut | Attachment abhi bhej raha hoon | Script ready · render at slot |
 | 15 Nov 2026, 19:30 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube scheduled |
 
@@ -92,15 +92,15 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42173200507) — in_progress / pending · 06 Nov 2026, 11:44
-- [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42173200464) — in_progress / pending · 06 Nov 2026, 11:44
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42173200507) — completed / success · 06 Nov 2026, 11:44
+- [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42173200464) — completed / success · 06 Nov 2026, 11:44
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
 | NASA ne asteroid ko dhakka diya. Dharti se kaise pata chala? / DART in Hindi | Long film | 06 Nov 2026, 10:17 | Published | [Watch](https://www.youtube.com/watch?v=jR3-CIeZs-I) |
 | DART vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v3) |
-| Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | Long film | 14 Nov 2026, 18:30 | Source script ready · automatic render pending | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/blob/main/longform/scripts/voyager-delay.txt) |
-| VOYAGER-DELAY vertical companion | Facebook-ready cut | Not scheduled | Script ready · render pending | — |
+| Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | Long film | 14 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=ZJb6GuWJqcM) |
+| VOYAGER-DELAY vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-voyager-delay) |
 | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Long film | 21 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=lfIaUD68DCI) |
 | VIKRAM vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3) |
 | Weekly space Short · 2026-11-03 | Short | 03 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/BCJtwS0ICoc) |
