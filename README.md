@@ -10,7 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 06 Nov 2026, 03:38 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 06 Nov 2026, 03:03 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 10:27 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 10:29 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -90,9 +90,9 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
 ## Orbit Desk · YouTube
 
-Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films are staged ahead on YouTube; queue check daily, with weekend publication confirmation.
+Shorts Tuesday 18:00 IST. Long films use their configured dates, default 18:30 IST. Ready dossiers automatically render and stage ahead on YouTube; daily retries and weekend publication confirmation.
 
-- [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165519479) — in_progress / pending · 06 Nov 2026, 10:27
+- [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165719942) — in_progress / pending · 06 Nov 2026, 10:29
 - [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165519401) — in_progress / pending · 06 Nov 2026, 10:27
 
 | Video | Format | Target time (IST) | State | Open |
@@ -113,7 +113,7 @@ Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films are staged ah
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 

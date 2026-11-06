@@ -4,8 +4,8 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-06T10:27:34.946442+05:30",
-  "cadence": "Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films are staged ahead on YouTube; queue check daily, with weekend publication confirmation.",
+  "updated": "2026-11-06T10:29:49.351643+05:30",
+  "cadence": "Shorts Tuesday 18:00 IST. Long films use their configured dates, default 18:30 IST. Ready dossiers automatically render and stage ahead on YouTube; daily retries and weekend publication confirmation.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
     "New long-form dossiers render and schedule automatically after native 1080p, source-reference, sound and integrity checks. New sourced storyboards must still be added; this is not unlimited topic generation.",
@@ -16,8 +16,8 @@
       "name": "Orbit editing quality checks",
       "status": "in_progress",
       "conclusion": null,
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165519479",
-      "created_at": "2026-11-06T04:57:27Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165719942",
+      "created_at": "2026-11-06T04:59:42Z"
     },
     {
       "name": "Orbit Desk long films",
