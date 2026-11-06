@@ -10,7 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 06 Nov 2026, 03:38 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 06 Nov 2026, 03:03 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 10:36 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 10:40 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -106,10 +106,12 @@ Shorts Tuesday 18:00 IST. Long films use their configured dates, default 18:30 I
 | JPL asteroid weekly edition · 2026-11-17 | Short | 17 Nov 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-11-24 | Short | 24 Nov 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-12-01 | Short | 01 Dec 2026, 18:00 | Automatic research + render at slot | — |
+| VIKRAM previous cut | Long film | 21 Nov 2026, 18:30 | Duplicate schedule · cancellation pending | [Watch](https://studio.youtube.com/video/Cy049sBTjoQ/edit) |
 
 - Only rows marked YouTube scheduled have a confirmed platform publication time.
 - New long-form dossiers render and schedule automatically after native 1080p, source-reference, sound and integrity checks. New sourced storyboards must still be added; this is not unlimited topic generation.
 - Facebook versions are files only until a destination is connected.
+- VIKRAM: replacement is scheduled, but the old video still has a schedule. Cancel the old schedule in YouTube Studio to prevent two versions publishing.
 
 ## Controls and performance
 
