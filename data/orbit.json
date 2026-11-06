@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-06T08:46:45.246354+05:30",
+  "updated": "2026-11-06T10:16:35.485282+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films are staged ahead on YouTube; queue check daily, with weekend publication confirmation.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -12,18 +12,18 @@
   ],
   "runs": [
     {
-      "name": "Orbit editing quality checks",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42155414880",
-      "created_at": "2026-11-06T03:15:25Z"
+      "name": "Orbit Desk long films",
+      "status": "pending",
+      "conclusion": null,
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42164478339",
+      "created_at": "2026-11-06T04:46:30Z"
     },
     {
-      "name": "Orbit Desk long films",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42091942896",
-      "created_at": "2026-11-05T19:14:12Z"
+      "name": "Orbit editing quality checks",
+      "status": "in_progress",
+      "conclusion": null,
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42164476218",
+      "created_at": "2026-11-06T04:46:28Z"
     },
     {
       "name": "Orbit Desk weekly Short",
@@ -37,11 +37,11 @@
     {
       "title": "NASA ne asteroid ko dhakka diya. Dharti se kaise pata chala? | DART in Hindi",
       "format": "Long film",
-      "when": "2026-11-07T18:30:00+05:30",
-      "status": "YouTube scheduled",
-      "url": "https://www.youtube.com/watch?v=kKNPQ9ZxkI4",
-      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v2",
-      "note": "Exact native YouTube time; uploaded and processed"
+      "when": "2026-11-06T10:14:38+05:30",
+      "status": "Overdue · check publisher",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v3",
+      "note": "Pending cloud upload; no native schedule confirmed yet."
     },
     {
       "title": "DART vertical companion",
@@ -49,7 +49,7 @@
       "when": null,
       "status": "Rendered · destination not connected",
       "url": null,
-      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v2",
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v3",
       "note": "File exists in private release. No Facebook publication is scheduled."
     },
     {
