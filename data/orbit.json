@@ -4,27 +4,28 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-06T10:48:41.207148+05:30",
-  "cadence": "Shorts Tuesday 18:00 IST. Long films use their configured dates, default 18:30 IST. Ready dossiers automatically render and stage ahead on YouTube; daily retries and weekend publication confirmation.",
+  "updated": "2026-11-06T11:44:47.022858+05:30",
+  "cadence": "Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST maintains five future dossiers. Daily production stages films within 21 days of their target date.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
-    "New long-form dossiers render and schedule automatically after native 1080p, source-reference, sound and integrity checks. New sourced storyboards must still be added; this is not unlimited topic generation.",
+    "Automatic research reads current NASA articles and a primary-source bank, drafts original Hindi scripts and runs a separate editorial critique. The free Gemini API quota, source availability and checks can delay new episodes; no paid fallback is enabled.",
+    "New scripts use credited mission archive and native 1080p explanations. Automated editorial checks reduce errors but do not guarantee factual correctness.",
     "Facebook versions are files only until a destination is connected."
   ],
   "runs": [
     {
-      "name": "Orbit editing quality checks",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165719942",
-      "created_at": "2026-11-06T04:59:42Z"
+      "name": "Orbit Desk long films",
+      "status": "in_progress",
+      "conclusion": null,
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42173200507",
+      "created_at": "2026-11-06T06:14:39Z"
     },
     {
-      "name": "Orbit Desk long films",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165519401",
-      "created_at": "2026-11-06T04:57:27Z"
+      "name": "Orbit editing quality checks",
+      "status": "in_progress",
+      "conclusion": null,
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42173200464",
+      "created_at": "2026-11-06T06:14:39Z"
     }
   ],
   "rows": [
@@ -44,7 +45,25 @@
       "status": "Rendered · destination not connected",
       "url": null,
       "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v3",
-      "note": "File exists in private release. No Facebook publication is scheduled."
+      "note": "No Facebook publication is scheduled."
+    },
+    {
+      "title": "Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata?",
+      "format": "Long film",
+      "when": "2026-11-14T18:30:00+05:30",
+      "status": "Source script ready · automatic render pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/blob/main/longform/scripts/voyager-delay.txt",
+      "note": "Pending cloud upload; no native schedule confirmed yet."
+    },
+    {
+      "title": "VOYAGER-DELAY vertical companion",
+      "format": "Facebook-ready cut",
+      "when": null,
+      "status": "Script ready · render pending",
+      "url": null,
+      "media": null,
+      "note": "No Facebook publication is scheduled."
     },
     {
       "title": "Vikram ko kaise pata tha ki woh sideways phisal raha hai? | Chandrayaan-3",
@@ -62,7 +81,7 @@
       "status": "Rendered · destination not connected",
       "url": null,
       "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3",
-      "note": "File exists in private release. No Facebook publication is scheduled."
+      "note": "No Facebook publication is scheduled."
     },
     {
       "title": "Weekly space Short · 2026-11-03",
