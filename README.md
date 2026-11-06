@@ -10,7 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 06 Nov 2026, 03:38 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 06 Nov 2026, 03:03 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 11:51 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 12:00 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -90,10 +90,10 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
 ## Orbit Desk · YouTube
 
-Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST maintains five future dossiers. Daily production stages films within 21 days of their target date.
+Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42173200507) — completed / success · 06 Nov 2026, 11:44
-- [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42173200464) — completed / success · 06 Nov 2026, 11:44
+- [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42174829159) — in_progress / pending · 06 Nov 2026, 12:00
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42174829155) — in_progress / pending · 06 Nov 2026, 12:00
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -103,6 +103,12 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | VOYAGER-DELAY vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-voyager-delay) |
 | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Long film | 21 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=lfIaUD68DCI) |
 | VIKRAM vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3) |
+| Webb ko thande space mein bhi fridge kyun chahiye? | Long film | 28 Nov 2026, 18:30 | Source script ready · automatic render pending | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/blob/main/longform/scripts/webb-cold.txt) |
+| WEBB-COLD vertical companion | Facebook-ready cut | Not scheduled | Script ready · render pending | — |
+| Taare ki roshni ghati: naya grah mila ya dhokha? | Long film | 05 Dec 2026, 18:30 | Source script ready · automatic render pending | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/blob/main/longform/scripts/exoplanet-dip.txt) |
+| EXOPLANET-DIP vertical companion | Facebook-ready cut | Not scheduled | Script ready · render pending | — |
+| Mars par halka helicopter udana itna mushkil kyun tha? | Long film | 12 Dec 2026, 18:30 | Source script ready · automatic render pending | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/blob/main/longform/scripts/ingenuity-thin-air.txt) |
+| INGENUITY-THIN-AIR vertical companion | Facebook-ready cut | Not scheduled | Script ready · render pending | — |
 | Weekly space Short · 2026-11-03 | Short | 03 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/BCJtwS0ICoc) |
 | JPL asteroid weekly edition · 2026-11-10 | Short | 10 Nov 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-11-17 | Short | 17 Nov 2026, 18:00 | Automatic research + render at slot | — |
