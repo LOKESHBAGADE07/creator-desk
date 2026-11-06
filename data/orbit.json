@@ -4,13 +4,12 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-06T10:40:23.478720+05:30",
+  "updated": "2026-11-06T10:48:41.207148+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Long films use their configured dates, default 18:30 IST. Ready dossiers automatically render and stage ahead on YouTube; daily retries and weekend publication confirmation.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
     "New long-form dossiers render and schedule automatically after native 1080p, source-reference, sound and integrity checks. New sourced storyboards must still be added; this is not unlimited topic generation.",
-    "Facebook versions are files only until a destination is connected.",
-    "VIKRAM: replacement is scheduled, but the old video still has a schedule. Cancel the old schedule in YouTube Studio to prevent two versions publishing."
+    "Facebook versions are files only until a destination is connected."
   ],
   "runs": [
     {
@@ -109,15 +108,6 @@
       "url": null,
       "media": null,
       "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
-    },
-    {
-      "title": "VIKRAM previous cut",
-      "format": "Long film",
-      "when": "2026-11-21T18:30:00+05:30",
-      "status": "Duplicate schedule · cancellation pending",
-      "url": "https://studio.youtube.com/video/Cy049sBTjoQ/edit",
-      "media": null,
-      "note": "Native schedule was verified. Awaiting removal from the previous video."
     }
   ]
 }
