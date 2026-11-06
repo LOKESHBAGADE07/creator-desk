@@ -92,7 +92,7 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
 Shorts Tuesday 18:00 IST. Approved films Saturday 18:30 IST. Films are staged ahead on YouTube; queue check daily, with weekend publication confirmation.
 
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42164478339) — pending / pending · 06 Nov 2026, 10:16
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42164478339) — in_progress / pending · 06 Nov 2026, 10:16
 - [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42164476218) — in_progress / pending · 06 Nov 2026, 10:16
 - [Orbit Desk weekly Short](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/41902368156) — completed / success · 05 Nov 2026, 01:30
 
