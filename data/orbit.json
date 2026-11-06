@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-06T10:29:49.351643+05:30",
+  "updated": "2026-11-06T10:36:54.801685+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Long films use their configured dates, default 18:30 IST. Ready dossiers automatically render and stage ahead on YouTube; daily retries and weekend publication confirmation.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -14,15 +14,15 @@
   "runs": [
     {
       "name": "Orbit editing quality checks",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165719942",
       "created_at": "2026-11-06T04:59:42Z"
     },
     {
       "name": "Orbit Desk long films",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165519401",
       "created_at": "2026-11-06T04:57:27Z"
     }
@@ -50,10 +50,10 @@
       "title": "Vikram ko kaise pata tha ki woh sideways phisal raha hai? | Chandrayaan-3",
       "format": "Long film",
       "when": "2026-11-21T18:30:00+05:30",
-      "status": "Source script ready · automatic render pending",
-      "url": null,
-      "media": null,
-      "note": "Pending cloud upload; no native schedule confirmed yet."
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=lfIaUD68DCI",
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3",
+      "note": "Exact native YouTube time; uploaded and processed"
     },
     {
       "title": "VIKRAM vertical companion",
@@ -61,7 +61,7 @@
       "when": null,
       "status": "Rendered · destination not connected",
       "url": null,
-      "media": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3",
       "note": "File exists in private release. No Facebook publication is scheduled."
     },
     {

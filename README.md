@@ -10,7 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 06 Nov 2026, 03:38 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 06 Nov 2026, 03:03 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 10:29 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 06 Nov 2026, 10:36 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -92,15 +92,15 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
 Shorts Tuesday 18:00 IST. Long films use their configured dates, default 18:30 IST. Ready dossiers automatically render and stage ahead on YouTube; daily retries and weekend publication confirmation.
 
-- [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165719942) — in_progress / pending · 06 Nov 2026, 10:29
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165519401) — in_progress / pending · 06 Nov 2026, 10:27
+- [Orbit editing quality checks](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165719942) — completed / success · 06 Nov 2026, 10:29
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42165519401) — completed / success · 06 Nov 2026, 10:27
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
 | NASA ne asteroid ko dhakka diya. Dharti se kaise pata chala? / DART in Hindi | Long film | 06 Nov 2026, 10:17 | Published | [Watch](https://www.youtube.com/watch?v=jR3-CIeZs-I) |
 | DART vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v3) |
-| Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Long film | 21 Nov 2026, 18:30 | Source script ready · automatic render pending | — |
-| VIKRAM vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | — |
+| Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Long film | 21 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=lfIaUD68DCI) |
+| VIKRAM vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3) |
 | Weekly space Short · 2026-11-03 | Short | 03 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/BCJtwS0ICoc) |
 | JPL asteroid weekly edition · 2026-11-10 | Short | 10 Nov 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-11-17 | Short | 17 Nov 2026, 18:00 | Automatic research + render at slot | — |
