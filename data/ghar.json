@@ -4,7 +4,7 @@
   "platform": "Facebook",
   "public": "https://www.facebook.com/profile.php?id=61596157083305",
   "repo": "LOKESHBAGADE07/ghar-ka-cut",
-  "updated": "2026-11-07T18:29:38.312876+05:30",
+  "updated": "2026-11-07T23:39:58.639716+05:30",
   "cadence": "Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.",
   "warnings": [
     "Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.",
@@ -15,8 +15,8 @@
       "name": "Ghar Ka Cut Reels",
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/42113707828",
-      "created_at": "2026-11-05T21:33:24Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/42399834435",
+      "created_at": "2026-11-07T18:09:16Z"
     }
   ],
   "rows": [
@@ -42,8 +42,8 @@
       "title": "Ghar ka asli password: dabba",
       "format": "Reel",
       "when": "2026-11-07T19:00:00+05:30",
-      "status": "Meta scheduled",
-      "url": null,
+      "status": "Published",
+      "url": "https://www.facebook.com/reel/1135531899438510",
       "media": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-003",
       "note": "Exact native Meta time"
     },
