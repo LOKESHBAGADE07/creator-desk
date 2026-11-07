@@ -9,7 +9,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 07 Nov 2026, 18:33 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 07 Nov 2026, 23:39 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 08 Nov 2026, 01:06 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 07 Nov 2026, 23:37 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -66,7 +66,7 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 
 Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
-- [Ghar Ka Cut Reels](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/42399834435) — completed / success · 07 Nov 2026, 23:39
+- [Ghar Ka Cut Reels](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/42407014664) — completed / success · 08 Nov 2026, 01:06
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
