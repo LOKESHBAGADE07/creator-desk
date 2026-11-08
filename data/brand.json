@@ -4,7 +4,7 @@
   "platform": "YouTube + Facebook",
   "public": "https://www.youtube.com/@BrandKiFileHindi",
   "repo": "LOKESHBAGADE07/brand-ki-file",
-  "updated": "2026-11-08T18:56:24.611903+05:30",
+  "updated": "2026-11-09T02:08:17.925359+05:30",
   "cadence": "Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.",
   "warnings": [
     "Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.",
@@ -17,8 +17,8 @@
       "name": "Brand Ki File publishing",
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/42475535597",
-      "created_at": "2026-11-08T11:23:27Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/42521086793",
+      "created_at": "2026-11-08T20:37:37Z"
     },
     {
       "name": "Brand Ki File production",
@@ -51,7 +51,7 @@
       "title": "Kodak ne digital camera banaya. Phir business kyun gira?",
       "format": "YouTube Short",
       "when": "2026-11-08T19:30:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://youtu.be/G_eeRLwkl2Y",
       "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-001",
       "note": "Native confirmed time"
