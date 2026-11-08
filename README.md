@@ -9,7 +9,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 08 Nov 2026, 16:54 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 08 Nov 2026, 11:29 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 08 Nov 2026, 18:53 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 08 Nov 2026, 15:41 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
