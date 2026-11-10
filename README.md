@@ -9,14 +9,14 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 10 Nov 2026, 18:19 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 10 Nov 2026, 12:47 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 11 Nov 2026, 01:13 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 11 Nov 2026, 01:13 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 10 Nov 2026, 19:00 | Ghar Ka Cut | Mute ka asli matlab | Script ready · render at slot |
+| 10 Nov 2026, 19:00 | Ghar Ka Cut | Mute ka asli matlab | Overdue · check publisher |
 | 12 Nov 2026, 19:00 | Ghar Ka Cut | Family photo mein ek aadmi kam | Script ready · render at slot |
 | 13 Nov 2026, 19:30 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube scheduled |
 | 13 Nov 2026, 20:00 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Facebook scheduled |
@@ -73,7 +73,7 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 | Wi-Fi ka password kya hai, Maa? | Reel | Not scheduled | Published | [Watch](https://www.facebook.com/reel/1479839800724243) |
 | Meeting jo sirf paanch minute ki thi | Reel | 05 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/1674891360744179) |
 | Ghar ka asli password: dabba | Reel | 07 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/1135531899438510) |
-| Mute ka asli matlab | Reel | 10 Nov 2026, 19:00 | Script ready · render at slot | — |
+| Mute ka asli matlab | Reel | 10 Nov 2026, 19:00 | Overdue · check publisher | — |
 | Family photo mein ek aadmi kam | Reel | 12 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Attachment abhi bhej raha hoon | Reel | 14 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Shopping list ko bhi shopping chahiye | Reel | 17 Nov 2026, 19:00 | Script ready · render at slot | — |
@@ -121,7 +121,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
+Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
