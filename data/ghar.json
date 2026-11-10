@@ -4,7 +4,7 @@
   "platform": "Facebook",
   "public": "https://www.facebook.com/profile.php?id=61596157083305",
   "repo": "LOKESHBAGADE07/ghar-ka-cut",
-  "updated": "2026-11-11T01:13:31.612833+05:30",
+  "updated": "2026-11-11T02:03:57.945686+05:30",
   "cadence": "Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.",
   "warnings": [
     "Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.",
@@ -15,8 +15,8 @@
       "name": "Ghar Ka Cut Reels",
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/42407014664",
-      "created_at": "2026-11-07T19:36:08Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/42896251440",
+      "created_at": "2026-11-10T20:32:14Z"
     }
   ],
   "rows": [
@@ -51,9 +51,9 @@
       "title": "Mute ka asli matlab",
       "format": "Reel",
       "when": "2026-11-10T19:00:00+05:30",
-      "status": "Overdue · check publisher",
-      "url": null,
-      "media": null,
+      "status": "Published",
+      "url": "https://www.facebook.com/reel/1664262438677100",
+      "media": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-004",
       "note": "Cloud target; rendering/retries can delay it"
     },
     {
