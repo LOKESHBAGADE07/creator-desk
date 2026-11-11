@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-12T01:05:07.302605+05:30",
+  "updated": "2026-11-12T01:21:27.304128+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -13,6 +13,13 @@
     "Facebook versions are files only until a destination is connected."
   ],
   "runs": [
+    {
+      "name": "Orbit Desk weekly Short",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/43091012095",
+      "created_at": "2026-11-11T19:51:05Z"
+    },
     {
       "name": "Orbit Desk topic research",
       "status": "completed",
@@ -26,13 +33,6 @@
       "conclusion": "success",
       "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/43006386134",
       "created_at": "2026-11-11T10:46:16Z"
-    },
-    {
-      "name": "Orbit Desk weekly Short",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/42904803014",
-      "created_at": "2026-11-10T21:24:51Z"
     }
   ],
   "rows": [
