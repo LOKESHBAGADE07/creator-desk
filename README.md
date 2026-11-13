@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 13 Nov 2026, 17:54 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 14 Nov 2026, 01:13 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 14 Nov 2026, 01:11 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 14 Nov 2026, 01:11 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
@@ -16,8 +16,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 13 Nov 2026, 19:30 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube scheduled |
-| 13 Nov 2026, 20:00 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Facebook scheduled |
+| 13 Nov 2026, 19:30 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Awaiting publication confirmation |
+| 13 Nov 2026, 20:00 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Awaiting publication confirmation |
 | 14 Nov 2026, 18:30 | Orbit Desk | Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | YouTube scheduled |
 | 14 Nov 2026, 19:00 | Ghar Ka Cut | Attachment abhi bhej raha hoon | Script ready · render at slot |
 | 15 Nov 2026, 19:30 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube scheduled |
@@ -41,8 +41,8 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | Kodak ne digital camera banaya. Phir business kyun gira? | YouTube Film | 06 Nov 2026, 19:30 | Published | [Watch](https://youtu.be/f-Gl3d1wFBY) |
 | Kodak ne digital camera banaya. Phir business kyun gira? | Facebook Reel | 06 Nov 2026, 20:00 | Published | [Watch](https://www.facebook.com/reel/1142220998196893) |
 | Kodak ne digital camera banaya. Phir business kyun gira? | YouTube Short | 08 Nov 2026, 19:30 | Published | [Watch](https://youtu.be/G_eeRLwkl2Y) |
-| IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube Film | 13 Nov 2026, 19:30 | YouTube scheduled | [Watch](https://youtu.be/vCI8TunIYKg) |
-| IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Facebook Reel | 13 Nov 2026, 20:00 | Facebook scheduled | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-002) |
+| IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube Film | 13 Nov 2026, 19:30 | Awaiting publication confirmation | [Watch](https://youtu.be/vCI8TunIYKg) |
+| IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Facebook Reel | 13 Nov 2026, 20:00 | Awaiting publication confirmation | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-002) |
 | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube Short | 15 Nov 2026, 19:30 | YouTube scheduled | [Watch](https://youtu.be/kkpw7LcMrTw) |
 | Costco · automatic documentary slot | YouTube Film | 20 Nov 2026, 19:30 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | Facebook Reel | 20 Nov 2026, 20:00 | Automatic research + render pending | — |
@@ -123,7 +123,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
+Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
