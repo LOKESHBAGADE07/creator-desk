@@ -4,7 +4,7 @@
   "platform": "Facebook",
   "public": "https://www.facebook.com/profile.php?id=61596157083305",
   "repo": "LOKESHBAGADE07/ghar-ka-cut",
-  "updated": "2026-11-15T00:19:34.640927+05:30",
+  "updated": "2026-11-15T01:34:25.921924+05:30",
   "cadence": "Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.",
   "warnings": [
     "Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.",
@@ -15,8 +15,8 @@
       "name": "Ghar Ka Cut Reels",
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/43628592370",
-      "created_at": "2026-11-14T18:47:56Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/43635454044",
+      "created_at": "2026-11-14T20:03:50Z"
     }
   ],
   "rows": [
