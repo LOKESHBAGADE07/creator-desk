@@ -10,13 +10,13 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 14 Nov 2026, 17:08 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 14 Nov 2026, 11:51 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 14 Nov 2026, 15:42 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 14 Nov 2026, 21:33 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 14 Nov 2026, 18:30 | Orbit Desk | Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | YouTube scheduled |
+| 14 Nov 2026, 18:30 | Orbit Desk | Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | Awaiting publication confirmation |
 | 14 Nov 2026, 19:00 | Ghar Ka Cut | Attachment abhi bhej raha hoon | Script ready · render at slot |
 | 15 Nov 2026, 19:30 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube scheduled |
 | 17 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-17 | Automatic research + render at slot |
@@ -91,15 +91,14 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/43613387582) — completed / failure · 14 Nov 2026, 21:32
 - [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/43584144120) — completed / success · 14 Nov 2026, 15:42
-- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/43471962323) — completed / success · 13 Nov 2026, 22:51
-- [Orbit Desk weekly Short](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/43091012095) — completed / success · 12 Nov 2026, 01:21
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
 | NASA ne asteroid ko dhakka diya. Dharti se kaise pata chala? / DART in Hindi | Long film | 06 Nov 2026, 10:17 | Published | [Watch](https://www.youtube.com/watch?v=jR3-CIeZs-I) |
 | DART vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v3) |
-| Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | Long film | 14 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=ZJb6GuWJqcM) |
+| Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | Long film | 14 Nov 2026, 18:30 | Awaiting publication confirmation | [Watch](https://www.youtube.com/watch?v=ZJb6GuWJqcM) |
 | VOYAGER-DELAY vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-voyager-delay) |
 | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Long film | 21 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=lfIaUD68DCI) |
 | VIKRAM vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3) |
@@ -123,7 +122,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
