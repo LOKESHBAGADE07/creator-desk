@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 16 Nov 2026, 00:22 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 16 Nov 2026, 02:37 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 16 Nov 2026, 00:20 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 16 Nov 2026, 00:52 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
@@ -16,7 +16,6 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 15 Nov 2026, 19:30 | Brand Ki File | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Awaiting publication confirmation |
 | 17 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-17 | Automatic research + render at slot |
 | 17 Nov 2026, 19:00 | Ghar Ka Cut | Shopping list ko bhi shopping chahiye | Script ready · render at slot |
 | 19 Nov 2026, 19:00 | Ghar Ka Cut | Print ek baar hi dabaya tha | Script ready · render at slot |
@@ -28,12 +27,13 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 24 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-24 | Automatic research + render at slot |
 | 24 Nov 2026, 19:00 | Ghar Ka Cut | Office ki kursi ka promotion | Script ready · render at slot |
 | 26 Nov 2026, 19:00 | Ghar Ka Cut | Kapdon ka remote control | Script ready · render at slot |
+| 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 
 ## Brand Ki File · YouTube + Facebook
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/43711927553) — completed / failure · 15 Nov 2026, 17:33
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/43761848157) — completed / failure · 16 Nov 2026, 02:36
 - [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/43694535030) — completed / failure · 15 Nov 2026, 13:56
 
 | Video | Format | Target time (IST) | State | Open |
@@ -43,7 +43,7 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | Kodak ne digital camera banaya. Phir business kyun gira? | YouTube Short | 08 Nov 2026, 19:30 | Published | [Watch](https://youtu.be/G_eeRLwkl2Y) |
 | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube Film | 13 Nov 2026, 19:30 | Published | [Watch](https://youtu.be/vCI8TunIYKg) |
 | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Facebook Reel | 13 Nov 2026, 20:00 | Published | [Watch](https://www.facebook.com/reel/3717277988421566) |
-| IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube Short | 15 Nov 2026, 19:30 | Awaiting publication confirmation | [Watch](https://youtu.be/kkpw7LcMrTw) |
+| IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube Short | 15 Nov 2026, 19:30 | Published | [Watch](https://youtu.be/kkpw7LcMrTw) |
 | Costco · automatic documentary slot | YouTube Film | 20 Nov 2026, 19:30 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | Facebook Reel | 20 Nov 2026, 20:00 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | YouTube Short | 22 Nov 2026, 19:30 | Automatic research + render pending | — |
@@ -122,7 +122,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
+Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
