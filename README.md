@@ -10,13 +10,12 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 17 Nov 2026, 19:09 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 17 Nov 2026, 13:24 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 17 Nov 2026, 17:13 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 18 Nov 2026, 00:15 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 17 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-17 | Automatic research + render at slot |
 | 17 Nov 2026, 19:00 | Ghar Ka Cut | Shopping list ko bhi shopping chahiye | Script ready · render at slot |
 | 19 Nov 2026, 19:00 | Ghar Ka Cut | Print ek baar hi dabaya tha | Script ready · render at slot |
 | 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
@@ -28,6 +27,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 24 Nov 2026, 19:00 | Ghar Ka Cut | Office ki kursi ka promotion | Script ready · render at slot |
 | 26 Nov 2026, 19:00 | Ghar Ka Cut | Kapdon ka remote control | Script ready · render at slot |
 | 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
+| 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -91,8 +91,8 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/44150954483) — completed / failure · 18 Nov 2026, 00:13
 - [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/44076466361) — completed / success · 17 Nov 2026, 17:12
-- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/43943038933) — completed / failure · 17 Nov 2026, 01:17
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -110,10 +110,10 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | INGENUITY-THIN-AIR vertical companion | Facebook-ready cut | Not scheduled | Script ready · render pending | — |
 | Weekly space Short · 2026-11-03 | Short | 03 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/BCJtwS0ICoc) |
 | Weekly space Short · 2026-11-10 | Short | 10 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/2iQGaw_PIqk) |
-| JPL asteroid weekly edition · 2026-11-17 | Short | 17 Nov 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-11-24 | Short | 24 Nov 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-12-01 | Short | 01 Dec 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-12-08 | Short | 08 Dec 2026, 18:00 | Automatic research + render at slot | — |
+| JPL asteroid weekly edition · 2026-12-15 | Short | 15 Dec 2026, 18:00 | Automatic research + render at slot | — |
 
 - Only rows marked YouTube scheduled have a confirmed platform publication time.
 - Automatic research reads current NASA articles and a primary-source bank, drafts original Hindi scripts and runs a separate editorial critique. The free Gemini API quota, source availability and checks can delay new episodes; no paid fallback is enabled.
@@ -122,7 +122,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
