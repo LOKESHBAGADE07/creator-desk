@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 19 Nov 2026, 19:04 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 20 Nov 2026, 02:08 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 20 Nov 2026, 02:06 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 20 Nov 2026, 02:06 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
@@ -56,6 +56,9 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | IKEA · automatic documentary slot | YouTube Film | 11 Dec 2026, 19:30 | Automatic research + render pending | — |
 | IKEA · automatic documentary slot | Facebook Reel | 11 Dec 2026, 20:00 | Automatic research + render pending | — |
 | IKEA · automatic documentary slot | YouTube Short | 13 Dec 2026, 19:30 | Automatic research + render pending | — |
+| Costco · automatic documentary slot | YouTube Film | 18 Dec 2026, 19:30 | Automatic research + render pending | — |
+| Costco · automatic documentary slot | Facebook Reel | 18 Dec 2026, 20:00 | Automatic research + render pending | — |
+| Costco · automatic documentary slot | YouTube Short | 20 Dec 2026, 19:30 | Automatic research + render pending | — |
 
 - Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.
 - Facebook Page: https://www.facebook.com/profile.php?id=61596424252057
