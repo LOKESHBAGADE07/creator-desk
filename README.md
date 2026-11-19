@@ -9,14 +9,14 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 19 Nov 2026, 19:04 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 19 Nov 2026, 12:54 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 20 Nov 2026, 02:06 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 20 Nov 2026, 02:06 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 19 Nov 2026, 19:00 | Ghar Ka Cut | Print ek baar hi dabaya tha | Script ready · render at slot |
+| 19 Nov 2026, 19:00 | Ghar Ka Cut | Print ek baar hi dabaya tha | Overdue · check publisher |
 | 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
 | 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
 | 21 Nov 2026, 18:30 | Orbit Desk | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | YouTube scheduled |
@@ -77,7 +77,7 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 | Family photo mein ek aadmi kam | Reel | 12 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/1825058311974763) |
 | Attachment abhi bhej raha hoon | Reel | 14 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/3226477970887837) |
 | Shopping list ko bhi shopping chahiye | Reel | 17 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/1532652608922232) |
-| Print ek baar hi dabaya tha | Reel | 19 Nov 2026, 19:00 | Script ready · render at slot | — |
+| Print ek baar hi dabaya tha | Reel | 19 Nov 2026, 19:00 | Overdue · check publisher | — |
 | Alarm kisliye lagaya tha | Reel | 21 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Office ki kursi ka promotion | Reel | 24 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Kapdon ka remote control | Reel | 26 Nov 2026, 19:00 | Script ready · render at slot | — |
@@ -124,7 +124,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
+Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
