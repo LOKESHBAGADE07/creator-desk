@@ -9,14 +9,13 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 20 Nov 2026, 02:08 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 20 Nov 2026, 02:06 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 20 Nov 2026, 03:14 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 20 Nov 2026, 02:06 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 19 Nov 2026, 19:00 | Ghar Ka Cut | Print ek baar hi dabaya tha | Overdue · check publisher |
 | 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
 | 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
 | 21 Nov 2026, 18:30 | Orbit Desk | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | YouTube scheduled |
@@ -28,6 +27,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 28 Nov 2026, 18:30 | Orbit Desk | Webb ko thande space mein bhi fridge kyun chahiye? | YouTube scheduled |
+| 28 Nov 2026, 19:00 | Ghar Ka Cut | Camera on ka naya tareeka | Script ready · render at slot |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -69,7 +69,7 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 
 Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
-- [Ghar Ka Cut Reels](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/44196568386) — completed / success · 18 Nov 2026, 04:37
+- [Ghar Ka Cut Reels](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/44621473510) — completed / success · 20 Nov 2026, 03:12
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 | Family photo mein ek aadmi kam | Reel | 12 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/1825058311974763) |
 | Attachment abhi bhej raha hoon | Reel | 14 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/3226477970887837) |
 | Shopping list ko bhi shopping chahiye | Reel | 17 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/1532652608922232) |
-| Print ek baar hi dabaya tha | Reel | 19 Nov 2026, 19:00 | Overdue · check publisher | — |
+| Print ek baar hi dabaya tha | Reel | 19 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/4758925491055364) |
 | Alarm kisliye lagaya tha | Reel | 21 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Office ki kursi ka promotion | Reel | 24 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Kapdon ka remote control | Reel | 26 Nov 2026, 19:00 | Script ready · render at slot | — |
