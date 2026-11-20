@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 20 Nov 2026, 18:45 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 21 Nov 2026, 01:52 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 21 Nov 2026, 01:47 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 21 Nov 2026, 01:47 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
@@ -16,8 +16,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Target time (IST) | Channel | Video | State |
 |---|---|---|---|
-| 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
-| 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
+| 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
+| 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 21 Nov 2026, 18:30 | Orbit Desk | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | YouTube scheduled |
 | 21 Nov 2026, 19:00 | Ghar Ka Cut | Alarm kisliye lagaya tha | Script ready · render at slot |
 | 22 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
@@ -44,8 +44,8 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube Film | 13 Nov 2026, 19:30 | Published | [Watch](https://youtu.be/vCI8TunIYKg) |
 | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | Facebook Reel | 13 Nov 2026, 20:00 | Published | [Watch](https://www.facebook.com/reel/3717277988421566) |
 | IKEA ki sasti mez ka asli hisaab: kaam kis ke hisse aaya? | YouTube Short | 15 Nov 2026, 19:30 | Published | [Watch](https://youtu.be/kkpw7LcMrTw) |
-| Costco · automatic documentary slot | YouTube Film | 20 Nov 2026, 19:30 | Automatic research + render pending | — |
-| Costco · automatic documentary slot | Facebook Reel | 20 Nov 2026, 20:00 | Automatic research + render pending | — |
+| Costco · automatic documentary slot | YouTube Film | 20 Nov 2026, 19:30 | Overdue · check workflow | — |
+| Costco · automatic documentary slot | Facebook Reel | 20 Nov 2026, 20:00 | Overdue · check workflow | — |
 | Costco · automatic documentary slot | YouTube Short | 22 Nov 2026, 19:30 | Automatic research + render pending | — |
 | Nintendo · automatic documentary slot | YouTube Film | 27 Nov 2026, 19:30 | Automatic research + render pending | — |
 | Nintendo · automatic documentary slot | Facebook Reel | 27 Nov 2026, 20:00 | Automatic research + render pending | — |
