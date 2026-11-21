@@ -10,7 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 22 Nov 2026, 00:47 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 22 Nov 2026, 00:45 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 22 Nov 2026, 00:44 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 22 Nov 2026, 01:30 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -18,7 +18,6 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
-| 21 Nov 2026, 18:30 | Orbit Desk | Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Awaiting publication confirmation |
 | 21 Nov 2026, 19:00 | Ghar Ka Cut | Alarm kisliye lagaya tha | Overdue · check publisher |
 | 22 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Automatic research + render pending |
 | 24 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-24 | Automatic research + render at slot |
@@ -28,6 +27,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 28 Nov 2026, 18:30 | Orbit Desk | Webb ko thande space mein bhi fridge kyun chahiye? | YouTube scheduled |
 | 28 Nov 2026, 19:00 | Ghar Ka Cut | Camera on ka naya tareeka | Script ready · render at slot |
+| 29 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -94,8 +94,8 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/44943839624) — completed / success · 22 Nov 2026, 01:29
 - [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/44927162073) — completed / failure · 21 Nov 2026, 22:25
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/44896475394) — completed / success · 21 Nov 2026, 16:23
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | DART vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-dart-v3) |
 | Voyager ko tez radio bhejein, toh jawab jaldi kyun nahi aata? | Long film | 15 Nov 2026, 00:11 | Published | [Watch](https://www.youtube.com/watch?v=ZJb6GuWJqcM) |
 | VOYAGER-DELAY vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-voyager-delay) |
-| Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Long film | 21 Nov 2026, 18:30 | Awaiting publication confirmation | [Watch](https://www.youtube.com/watch?v=lfIaUD68DCI) |
+| Vikram ko kaise pata tha ki woh sideways phisal raha hai? / Chandrayaan-3 | Long film | 22 Nov 2026, 01:30 | Published | [Watch](https://www.youtube.com/watch?v=lfIaUD68DCI) |
 | VIKRAM vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3) |
 | Webb ko thande space mein bhi fridge kyun chahiye? | Long film | 28 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=HkUXmG7J87w) |
 | WEBB-COLD vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-webb-cold) |
@@ -126,7 +126,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
