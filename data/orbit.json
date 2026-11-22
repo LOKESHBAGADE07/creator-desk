@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-22T12:16:27.327550+05:30",
+  "updated": "2026-11-22T16:46:05.741443+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -17,8 +17,8 @@
       "name": "Orbit Desk long films",
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/44943839624",
-      "created_at": "2026-11-21T19:59:26Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45015889420",
+      "created_at": "2026-11-22T11:09:07Z"
     },
     {
       "name": "Orbit Desk topic research",
@@ -123,18 +123,18 @@
       "title": "Mars par halka helicopter udana itna mushkil kyun tha?",
       "format": "Long film",
       "when": "2026-12-12T18:30:00+05:30",
-      "status": "Source script ready · automatic render pending",
-      "url": null,
-      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/blob/main/longform/scripts/ingenuity-thin-air.txt",
-      "note": "Pending cloud upload; no native schedule confirmed yet."
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=fnK8f6OWhNw",
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-ingenuity-thin-air",
+      "note": "Exact native YouTube time; uploaded and processed"
     },
     {
       "title": "INGENUITY-THIN-AIR vertical companion",
       "format": "Facebook-ready cut",
       "when": null,
-      "status": "Script ready · render pending",
+      "status": "Rendered · destination not connected",
       "url": null,
-      "media": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-ingenuity-thin-air",
       "note": "No Facebook publication is scheduled."
     },
     {
