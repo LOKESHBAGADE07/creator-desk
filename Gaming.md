@@ -1,10 +1,10 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 23 Nov 2026, 22:23 IST
+Updated: 23 Nov 2026, 22:26 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
-Worker: windows_scheduled_batches · cycle_completed
+Worker: windows_scheduled_batches · initializing_local_model
 
 Unfilled target slots in the next three days: **27**
 
@@ -35,3 +35,10 @@ Unfilled target slots in the next three days: **27**
 
 Only **YouTube scheduled / Published** rows are confirmed. Missing slots are not uploads.
 Views-based ranking starts only after enough comparable-age results; no claim of guaranteed views or revenue.
+
+## Laptop batch mode
+
+The Windows task checks every hour and at sign-in. Generation requires this laptop to be awake, plugged in, signed in and online. Already scheduled uploads publish on YouTube with the laptop off.
+No paid hosting or paid model API. A three-day buffer is a target, not a promise of ready videos.
+
+Latest worker issue: `First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip.`.
