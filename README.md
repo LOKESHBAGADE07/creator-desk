@@ -10,6 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 23 Nov 2026, 20:29 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 23 Nov 2026, 13:07 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube · connection pending | 23 Nov 2026, 21:05 | [Runs](https://github.com/LOKESHBAGADE07/creator-desk/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 23 Nov 2026, 17:48 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -20,14 +21,14 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 22 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 24 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-24 | Automatic research + render at slot |
+| 24 Nov 2026, 18:30 | Orbit Desk Gaming | Yeh plane rukega? / GTA VI #Shorts | Planned · Google connection pending |
 | 24 Nov 2026, 19:00 | Ghar Ka Cut | Office ki kursi ka promotion | Script ready · render at slot |
+| 25 Nov 2026, 18:30 | Orbit Desk Gaming | Bas ek aur rep... / GTA VI #Shorts | Planned · Google connection pending |
+| 26 Nov 2026, 18:30 | Orbit Desk Gaming | Police saamne. Ab bhaago! / GTA VI #Shorts | Planned · Google connection pending |
 | 26 Nov 2026, 19:00 | Ghar Ka Cut | Kapdon ka remote control | Script ready · render at slot |
+| 27 Nov 2026, 18:30 | Orbit Desk Gaming | Is gaadi se escape hoga? / GTA VI #Shorts | Planned · Google connection pending |
 | 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
-| 28 Nov 2026, 18:30 | Orbit Desk | Webb ko thande space mein bhi fridge kyun chahiye? | YouTube scheduled |
-| 28 Nov 2026, 19:00 | Ghar Ka Cut | Camera on ka naya tareeka | Script ready · render at slot |
-| 29 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
-| 01 Dec 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-12-01 | Automatic research + render at slot |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -90,6 +91,25 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 - Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.
 - Business documentaries are not connected to this comedy Page.
 
+## Orbit Desk Gaming · YouTube · connection pending
+
+This batch: one Short daily, 24–29 November 2026 at 18:30 IST. Original creator audio and yellow subtitles.
+
+
+| Video | Format | Target time (IST) | State | Open |
+|---|---|---|---|---|
+| Yeh plane rukega? / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 18:30 | Planned · Google connection pending | [Open files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23) |
+| Bas ek aur rep... / GTA VI #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 18:30 | Planned · Google connection pending | [Open files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23) |
+| Police saamne. Ab bhaago! / GTA VI #Shorts | Short · original voice / yellow subtitles | 26 Nov 2026, 18:30 | Planned · Google connection pending | [Open files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23) |
+| Is gaadi se escape hoga? / GTA VI #Shorts | Short · original voice / yellow subtitles | 27 Nov 2026, 18:30 | Planned · Google connection pending | [Open files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23) |
+| Can he get past airport security? / GTA VI #Shorts | Short · original voice / yellow subtitles | 28 Nov 2026, 18:30 | Planned · Google connection pending | [Open files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23) |
+| First flight. Already sideways. / GTA VI #Shorts | Short · original voice / yellow subtitles | 29 Nov 2026, 18:30 | Planned · Google connection pending | [Open files](https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23) |
+
+- The six ready videos are separate from the Orbit Desk science channel.
+- YouTube future publication runs without the laptop once the schedule is confirmed.
+- Only rows marked YouTube scheduled are confirmed on YouTube. Planned rows await the Gaming channel connection.
+- This batch uses YouTube native scheduling; no new recurring gaming research or rendering workflow has been deployed.
+
 ## Orbit Desk · YouTube
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
@@ -126,7 +146,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 

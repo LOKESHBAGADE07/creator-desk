@@ -1,0 +1,72 @@
+{
+  "key": "orbit-gaming",
+  "channel": "Orbit Desk Gaming",
+  "platform": "YouTube · connection pending",
+  "public": "https://www.youtube.com/@OrbitDeskGaming",
+  "repo": "LOKESHBAGADE07/creator-desk",
+  "updated": "2026-11-23T21:05:16.716699+05:30",
+  "cadence": "This batch: one Short daily, 24–29 November 2026 at 18:30 IST. Original creator audio and yellow subtitles.",
+  "warnings": [
+    "The six ready videos are separate from the Orbit Desk science channel.",
+    "YouTube future publication runs without the laptop once the schedule is confirmed.",
+    "Only rows marked YouTube scheduled are confirmed on YouTube. Planned rows await the Gaming channel connection.",
+    "This batch uses YouTube native scheduling; no new recurring gaming research or rendering workflow has been deployed."
+  ],
+  "runs": [],
+  "rows": [
+    {
+      "title": "Yeh plane rukega? | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T18:30:00+05:30",
+      "status": "Planned · Google connection pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
+      "note": "Proposed slot only; no YouTube schedule has been confirmed."
+    },
+    {
+      "title": "Bas ek aur rep... | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-25T18:30:00+05:30",
+      "status": "Planned · Google connection pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
+      "note": "Proposed slot only; no YouTube schedule has been confirmed."
+    },
+    {
+      "title": "Police saamne. Ab bhaago! | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-26T18:30:00+05:30",
+      "status": "Planned · Google connection pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
+      "note": "Proposed slot only; no YouTube schedule has been confirmed."
+    },
+    {
+      "title": "Is gaadi se escape hoga? | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-27T18:30:00+05:30",
+      "status": "Planned · Google connection pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
+      "note": "Proposed slot only; no YouTube schedule has been confirmed."
+    },
+    {
+      "title": "Can he get past airport security? | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-28T18:30:00+05:30",
+      "status": "Planned · Google connection pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
+      "note": "Proposed slot only; no YouTube schedule has been confirmed."
+    },
+    {
+      "title": "First flight. Already sideways. | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-29T18:30:00+05:30",
+      "status": "Planned · Google connection pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
+      "note": "Proposed slot only; no YouTube schedule has been confirmed."
+    }
+  ]
+}
