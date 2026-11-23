@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-23T17:41:59.239214Z",
+  "updated": "2026-11-23T17:42:51.622444Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 1}",
@@ -242,8 +242,8 @@
   "source_errors": [],
   "requested_batch": {
     "description": "24 Nov: six existing + four new = 10. Fifth new clip: 25 Nov 08:00 IST. Continue targeting ten daily.",
-    "state": "24_Nov_ten_confirmed",
-    "at": "2026-11-23T17:38:39.061375Z"
+    "state": "verify_in_progress",
+    "at": "2026-11-23T17:42:50.876165Z"
   },
   "local_scheduler": {
     "requires_logged_in": true,
