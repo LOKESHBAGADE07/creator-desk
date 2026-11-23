@@ -10,8 +10,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 23 Nov 2026, 20:29 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 23 Nov 2026, 13:07 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 23 Nov 2026, 23:11 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 23 Nov 2026, 17:48 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 23 Nov 2026, 23:15 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 24 Nov 2026, 03:10 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -129,8 +129,8 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45271695321) — completed / failure · 24 Nov 2026, 03:08
 - [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45172939996) — completed / success · 23 Nov 2026, 17:47
-- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45150288231) — completed / failure · 23 Nov 2026, 15:18
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
