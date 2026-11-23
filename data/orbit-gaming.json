@@ -4,10 +4,10 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-23T17:37:54.225278Z",
+  "updated": "2026-11-23T17:38:32.923647Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
-    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 5, \"2026-11-26\": 1, \"2026-11-27\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
+    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 1}",
     "A target is not a confirmed schedule. Check each row and the last worker result.",
     "[Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).",
     "Selection learns from comparable 24–30 hour view snapshots; retention data is not connected."
@@ -105,6 +105,42 @@
       "note": ""
     },
     {
+      "title": "Bas ek aur rep... | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T08:00:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=NQ8-GcDuf2U",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Police saamne. Ab bhaago! | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T09:30:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=elka8QEyGj0",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Is gaadi se escape hoga? | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T11:00:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=oRyRbLoyQKY",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Can he get past airport security? | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T12:30:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=AXsN2sRtswM",
+      "media": null,
+      "note": ""
+    },
+    {
       "title": "One crash. Instant regret. | GTA VI #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-24T14:00:00+05:30",
@@ -150,56 +186,20 @@
       "note": ""
     },
     {
+      "title": "First flight. Already sideways. | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T21:30:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=zLzQAm_8--w",
+      "media": null,
+      "note": ""
+    },
+    {
       "title": "GTA boat traffic: galti kiski thi? | GTA VI #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-25T08:00:00+05:30",
-      "status": "YouTube processing",
+      "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=a1NsrzIC1UA",
-      "media": null,
-      "note": ""
-    },
-    {
-      "title": "Bas ek aur rep... | GTA VI #Shorts",
-      "format": "Short · original voice / yellow subtitles",
-      "when": "2026-11-25T18:30:00+05:30",
-      "status": "YouTube processing",
-      "url": "https://www.youtube.com/watch?v=NQ8-GcDuf2U",
-      "media": null,
-      "note": ""
-    },
-    {
-      "title": "Police saamne. Ab bhaago! | GTA VI #Shorts",
-      "format": "Short · original voice / yellow subtitles",
-      "when": "2026-11-26T18:30:00+05:30",
-      "status": "YouTube scheduled",
-      "url": "https://www.youtube.com/watch?v=elka8QEyGj0",
-      "media": null,
-      "note": ""
-    },
-    {
-      "title": "Is gaadi se escape hoga? | GTA VI #Shorts",
-      "format": "Short · original voice / yellow subtitles",
-      "when": "2026-11-27T18:30:00+05:30",
-      "status": "YouTube scheduled",
-      "url": "https://www.youtube.com/watch?v=oRyRbLoyQKY",
-      "media": null,
-      "note": ""
-    },
-    {
-      "title": "Can he get past airport security? | GTA VI #Shorts",
-      "format": "Short · original voice / yellow subtitles",
-      "when": "2026-11-28T18:30:00+05:30",
-      "status": "YouTube scheduled",
-      "url": "https://www.youtube.com/watch?v=AXsN2sRtswM",
-      "media": null,
-      "note": ""
-    },
-    {
-      "title": "First flight. Already sideways. | GTA VI #Shorts",
-      "format": "Short · original voice / yellow subtitles",
-      "when": "2026-11-29T18:30:00+05:30",
-      "status": "YouTube scheduled",
-      "url": "https://www.youtube.com/watch?v=zLzQAm_8--w",
       "media": null,
       "note": ""
     }
@@ -207,24 +207,17 @@
   "daily_target": 10,
   "confirmed_by_date": {
     "2026-11-23": 10,
-    "2026-11-24": 5,
-    "2026-11-26": 1,
-    "2026-11-27": 1,
-    "2026-11-28": 1,
-    "2026-11-29": 1
+    "2026-11-24": 10,
+    "2026-11-25": 1
   },
   "missing_slots": [
-    "2026-11-24T02:30:00Z",
-    "2026-11-24T04:00:00Z",
-    "2026-11-24T05:30:00Z",
-    "2026-11-24T07:00:00Z",
-    "2026-11-24T16:00:00Z",
     "2026-11-25T04:00:00Z",
     "2026-11-25T05:30:00Z",
     "2026-11-25T07:00:00Z",
     "2026-11-25T08:30:00Z",
     "2026-11-25T10:00:00Z",
     "2026-11-25T11:30:00Z",
+    "2026-11-25T13:00:00Z",
     "2026-11-25T14:30:00Z",
     "2026-11-25T16:00:00Z",
     "2026-11-26T02:30:00Z",
@@ -234,6 +227,7 @@
     "2026-11-26T08:30:00Z",
     "2026-11-26T10:00:00Z",
     "2026-11-26T11:30:00Z",
+    "2026-11-26T13:00:00Z",
     "2026-11-26T14:30:00Z",
     "2026-11-26T16:00:00Z"
   ],
@@ -246,6 +240,11 @@
   "learning": {},
   "last_clip_error": null,
   "source_errors": [],
+  "requested_batch": {
+    "description": "24 Nov: six existing + four new = 10. Fifth new clip: 25 Nov 08:00 IST. Continue targeting ten daily.",
+    "state": "reschedule_in_progress",
+    "at": "2026-11-23T17:38:12.349918Z"
+  },
   "local_scheduler": {
     "requires_logged_in": true,
     "installed_at": "2026-11-23T16:56:21.3364312Z",
