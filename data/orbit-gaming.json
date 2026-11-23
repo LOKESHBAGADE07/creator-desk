@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-23T16:53:39.592602Z",
+  "updated": "2026-11-23T16:56:55.308202Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 1, \"2026-11-25\": 1, \"2026-11-26\": 1, \"2026-11-27\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
@@ -199,14 +199,25 @@
     "2026-11-26T16:00:00Z"
   ],
   "worker": {
-    "state": "cycle_completed",
-    "at": "2026-11-23T16:53:39.591752Z",
-    "mode": "check",
-    "last_cycle": {},
-    "deployment": "windows_scheduled_batches"
+    "state": "initializing_local_model",
+    "at": "2026-11-23T16:56:55.304581Z",
+    "deployment": "windows_scheduled_batches",
+    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
   },
   "learning": {},
   "last_clip_error": null,
   "source_errors": [],
-  "local_scheduler": null
+  "local_scheduler": {
+    "requires_logged_in": true,
+    "installed_at": "2026-11-23T16:56:21.3364312Z",
+    "requires_awake": true,
+    "requires_internet": true,
+    "deployment": "windows_scheduled_batches",
+    "wake_from_sleep": false,
+    "enabled": true,
+    "name": "Orbit Desk Gaming - Automatic Batches",
+    "every_minutes": 60,
+    "on_logon": true,
+    "requires_ac_power": true
+  }
 }
