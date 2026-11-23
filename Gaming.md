@@ -42,7 +42,7 @@ Only **YouTube scheduled / Published** rows are confirmed. Missing slots are not
 Views-based ranking starts only after enough comparable-age results; no claim of guaranteed views or revenue.
 
 Requested batch: 24 Nov: six existing + four new = 10. Fifth new clip: 25 Nov 08:00 IST. Continue targeting ten daily.
-Batch progress: **reschedule_in_progress**.
+Batch progress: **24_Nov_ten_confirmed**.
 
 ## Laptop batch mode
 
