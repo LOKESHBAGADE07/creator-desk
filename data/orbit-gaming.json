@@ -4,10 +4,10 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-23T17:17:05.923202Z",
+  "updated": "2026-11-23T17:37:54.225278Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
-    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 1, \"2026-11-25\": 1, \"2026-11-26\": 1, \"2026-11-27\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
+    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 5, \"2026-11-26\": 1, \"2026-11-27\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
     "A target is not a confirmed schedule. Check each row and the last worker result.",
     "[Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).",
     "Selection learns from comparable 24–30 hour view snapshots; retention data is not connected."
@@ -105,6 +105,33 @@
       "note": ""
     },
     {
+      "title": "One crash. Instant regret. | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T14:00:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=CMRDvPu-q8Q",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Plane mila, lekin engine damage! | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T15:30:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=lJ3tRMSkoqY",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Landing is the hard part | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T17:00:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=dl2tvkr7PxI",
+      "media": null,
+      "note": ""
+    },
+    {
       "title": "Yeh plane rukega? | GTA VI #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-24T18:30:00+05:30",
@@ -114,10 +141,28 @@
       "note": ""
     },
     {
+      "title": "GTA mein seedhiyan bhi khud repair karo! | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-24T20:00:00+05:30",
+      "status": "YouTube scheduled",
+      "url": "https://www.youtube.com/watch?v=lNKMfxdiO84",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "GTA boat traffic: galti kiski thi? | GTA VI #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-25T08:00:00+05:30",
+      "status": "YouTube processing",
+      "url": "https://www.youtube.com/watch?v=a1NsrzIC1UA",
+      "media": null,
+      "note": ""
+    },
+    {
       "title": "Bas ek aur rep... | GTA VI #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-25T18:30:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "YouTube processing",
       "url": "https://www.youtube.com/watch?v=NQ8-GcDuf2U",
       "media": null,
       "note": ""
@@ -162,8 +207,7 @@
   "daily_target": 10,
   "confirmed_by_date": {
     "2026-11-23": 10,
-    "2026-11-24": 1,
-    "2026-11-25": 1,
+    "2026-11-24": 5,
     "2026-11-26": 1,
     "2026-11-27": 1,
     "2026-11-28": 1,
@@ -174,12 +218,7 @@
     "2026-11-24T04:00:00Z",
     "2026-11-24T05:30:00Z",
     "2026-11-24T07:00:00Z",
-    "2026-11-24T08:30:00Z",
-    "2026-11-24T10:00:00Z",
-    "2026-11-24T11:30:00Z",
-    "2026-11-24T14:30:00Z",
     "2026-11-24T16:00:00Z",
-    "2026-11-25T02:30:00Z",
     "2026-11-25T04:00:00Z",
     "2026-11-25T05:30:00Z",
     "2026-11-25T07:00:00Z",
