@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-23T16:36:55.837223Z",
+  "updated": "2026-11-23T16:53:39.592602Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 1, \"2026-11-25\": 1, \"2026-11-26\": 1, \"2026-11-27\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
@@ -199,9 +199,14 @@
     "2026-11-26T16:00:00Z"
   ],
   "worker": {
-    "state": "cloud_setup_pending",
-    "deployment": "local_only",
-    "reason": "Oracle card verification blocked; Lightning AI free CPU candidate awaiting login and validation; no recurring cloud publisher active"
+    "state": "cycle_completed",
+    "at": "2026-11-23T16:53:39.591752Z",
+    "mode": "check",
+    "last_cycle": {},
+    "deployment": "windows_scheduled_batches"
   },
-  "learning": {}
+  "learning": {},
+  "last_clip_error": null,
+  "source_errors": [],
+  "local_scheduler": null
 }
