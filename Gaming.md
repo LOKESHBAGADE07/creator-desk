@@ -1,17 +1,17 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 23 Nov 2026, 22:47 IST
+Updated: 23 Nov 2026, 23:07 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
 Worker: windows_scheduled_batches · needs_attention
 
-Unfilled target slots in the next three days: **27**
+Unfilled target slots in the next three days: **22**
 
 | Date (IST) | YouTube-confirmed | Daily target |
 |---|---:|---:|
-| 2026-11-24 | 1 | 10 |
-| 2026-11-25 | 1 | 10 |
+| 2026-11-24 | 5 | 10 |
+| 2026-11-25 | 0 | 10 |
 | 2026-11-26 | 1 | 10 |
 
 | Time (IST) | Video | State |
@@ -26,8 +26,13 @@ Unfilled target slots in the next three days: **27**
 | 23 Nov 11:14 | [That thing can catch air / GTA VI](https://www.youtube.com/watch?v=nS6lqvrvRS0) | Published |
 | 23 Nov 11:14 | [Keep an eye on the other lane / GTA VI](https://www.youtube.com/watch?v=ORyA-Gq3jgI) | Published |
 | 23 Nov 11:14 | [The first drive is always humbling / GTA VI](https://www.youtube.com/watch?v=F5u2xTTHVW8) | Published |
+| 24 Nov 14:00 | [One crash. Instant regret. / GTA VI #Shorts](https://www.youtube.com/watch?v=CMRDvPu-q8Q) | YouTube scheduled |
+| 24 Nov 15:30 | [Plane mila, lekin engine damage! / GTA VI #Shorts](https://www.youtube.com/watch?v=lJ3tRMSkoqY) | YouTube scheduled |
+| 24 Nov 17:00 | [Landing is the hard part / GTA VI #Shorts](https://www.youtube.com/watch?v=dl2tvkr7PxI) | YouTube scheduled |
 | 24 Nov 18:30 | [Yeh plane rukega? / GTA VI #Shorts](https://www.youtube.com/watch?v=chsAQkHd0pM) | YouTube scheduled |
-| 25 Nov 18:30 | [Bas ek aur rep... / GTA VI #Shorts](https://www.youtube.com/watch?v=NQ8-GcDuf2U) | YouTube scheduled |
+| 24 Nov 20:00 | [GTA mein seedhiyan bhi khud repair karo! / GTA VI #Shorts](https://www.youtube.com/watch?v=lNKMfxdiO84) | YouTube scheduled |
+| 25 Nov 08:00 | [GTA boat traffic: galti kiski thi? / GTA VI #Shorts](https://www.youtube.com/watch?v=a1NsrzIC1UA) | YouTube processing |
+| 25 Nov 18:30 | [Bas ek aur rep... / GTA VI #Shorts](https://www.youtube.com/watch?v=NQ8-GcDuf2U) | YouTube processing |
 | 26 Nov 18:30 | [Police saamne. Ab bhaago! / GTA VI #Shorts](https://www.youtube.com/watch?v=elka8QEyGj0) | YouTube scheduled |
 | 27 Nov 18:30 | [Is gaadi se escape hoga? / GTA VI #Shorts](https://www.youtube.com/watch?v=oRyRbLoyQKY) | YouTube scheduled |
 | 28 Nov 18:30 | [Can he get past airport security? / GTA VI #Shorts](https://www.youtube.com/watch?v=AXsN2sRtswM) | YouTube scheduled |
