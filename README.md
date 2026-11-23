@@ -10,7 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 23 Nov 2026, 20:29 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 23 Nov 2026, 13:07 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube · native scheduling | 23 Nov 2026, 21:13 | [Runs](https://github.com/LOKESHBAGADE07/creator-desk/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 23 Nov 2026, 21:55 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 23 Nov 2026, 17:48 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -91,13 +91,23 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 - Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.
 - Business documentaries are not connected to this comedy Page.
 
-## Orbit Desk Gaming · YouTube · native scheduling
+## Orbit Desk Gaming · YouTube
 
-This batch: one Short daily, 24–29 November 2026 at 18:30 IST. Original creator audio and yellow subtitles.
+Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
+| Can a bike squeeze through here? / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:09 | Published | [Watch](https://www.youtube.com/watch?v=uD9zsB5vjCE) |
+| The worst time to stop at a red light / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:10 | Published | [Watch](https://www.youtube.com/watch?v=4fbw7pNCB6w) |
+| He's done with the ocean / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:11 | Published | [Watch](https://www.youtube.com/watch?v=X4QubKM_A-Q) |
+| How did that ambulance get there? / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:12 | Published | [Watch](https://www.youtube.com/watch?v=MSYSEouwY9k) |
+| Admiring the car went well / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:12 | Published | [Watch](https://www.youtube.com/watch?v=FbWdZBOlLuY) |
+| Fresh paint. First drive / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:13 | Published | [Watch](https://www.youtube.com/watch?v=c8Bs5ph0I7A) |
+| Does this feel like GTA IV? / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:13 | Published | [Watch](https://www.youtube.com/watch?v=iqPKrJF1fPU) |
+| That thing can catch air / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:14 | Published | [Watch](https://www.youtube.com/watch?v=nS6lqvrvRS0) |
+| Keep an eye on the other lane / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:14 | Published | [Watch](https://www.youtube.com/watch?v=ORyA-Gq3jgI) |
+| The first drive is always humbling / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:14 | Published | [Watch](https://www.youtube.com/watch?v=F5u2xTTHVW8) |
 | Yeh plane rukega? / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=chsAQkHd0pM) |
 | Bas ek aur rep... / GTA VI #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=NQ8-GcDuf2U) |
 | Police saamne. Ab bhaago! / GTA VI #Shorts | Short · original voice / yellow subtitles | 26 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=elka8QEyGj0) |
@@ -105,10 +115,10 @@ This batch: one Short daily, 24–29 November 2026 at 18:30 IST. Original creato
 | Can he get past airport security? / GTA VI #Shorts | Short · original voice / yellow subtitles | 28 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=AXsN2sRtswM) |
 | First flight. Already sideways. / GTA VI #Shorts | Short · original voice / yellow subtitles | 29 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=zLzQAm_8--w) |
 
-- The six videos use original creator voices and yellow subtitles.
-- YouTube publishes scheduled videos even when the laptop is off.
-- The six publication times are confirmed on YouTube.
-- This batch uses YouTube native scheduling. A recurring gaming research and rendering workflow has not been deployed.
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 1, "2026-11-25": 1, "2026-11-26": 1, "2026-11-27": 1, "2026-11-28": 1, "2026-11-29": 1}
+- A target is not a confirmed schedule. Check each row and the last worker result.
+- [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
+- Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
 
 ## Orbit Desk · YouTube
 

@@ -1,27 +1,117 @@
 {
   "key": "orbit-gaming",
   "channel": "Orbit Desk Gaming",
-  "platform": "YouTube · native scheduling",
+  "platform": "YouTube",
+  "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "repo": "LOKESHBAGADE07/creator-desk",
-  "updated": "2026-11-23T21:13:24.265745+05:30",
-  "cadence": "This batch: one Short daily, 24–29 November 2026 at 18:30 IST. Original creator audio and yellow subtitles.",
+  "updated": "2026-11-23T16:25:03.753078Z",
+  "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
-    "The six videos use original creator voices and yellow subtitles.",
-    "YouTube publishes scheduled videos even when the laptop is off.",
-    "The six publication times are confirmed on YouTube.",
-    "This batch uses YouTube native scheduling. A recurring gaming research and rendering workflow has not been deployed."
+    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 1, \"2026-11-25\": 1, \"2026-11-26\": 1, \"2026-11-27\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
+    "A target is not a confirmed schedule. Check each row and the last worker result.",
+    "[Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).",
+    "Selection learns from comparable 24–30 hour view snapshots; retention data is not connected."
   ],
   "runs": [],
   "rows": [
+    {
+      "title": "Can a bike squeeze through here? | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:09:59+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=uD9zsB5vjCE",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "The worst time to stop at a red light | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:10:39+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=4fbw7pNCB6w",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "He's done with the ocean | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:11:17+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=X4QubKM_A-Q",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "How did that ambulance get there? | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:12:04+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=MSYSEouwY9k",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Admiring the car went well | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:12:50+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=FbWdZBOlLuY",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Fresh paint. First drive | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:13:25+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=c8Bs5ph0I7A",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Does this feel like GTA IV? | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:13:32+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=iqPKrJF1fPU",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "That thing can catch air | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:14:07+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=nS6lqvrvRS0",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "Keep an eye on the other lane | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:14:13+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=ORyA-Gq3jgI",
+      "media": null,
+      "note": ""
+    },
+    {
+      "title": "The first drive is always humbling | GTA VI",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-23T11:14:40+05:30",
+      "status": "Published",
+      "url": "https://www.youtube.com/watch?v=F5u2xTTHVW8",
+      "media": null,
+      "note": ""
+    },
     {
       "title": "Yeh plane rukega? | GTA VI #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-24T18:30:00+05:30",
       "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=chsAQkHd0pM",
-      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
-      "note": "YouTube-confirmed publication time"
+      "media": null,
+      "note": ""
     },
     {
       "title": "Bas ek aur rep... | GTA VI #Shorts",
@@ -29,8 +119,8 @@
       "when": "2026-11-25T18:30:00+05:30",
       "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=NQ8-GcDuf2U",
-      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
-      "note": "YouTube-confirmed publication time"
+      "media": null,
+      "note": ""
     },
     {
       "title": "Police saamne. Ab bhaago! | GTA VI #Shorts",
@@ -38,8 +128,8 @@
       "when": "2026-11-26T18:30:00+05:30",
       "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=elka8QEyGj0",
-      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
-      "note": "YouTube-confirmed publication time"
+      "media": null,
+      "note": ""
     },
     {
       "title": "Is gaadi se escape hoga? | GTA VI #Shorts",
@@ -47,8 +137,8 @@
       "when": "2026-11-27T18:30:00+05:30",
       "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=oRyRbLoyQKY",
-      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
-      "note": "YouTube-confirmed publication time"
+      "media": null,
+      "note": ""
     },
     {
       "title": "Can he get past airport security? | GTA VI #Shorts",
@@ -56,8 +146,8 @@
       "when": "2026-11-28T18:30:00+05:30",
       "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=AXsN2sRtswM",
-      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
-      "note": "YouTube-confirmed publication time"
+      "media": null,
+      "note": ""
     },
     {
       "title": "First flight. Already sideways. | GTA VI #Shorts",
@@ -65,8 +155,53 @@
       "when": "2026-11-29T18:30:00+05:30",
       "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=zLzQAm_8--w",
-      "media": "https://github.com/LOKESHBAGADE07/creator-desk/releases/tag/gaming-2026-11-23",
-      "note": "YouTube-confirmed publication time"
+      "media": null,
+      "note": ""
     }
-  ]
+  ],
+  "daily_target": 10,
+  "confirmed_by_date": {
+    "2026-11-23": 10,
+    "2026-11-24": 1,
+    "2026-11-25": 1,
+    "2026-11-26": 1,
+    "2026-11-27": 1,
+    "2026-11-28": 1,
+    "2026-11-29": 1
+  },
+  "missing_slots": [
+    "2026-11-24T02:30:00Z",
+    "2026-11-24T04:00:00Z",
+    "2026-11-24T05:30:00Z",
+    "2026-11-24T07:00:00Z",
+    "2026-11-24T08:30:00Z",
+    "2026-11-24T10:00:00Z",
+    "2026-11-24T11:30:00Z",
+    "2026-11-24T14:30:00Z",
+    "2026-11-24T16:00:00Z",
+    "2026-11-25T02:30:00Z",
+    "2026-11-25T04:00:00Z",
+    "2026-11-25T05:30:00Z",
+    "2026-11-25T07:00:00Z",
+    "2026-11-25T08:30:00Z",
+    "2026-11-25T10:00:00Z",
+    "2026-11-25T11:30:00Z",
+    "2026-11-25T14:30:00Z",
+    "2026-11-25T16:00:00Z",
+    "2026-11-26T02:30:00Z",
+    "2026-11-26T04:00:00Z",
+    "2026-11-26T05:30:00Z",
+    "2026-11-26T07:00:00Z",
+    "2026-11-26T08:30:00Z",
+    "2026-11-26T10:00:00Z",
+    "2026-11-26T11:30:00Z",
+    "2026-11-26T14:30:00Z",
+    "2026-11-26T16:00:00Z"
+  ],
+  "worker": {
+    "state": "cloud_setup_pending",
+    "deployment": "local_only",
+    "reason": "Oracle/free server account not connected; local model validation pending"
+  },
+  "learning": {}
 }
