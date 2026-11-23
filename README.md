@@ -10,7 +10,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 23 Nov 2026, 20:29 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 23 Nov 2026, 13:07 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 23 Nov 2026, 22:29 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 23 Nov 2026, 23:11 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 23 Nov 2026, 17:48 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -20,15 +20,15 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 22 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
+| 24 Nov 2026, 08:00 | Orbit Desk Gaming | Bas ek aur rep... / GTA VI #Shorts | YouTube scheduled |
+| 24 Nov 2026, 09:30 | Orbit Desk Gaming | Police saamne. Ab bhaago! / GTA VI #Shorts | YouTube scheduled |
+| 24 Nov 2026, 11:00 | Orbit Desk Gaming | Is gaadi se escape hoga? / GTA VI #Shorts | YouTube scheduled |
+| 24 Nov 2026, 12:30 | Orbit Desk Gaming | Can he get past airport security? / GTA VI #Shorts | YouTube scheduled |
+| 24 Nov 2026, 14:00 | Orbit Desk Gaming | One crash. Instant regret. / GTA VI #Shorts | YouTube scheduled |
+| 24 Nov 2026, 15:30 | Orbit Desk Gaming | Plane mila, lekin engine damage! / GTA VI #Shorts | YouTube scheduled |
+| 24 Nov 2026, 17:00 | Orbit Desk Gaming | Landing is the hard part / GTA VI #Shorts | YouTube scheduled |
 | 24 Nov 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-11-24 | Automatic research + render at slot |
 | 24 Nov 2026, 18:30 | Orbit Desk Gaming | Yeh plane rukega? / GTA VI #Shorts | YouTube scheduled |
-| 24 Nov 2026, 19:00 | Ghar Ka Cut | Office ki kursi ka promotion | Script ready · render at slot |
-| 25 Nov 2026, 18:30 | Orbit Desk Gaming | Bas ek aur rep... / GTA VI #Shorts | YouTube scheduled |
-| 26 Nov 2026, 18:30 | Orbit Desk Gaming | Police saamne. Ab bhaago! / GTA VI #Shorts | YouTube scheduled |
-| 26 Nov 2026, 19:00 | Ghar Ka Cut | Kapdon ka remote control | Script ready · render at slot |
-| 27 Nov 2026, 18:30 | Orbit Desk Gaming | Is gaadi se escape hoga? / GTA VI #Shorts | YouTube scheduled |
-| 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
-| 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -108,14 +108,19 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | That thing can catch air / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:14 | Published | [Watch](https://www.youtube.com/watch?v=nS6lqvrvRS0) |
 | Keep an eye on the other lane / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:14 | Published | [Watch](https://www.youtube.com/watch?v=ORyA-Gq3jgI) |
 | The first drive is always humbling / GTA VI | Short · original voice / yellow subtitles | 23 Nov 2026, 11:14 | Published | [Watch](https://www.youtube.com/watch?v=F5u2xTTHVW8) |
+| Bas ek aur rep... / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 08:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=NQ8-GcDuf2U) |
+| Police saamne. Ab bhaago! / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 09:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=elka8QEyGj0) |
+| Is gaadi se escape hoga? / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 11:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=oRyRbLoyQKY) |
+| Can he get past airport security? / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 12:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=AXsN2sRtswM) |
+| One crash. Instant regret. / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 14:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=CMRDvPu-q8Q) |
+| Plane mila, lekin engine damage! / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 15:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=lJ3tRMSkoqY) |
+| Landing is the hard part / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 17:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=dl2tvkr7PxI) |
 | Yeh plane rukega? / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=chsAQkHd0pM) |
-| Bas ek aur rep... / GTA VI #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=NQ8-GcDuf2U) |
-| Police saamne. Ab bhaago! / GTA VI #Shorts | Short · original voice / yellow subtitles | 26 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=elka8QEyGj0) |
-| Is gaadi se escape hoga? / GTA VI #Shorts | Short · original voice / yellow subtitles | 27 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=oRyRbLoyQKY) |
-| Can he get past airport security? / GTA VI #Shorts | Short · original voice / yellow subtitles | 28 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=AXsN2sRtswM) |
-| First flight. Already sideways. / GTA VI #Shorts | Short · original voice / yellow subtitles | 29 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=zLzQAm_8--w) |
+| GTA mein seedhiyan bhi khud repair karo! / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 20:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=lNKMfxdiO84) |
+| First flight. Already sideways. / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 21:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=zLzQAm_8--w) |
+| GTA boat traffic: galti kiski thi? / GTA VI #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 08:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=a1NsrzIC1UA) |
 
-- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 1, "2026-11-25": 1, "2026-11-26": 1, "2026-11-27": 1, "2026-11-28": 1, "2026-11-29": 1}
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 1}
 - A target is not a confirmed schedule. Check each row and the last worker result.
 - [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
 - Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
