@@ -1,6 +1,6 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 23 Nov 2026, 23:12 IST
+Updated: 23 Nov 2026, 23:13 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
@@ -42,7 +42,7 @@ Only **YouTube scheduled / Published** rows are confirmed. Missing slots are not
 Views-based ranking starts only after enough comparable-age results; no claim of guaranteed views or revenue.
 
 Requested batch: 24 Nov: six existing + four new = 10. Fifth new clip: 25 Nov 08:00 IST. Continue targeting ten daily.
-Batch progress: **verify_in_progress**.
+Batch progress: **24_Nov_ten_confirmed**.
 
 ## Laptop batch mode
 
