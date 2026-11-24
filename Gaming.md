@@ -40,4 +40,4 @@ Batch progress: **24_Nov_ten_confirmed**.
 The Windows task checks every hour and at sign-in. Generation requires this laptop to be awake, plugged in, signed in and online. Already scheduled uploads publish on YouTube with the laptop off.
 No paid hosting or paid model API. A three-day buffer is a target, not a promise of ready videos.
 
-Latest worker issue: `First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip.`.
+Latest worker issue: `local_model_download_pending`.
