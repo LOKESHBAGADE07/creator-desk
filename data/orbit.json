@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-11-24T15:23:25.771293+05:30",
+  "updated": "2026-11-24T19:03:22.844576+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -14,18 +14,18 @@
   ],
   "runs": [
     {
+      "name": "Orbit Desk long films",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45404536356",
+      "created_at": "2026-11-24T13:32:47Z"
+    },
+    {
       "name": "Orbit Desk topic research",
       "status": "completed",
       "conclusion": "failure",
       "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45271695321",
       "created_at": "2026-11-23T21:38:15Z"
-    },
-    {
-      "name": "Orbit Desk long films",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45172939996",
-      "created_at": "2026-11-23T12:17:49Z"
     }
   ],
   "rows": [
@@ -165,15 +165,6 @@
       "note": ""
     },
     {
-      "title": "JPL asteroid weekly edition · 2026-11-24",
-      "format": "Short",
-      "when": "2026-11-24T18:00:00+05:30",
-      "status": "Automatic research + render at slot",
-      "url": null,
-      "media": null,
-      "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
-    },
-    {
       "title": "JPL asteroid weekly edition · 2026-12-01",
       "format": "Short",
       "when": "2026-12-01T18:00:00+05:30",
@@ -195,6 +186,15 @@
       "title": "JPL asteroid weekly edition · 2026-12-15",
       "format": "Short",
       "when": "2026-12-15T18:00:00+05:30",
+      "status": "Automatic research + render at slot",
+      "url": null,
+      "media": null,
+      "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
+    },
+    {
+      "title": "JPL asteroid weekly edition · 2026-12-22",
+      "format": "Short",
+      "when": "2026-12-22T18:00:00+05:30",
       "status": "Automatic research + render at slot",
       "url": null,
       "media": null,
