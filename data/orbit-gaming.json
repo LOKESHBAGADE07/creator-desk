@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-23T17:45:16.783789Z",
+  "updated": "2026-11-24T05:24:17.022314Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 1}",
@@ -229,13 +229,23 @@
     "2026-11-26T11:30:00Z",
     "2026-11-26T13:00:00Z",
     "2026-11-26T14:30:00Z",
-    "2026-11-26T16:00:00Z"
+    "2026-11-26T16:00:00Z",
+    "2026-11-27T02:30:00Z",
+    "2026-11-27T04:00:00Z",
+    "2026-11-27T05:30:00Z",
+    "2026-11-27T07:00:00Z",
+    "2026-11-27T08:30:00Z",
+    "2026-11-27T10:00:00Z",
+    "2026-11-27T11:30:00Z",
+    "2026-11-27T13:00:00Z",
+    "2026-11-27T14:30:00Z",
+    "2026-11-27T16:00:00Z"
   ],
   "worker": {
     "state": "initializing_local_model",
-    "reason": "local_model_download_pending",
-    "at": "2026-11-23T17:45:16.780004Z",
-    "deployment": "windows_scheduled_batches"
+    "at": "2026-11-24T05:24:17.017020Z",
+    "deployment": "windows_scheduled_batches",
+    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
   },
   "learning": {},
   "last_clip_error": null,
