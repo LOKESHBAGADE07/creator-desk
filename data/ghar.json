@@ -4,7 +4,7 @@
   "platform": "Facebook",
   "public": "https://www.facebook.com/profile.php?id=61596157083305",
   "repo": "LOKESHBAGADE07/ghar-ka-cut",
-  "updated": "2026-11-25T03:55:44.294068+05:30",
+  "updated": "2026-11-25T04:43:02.632553+05:30",
   "cadence": "Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.",
   "warnings": [
     "Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.",
@@ -15,8 +15,8 @@
       "name": "Ghar Ka Cut Reels",
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/44949688990",
-      "created_at": "2026-11-21T21:05:21Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/45507762247",
+      "created_at": "2026-11-24T23:11:12Z"
     }
   ],
   "rows": [
@@ -105,9 +105,9 @@
       "title": "Office ki kursi ka promotion",
       "format": "Reel",
       "when": "2026-11-24T19:00:00+05:30",
-      "status": "Overdue · check publisher",
-      "url": null,
-      "media": null,
+      "status": "Published",
+      "url": "https://www.facebook.com/reel/2649016748853855",
+      "media": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-010",
       "note": "Cloud target; rendering/retries can delay it"
     },
     {

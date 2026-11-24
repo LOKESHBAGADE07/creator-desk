@@ -9,7 +9,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 25 Nov 2026, 03:57 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 25 Nov 2026, 03:55 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 25 Nov 2026, 04:43 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 24 Nov 2026, 17:10 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 25 Nov 2026, 04:12 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
@@ -28,7 +28,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 24 Nov 2026, 15:30 | Orbit Desk Gaming | Plane mila, lekin engine damage! / GTA VI #Shorts | YouTube scheduled |
 | 24 Nov 2026, 17:00 | Orbit Desk Gaming | Landing is the hard part / GTA VI #Shorts | YouTube scheduled |
 | 24 Nov 2026, 18:30 | Orbit Desk Gaming | Yeh plane rukega? / GTA VI #Shorts | YouTube scheduled |
-| 24 Nov 2026, 19:00 | Ghar Ka Cut | Office ki kursi ka promotion | Overdue · check publisher |
+| 24 Nov 2026, 20:00 | Orbit Desk Gaming | GTA mein seedhiyan bhi khud repair karo! / GTA VI #Shorts | YouTube scheduled |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -70,7 +70,7 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 
 Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 
-- [Ghar Ka Cut Reels](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/44949688990) — completed / success · 22 Nov 2026, 02:35
+- [Ghar Ka Cut Reels](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/45507762247) — completed / success · 25 Nov 2026, 04:41
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.
 | Shopping list ko bhi shopping chahiye | Reel | 17 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/1532652608922232) |
 | Print ek baar hi dabaya tha | Reel | 19 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/4758925491055364) |
 | Alarm kisliye lagaya tha | Reel | 21 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/1429128412721030) |
-| Office ki kursi ka promotion | Reel | 24 Nov 2026, 19:00 | Overdue · check publisher | — |
+| Office ki kursi ka promotion | Reel | 24 Nov 2026, 19:00 | Published | [Watch](https://www.facebook.com/reel/2649016748853855) |
 | Kapdon ka remote control | Reel | 26 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Camera on ka naya tareeka | Reel | 28 Nov 2026, 19:00 | Script ready · render at slot | — |
 | Episode 13 onwards | Reels | Not scheduled | Editorial review required | — |
@@ -163,7 +163,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
+Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
