@@ -1,12 +1,12 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 25 Nov 2026, 10:52 IST
+Updated: 25 Nov 2026, 11:31 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
 Worker: windows_scheduled_batches · initializing_local_model
 
-Unfilled target slots in the next three days: **36**
+Unfilled target slots in the next three days: **35**
 
 | Date (IST) | YouTube-confirmed | Daily target |
 |---|---:|---:|
@@ -17,7 +17,6 @@ Unfilled target slots in the next three days: **36**
 
 | Time (IST) | Video | State |
 |---|---|---|
-| 24 Nov 11:00 | [Is gaadi se escape hoga? / GTA VI #Shorts](https://www.youtube.com/watch?v=oRyRbLoyQKY) | YouTube scheduled |
 | 24 Nov 12:30 | [Can he get past airport security? / GTA VI #Shorts](https://www.youtube.com/watch?v=AXsN2sRtswM) | YouTube scheduled |
 | 24 Nov 14:00 | [One crash. Instant regret. / GTA VI #Shorts](https://www.youtube.com/watch?v=CMRDvPu-q8Q) | YouTube scheduled |
 | 24 Nov 15:30 | [Plane mila, lekin engine damage! / GTA VI #Shorts](https://www.youtube.com/watch?v=lJ3tRMSkoqY) | YouTube scheduled |
@@ -38,4 +37,4 @@ Batch progress: **24_Nov_ten_confirmed**.
 The Windows task checks every hour and at sign-in. Generation requires this laptop to be awake, plugged in, signed in and online. Already scheduled uploads publish on YouTube with the laptop off.
 No paid hosting or paid model API. A three-day buffer is a target, not a promise of ready videos.
 
-Latest worker issue: `local_model_download_pending`.
+Latest worker issue: `First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip.`.
