@@ -10,8 +10,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 25 Nov 2026, 20:09 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 25 Nov 2026, 14:02 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 25 Nov 2026, 13:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 25 Nov 2026, 18:11 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 25 Nov 2026, 22:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 26 Nov 2026, 01:04 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -20,8 +20,6 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 22 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
-| 25 Nov 2026, 17:00 | Orbit Desk Gaming | जाएगी गोली नहीं हो पाई भाई कैसे हिल रहे / Gaming #Shorts | YouTube scheduled |
-| 25 Nov 2026, 18:30 | Orbit Desk Gaming | बहुत लोग है ओ कहां भाग रहा है मेरे मेरे / Gaming #Shorts | YouTube scheduled |
 | 26 Nov 2026, 19:00 | Ghar Ka Cut | Kapdon ka remote control | Script ready · render at slot |
 | 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
@@ -29,6 +27,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 28 Nov 2026, 19:00 | Ghar Ka Cut | Camera on ka naya tareeka | Script ready · render at slot |
 | 29 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 01 Dec 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-12-01 | Automatic research + render at slot |
+| 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
+| 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -119,8 +119,8 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | GTA mein seedhiyan bhi khud repair karo! / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=lNKMfxdiO84) |
 | First flight. Already sideways. / GTA VI #Shorts | Short · original voice / yellow subtitles | 24 Nov 2026, 21:30 | Published | [Watch](https://www.youtube.com/watch?v=zLzQAm_8--w) |
 | GTA boat traffic: galti kiski thi? / GTA VI #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 08:00 | Published | [Watch](https://www.youtube.com/watch?v=a1NsrzIC1UA) |
-| जाएगी गोली नहीं हो पाई भाई कैसे हिल रहे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 17:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=N4VqCUeQy8U) |
-| बहुत लोग है ओ कहां भाग रहा है मेरे मेरे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=BsQIM33xO34) |
+| जाएगी गोली नहीं हो पाई भाई कैसे हिल रहे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 17:00 | Published | [Watch](https://www.youtube.com/watch?v=N4VqCUeQy8U) |
+| बहुत लोग है ओ कहां भाग रहा है मेरे मेरे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 18:30 | Published | [Watch](https://www.youtube.com/watch?v=BsQIM33xO34) |
 
 - Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3}
 - A target is not a confirmed schedule. Check each row and the last worker result.
@@ -131,9 +131,9 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45686292475) — completed / failure · 26 Nov 2026, 01:02
 - [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45616187862) — completed / success · 25 Nov 2026, 18:11
 - [Orbit Desk weekly Short](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45515057028) — completed / success · 25 Nov 2026, 05:33
-- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45479534738) — completed / failure · 25 Nov 2026, 01:49
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -165,7 +165,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
