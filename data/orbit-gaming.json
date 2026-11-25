@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-25T15:25:52.801394Z",
+  "updated": "2026-11-25T15:30:03.743479Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3}",
@@ -207,7 +207,7 @@
       "title": "जाएगी गोली नहीं हो पाई भाई कैसे हिल रहे | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-25T17:00:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=N4VqCUeQy8U",
       "media": null,
       "note": ""
@@ -216,7 +216,7 @@
       "title": "बहुत लोग है ओ कहां भाग रहा है मेरे मेरे | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-25T18:30:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=BsQIM33xO34",
       "media": null,
       "note": ""
@@ -261,10 +261,16 @@
     "2026-11-28T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-11-25T15:25:52.767588Z",
+    "state": "buffer_incomplete",
+    "at": "2026-11-25T15:30:03.740791Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 30,
+      "at": "2026-11-25T15:30:03.739122Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "surprise": {
@@ -277,11 +283,16 @@
     }
   },
   "last_clip_error": {
-    "clip": "ea9df2391b62915d",
+    "clip": "347ae418acce026a",
     "reason": "editorial_quality_rejected",
-    "at": "2026-11-25T08:03:23.992300Z"
+    "at": "2026-11-25T15:28:57.502887Z"
   },
-  "source_errors": [],
+  "source_errors": [
+    {
+      "source": "kLtC28TSAv4",
+      "reason": "HTTPError"
+    }
+  ],
   "requested_batch": {
     "description": "24 Nov: six existing + four new = 10. Fifth new clip: 25 Nov 08:00 IST. Continue targeting ten daily.",
     "state": "24_Nov_ten_confirmed",
