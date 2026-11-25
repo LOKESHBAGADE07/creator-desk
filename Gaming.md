@@ -1,6 +1,6 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 25 Nov 2026, 21:00 IST
+Updated: 25 Nov 2026, 21:34 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
@@ -16,7 +16,6 @@ Unfilled target slots in the next three days: **30**
 
 | Time (IST) | Video | State |
 |---|---|---|
-| 24 Nov 21:30 | [First flight. Already sideways. / GTA VI #Shorts](https://www.youtube.com/watch?v=zLzQAm_8--w) | Published |
 | 25 Nov 08:00 | [GTA boat traffic: galti kiski thi? / GTA VI #Shorts](https://www.youtube.com/watch?v=a1NsrzIC1UA) | Published |
 | 25 Nov 17:00 | [जाएगी गोली नहीं हो पाई भाई कैसे हिल रहे / Gaming #Shorts](https://www.youtube.com/watch?v=N4VqCUeQy8U) | Published |
 | 25 Nov 18:30 | [बहुत लोग है ओ कहां भाग रहा है मेरे मेरे / Gaming #Shorts](https://www.youtube.com/watch?v=BsQIM33xO34) | Published |
