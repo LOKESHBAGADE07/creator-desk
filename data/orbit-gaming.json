@@ -4,10 +4,10 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-26T09:07:41.954983Z",
+  "updated": "2026-11-26T14:20:08.105877Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
-    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3}",
+    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1}",
     "A target is not a confirmed schedule. Check each row and the last worker result.",
     "[Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).",
     "Selection learns from comparable 24–30 hour view snapshots; retention data is not connected."
@@ -225,7 +225,7 @@
       "title": "कैसे प्लेन चला रहा है ओके आई थिंक सो | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-26T20:00:00+05:30",
-      "status": "YouTube processing",
+      "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=ACf0Xy0x_Z0",
       "media": null,
       "note": "media_generation_failed"
@@ -235,11 +235,10 @@
   "confirmed_by_date": {
     "2026-11-23": 10,
     "2026-11-24": 10,
-    "2026-11-25": 3
+    "2026-11-25": 3,
+    "2026-11-26": 1
   },
   "missing_slots": [
-    "2026-11-26T13:00:00Z",
-    "2026-11-26T16:00:00Z",
     "2026-11-27T02:30:00Z",
     "2026-11-27T04:00:00Z",
     "2026-11-27T05:30:00Z",
@@ -272,16 +271,10 @@
     "2026-11-29T16:00:00Z"
   ],
   "worker": {
-    "state": "buffer_incomplete",
-    "at": "2026-11-26T09:07:41.953115Z",
-    "mode": "run",
-    "last_cycle": {
-      "attempted": 3,
-      "unfilled_slots": 32,
-      "at": "2026-11-26T09:07:41.951579Z"
-    },
+    "state": "initializing_local_model",
+    "at": "2026-11-26T14:20:08.099541Z",
     "deployment": "windows_scheduled_batches",
-    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
+    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
   },
   "learning": {
     "surprise": {
@@ -294,9 +287,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "edf22a02fdfff3d8",
-    "reason": "editorial_quality_rejected",
-    "at": "2026-11-26T09:06:39.437641Z"
+    "clip": "0b8e29a2d6cb3bf6",
+    "reason": "media_generation_failed",
+    "at": "2026-11-26T10:02:12.649794Z"
   },
   "source_errors": [
     {
