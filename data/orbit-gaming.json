@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-26T09:01:24.321988Z",
+  "updated": "2026-11-26T09:07:41.954983Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3}",
@@ -220,6 +220,15 @@
       "url": "https://www.youtube.com/watch?v=BsQIM33xO34",
       "media": null,
       "note": ""
+    },
+    {
+      "title": "कैसे प्लेन चला रहा है ओके आई थिंक सो | Gaming #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-11-26T20:00:00+05:30",
+      "status": "YouTube processing",
+      "url": "https://www.youtube.com/watch?v=ACf0Xy0x_Z0",
+      "media": null,
+      "note": "media_generation_failed"
     }
   ],
   "daily_target": 10,
@@ -230,7 +239,6 @@
   },
   "missing_slots": [
     "2026-11-26T13:00:00Z",
-    "2026-11-26T14:30:00Z",
     "2026-11-26T16:00:00Z",
     "2026-11-27T02:30:00Z",
     "2026-11-27T04:00:00Z",
@@ -264,10 +272,16 @@
     "2026-11-29T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-11-26T09:01:24.317719Z",
+    "state": "buffer_incomplete",
+    "at": "2026-11-26T09:07:41.953115Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 32,
+      "at": "2026-11-26T09:07:41.951579Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "surprise": {
@@ -280,9 +294,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "4e7242c279dcae09",
+    "clip": "edf22a02fdfff3d8",
     "reason": "editorial_quality_rejected",
-    "at": "2026-11-26T08:03:28.064329Z"
+    "at": "2026-11-26T09:06:39.437641Z"
   },
   "source_errors": [
     {
