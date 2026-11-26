@@ -4,7 +4,7 @@
   "platform": "Facebook",
   "public": "https://www.facebook.com/profile.php?id=61596157083305",
   "repo": "LOKESHBAGADE07/ghar-ka-cut",
-  "updated": "2026-11-27T03:00:17.296773+05:30",
+  "updated": "2026-11-27T04:00:51.678985+05:30",
   "cadence": "Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.",
   "warnings": [
     "Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.",
@@ -15,8 +15,8 @@
       "name": "Ghar Ka Cut Reels",
       "status": "completed",
       "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/45515199147",
-      "created_at": "2026-11-25T00:04:45Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions/runs/45905081907",
+      "created_at": "2026-11-26T22:29:13Z"
     }
   ],
   "rows": [
@@ -114,9 +114,9 @@
       "title": "Kapdon ka remote control",
       "format": "Reel",
       "when": "2026-11-26T19:00:00+05:30",
-      "status": "Overdue · check publisher",
-      "url": null,
-      "media": null,
+      "status": "Published",
+      "url": "https://www.facebook.com/reel/2244245463139211",
+      "media": "https://github.com/LOKESHBAGADE07/ghar-ka-cut/releases/tag/episode-011",
       "note": "Cloud target; rendering/retries can delay it"
     },
     {
