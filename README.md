@@ -9,8 +9,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 27 Nov 2026, 06:11 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 27 Nov 2026, 05:29 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 26 Nov 2026, 19:54 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 27 Nov 2026, 14:00 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 27 Nov 2026, 13:39 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 27 Nov 2026, 03:00 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -20,7 +20,6 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 22 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
-| 26 Nov 2026, 20:00 | Orbit Desk Gaming | कैसे प्लेन चला रहा है ओके आई थिंक सो / Gaming #Shorts | YouTube scheduled |
 | 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 28 Nov 2026, 18:30 | Orbit Desk | Webb ko thande space mein bhi fridge kyun chahiye? | YouTube scheduled |
@@ -29,6 +28,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 01 Dec 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-12-01 | Automatic research + render at slot |
 | 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
 | 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
+| 05 Dec 2026, 18:30 | Orbit Desk | Taare ki roshni ghati: naya grah mila ya dhokha? | YouTube scheduled |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -124,7 +124,7 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | GTA boat traffic: galti kiski thi? / GTA VI #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 08:00 | Published | [Watch](https://www.youtube.com/watch?v=a1NsrzIC1UA) |
 | जाएगी गोली नहीं हो पाई भाई कैसे हिल रहे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 17:00 | Published | [Watch](https://www.youtube.com/watch?v=N4VqCUeQy8U) |
 | बहुत लोग है ओ कहां भाग रहा है मेरे मेरे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 18:30 | Published | [Watch](https://www.youtube.com/watch?v=BsQIM33xO34) |
-| कैसे प्लेन चला रहा है ओके आई थिंक सो / Gaming #Shorts | Short · original voice / yellow subtitles | 26 Nov 2026, 20:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=ACf0Xy0x_Z0) |
+| कैसे प्लेन चला रहा है ओके आई थिंक सो / Gaming #Shorts | Short · original voice / yellow subtitles | 26 Nov 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=ACf0Xy0x_Z0) |
 
 - Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1}
 - A target is not a confirmed schedule. Check each row and the last worker result.
