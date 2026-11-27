@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 27 Nov 2026, 15:38 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 27 Nov 2026, 19:32 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 27 Nov 2026, 14:00 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 27 Nov 2026, 13:39 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 27 Nov 2026, 17:32 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
@@ -20,7 +20,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 20 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 20 Nov 2026, 20:00 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
 | 22 Nov 2026, 19:30 | Brand Ki File | Costco · automatic documentary slot | Overdue · check workflow |
-| 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
+| 27 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Overdue · check workflow |
 | 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 28 Nov 2026, 18:30 | Orbit Desk | Webb ko thande space mein bhi fridge kyun chahiye? | YouTube scheduled |
 | 28 Nov 2026, 19:00 | Ghar Ka Cut | Camera on ka naya tareeka | Script ready · render at slot |
@@ -34,7 +34,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/45979489543) — completed / failure · 27 Nov 2026, 15:37
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/46012176431) — completed / failure · 27 Nov 2026, 19:31
 - [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/45979427448) — completed / failure · 27 Nov 2026, 15:37
 
 | Video | Format | Target time (IST) | State | Open |
@@ -48,7 +48,7 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | Costco · automatic documentary slot | YouTube Film | 20 Nov 2026, 19:30 | Overdue · check workflow | — |
 | Costco · automatic documentary slot | Facebook Reel | 20 Nov 2026, 20:00 | Overdue · check workflow | — |
 | Costco · automatic documentary slot | YouTube Short | 22 Nov 2026, 19:30 | Overdue · check workflow | — |
-| Nintendo · automatic documentary slot | YouTube Film | 27 Nov 2026, 19:30 | Automatic research + render pending | — |
+| Nintendo · automatic documentary slot | YouTube Film | 27 Nov 2026, 19:30 | Overdue · check workflow | — |
 | Nintendo · automatic documentary slot | Facebook Reel | 27 Nov 2026, 20:00 | Automatic research + render pending | — |
 | Nintendo · automatic documentary slot | YouTube Short | 29 Nov 2026, 19:30 | Automatic research + render pending | — |
 | LEGO · automatic documentary slot | YouTube Film | 04 Dec 2026, 19:30 | Automatic research + render pending | — |
@@ -169,7 +169,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
+Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
