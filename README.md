@@ -8,9 +8,9 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 28 Nov 2026, 13:20 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 28 Nov 2026, 14:57 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 28 Nov 2026, 13:17 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 27 Nov 2026, 13:39 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 28 Nov 2026, 14:52 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 28 Nov 2026, 13:17 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -24,18 +24,18 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Overdue · check workflow |
 | 28 Nov 2026, 18:30 | Orbit Desk | Webb ko thande space mein bhi fridge kyun chahiye? | YouTube scheduled |
 | 28 Nov 2026, 19:00 | Ghar Ka Cut | Camera on ka naya tareeka | Script ready · render at slot |
+| 28 Nov 2026, 21:30 | Orbit Desk Gaming | ये देखो। / Gaming #Shorts | YouTube processing |
 | 29 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 01 Dec 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-12-01 | Automatic research + render at slot |
 | 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
 | 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
-| 05 Dec 2026, 18:30 | Orbit Desk | Taare ki roshni ghati: naya grah mila ya dhokha? | YouTube scheduled |
 
 ## Brand Ki File · YouTube + Facebook
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/46086217617) — completed / failure · 28 Nov 2026, 05:37
-- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/45979427448) — completed / failure · 27 Nov 2026, 15:37
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/46130525828) — in_progress / pending · 28 Nov 2026, 14:57
+- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/46130491132) — completed / failure · 28 Nov 2026, 14:56
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -125,6 +125,7 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | जाएगी गोली नहीं हो पाई भाई कैसे हिल रहे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 17:00 | Published | [Watch](https://www.youtube.com/watch?v=N4VqCUeQy8U) |
 | बहुत लोग है ओ कहां भाग रहा है मेरे मेरे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 18:30 | Published | [Watch](https://www.youtube.com/watch?v=BsQIM33xO34) |
 | कैसे प्लेन चला रहा है ओके आई थिंक सो / Gaming #Shorts | Short · original voice / yellow subtitles | 26 Nov 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=ACf0Xy0x_Z0) |
+| ये देखो। / Gaming #Shorts | Short · original voice / yellow subtitles | 28 Nov 2026, 21:30 | YouTube processing | [Watch](https://www.youtube.com/watch?v=wmRZ7mZt6wg) |
 
 - Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1}
 - A target is not a confirmed schedule. Check each row and the last worker result.
