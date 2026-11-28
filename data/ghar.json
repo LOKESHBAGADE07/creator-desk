@@ -4,7 +4,7 @@
   "platform": "Facebook",
   "public": "https://www.facebook.com/profile.php?id=61596157083305",
   "repo": "LOKESHBAGADE07/ghar-ka-cut",
-  "updated": "2026-11-28T13:17:27.727763+05:30",
+  "updated": "2026-11-29T01:31:19.310494+05:30",
   "cadence": "Tuesday / Thursday / Saturday, 19:00 IST. Retry 21:07.",
   "warnings": [
     "Page data-access renewal due around 2 February 2027, 00:41 IST. Reconnect earlier if Meta revokes access.",
@@ -123,7 +123,7 @@
       "title": "Camera on ka naya tareeka",
       "format": "Reel",
       "when": "2026-11-28T19:00:00+05:30",
-      "status": "Script ready · render at slot",
+      "status": "Overdue · check publisher",
       "url": null,
       "media": null,
       "note": "Cloud target; rendering/retries can delay it"
