@@ -4,10 +4,10 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-28T11:01:25.130870Z",
+  "updated": "2026-11-28T11:04:38.030937Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
-    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1}",
+    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
     "A target is not a confirmed schedule. Check each row and the last worker result.",
     "[Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).",
     "Selection learns from comparable 24–30 hour view snapshots; retention data is not connected."
@@ -243,7 +243,7 @@
       "title": "वरना कार ही नहीं ले लेता। अरे नहीं ओ ओ ओ | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-29T08:00:00+05:30",
-      "status": "YouTube processing",
+      "status": "YouTube scheduled",
       "url": "https://www.youtube.com/watch?v=nN5kt0mQ5U8",
       "media": null,
       "note": ""
@@ -255,7 +255,8 @@
     "2026-11-24": 10,
     "2026-11-25": 3,
     "2026-11-26": 1,
-    "2026-11-28": 1
+    "2026-11-28": 1,
+    "2026-11-29": 1
   },
   "missing_slots": [
     "2026-11-28T14:30:00Z",
@@ -290,10 +291,16 @@
     "2026-12-01T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-11-28T11:01:25.124718Z",
+    "state": "buffer_incomplete",
+    "at": "2026-11-28T11:04:38.028818Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 30,
+      "at": "2026-11-28T11:04:38.027933Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -310,9 +317,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "fbc04c01f9c75614",
+    "clip": "6c278a21cfcd3c49",
     "reason": "editorial_quality_rejected",
-    "at": "2026-11-28T10:12:31.153559Z"
+    "at": "2026-11-28T11:03:42.014997Z"
   },
   "source_errors": [
     {
