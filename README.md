@@ -10,8 +10,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 28 Nov 2026, 14:57 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 28 Nov 2026, 13:17 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 28 Nov 2026, 14:52 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 28 Nov 2026, 13:17 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 28 Nov 2026, 16:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 28 Nov 2026, 17:07 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -24,11 +24,11 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 27 Nov 2026, 20:00 | Brand Ki File | Nintendo · automatic documentary slot | Overdue · check workflow |
 | 28 Nov 2026, 18:30 | Orbit Desk | Webb ko thande space mein bhi fridge kyun chahiye? | YouTube scheduled |
 | 28 Nov 2026, 19:00 | Ghar Ka Cut | Camera on ka naya tareeka | Script ready · render at slot |
-| 28 Nov 2026, 21:30 | Orbit Desk Gaming | ये देखो। / Gaming #Shorts | YouTube processing |
+| 28 Nov 2026, 21:30 | Orbit Desk Gaming | ये देखो। / Gaming #Shorts | YouTube scheduled |
+| 29 Nov 2026, 08:00 | Orbit Desk Gaming | वरना कार ही नहीं ले लेता। अरे नहीं ओ ओ ओ / Gaming #Shorts | YouTube scheduled |
 | 29 Nov 2026, 19:30 | Brand Ki File | Nintendo · automatic documentary slot | Automatic research + render pending |
 | 01 Dec 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-12-01 | Automatic research + render at slot |
 | 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
-| 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
 
 ## Brand Ki File · YouTube + Facebook
 
@@ -125,9 +125,10 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | जाएगी गोली नहीं हो पाई भाई कैसे हिल रहे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 17:00 | Published | [Watch](https://www.youtube.com/watch?v=N4VqCUeQy8U) |
 | बहुत लोग है ओ कहां भाग रहा है मेरे मेरे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Nov 2026, 18:30 | Published | [Watch](https://www.youtube.com/watch?v=BsQIM33xO34) |
 | कैसे प्लेन चला रहा है ओके आई थिंक सो / Gaming #Shorts | Short · original voice / yellow subtitles | 26 Nov 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=ACf0Xy0x_Z0) |
-| ये देखो। / Gaming #Shorts | Short · original voice / yellow subtitles | 28 Nov 2026, 21:30 | YouTube processing | [Watch](https://www.youtube.com/watch?v=wmRZ7mZt6wg) |
+| ये देखो। / Gaming #Shorts | Short · original voice / yellow subtitles | 28 Nov 2026, 21:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=wmRZ7mZt6wg) |
+| वरना कार ही नहीं ले लेता। अरे नहीं ओ ओ ओ / Gaming #Shorts | Short · original voice / yellow subtitles | 29 Nov 2026, 08:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=nN5kt0mQ5U8) |
 
-- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1}
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 1}
 - A target is not a confirmed schedule. Check each row and the last worker result.
 - [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
 - Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
@@ -136,8 +137,8 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/46140755661) — completed / success · 28 Nov 2026, 17:07
 - [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/46054648750) — completed / failure · 28 Nov 2026, 00:39
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45995315584) — completed / success · 27 Nov 2026, 17:32
 - [Orbit Desk weekly Short](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/45709090270) — completed / success · 26 Nov 2026, 03:28
 
 | Video | Format | Target time (IST) | State | Open |
@@ -170,7 +171,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
