@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-28T12:05:26.131000Z",
+  "updated": "2026-11-29T06:01:24.642243Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
@@ -234,7 +234,7 @@
       "title": "ये देखो। | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-28T21:30:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=wmRZ7mZt6wg",
       "media": null,
       "note": ""
@@ -243,7 +243,7 @@
       "title": "वरना कार ही नहीं ले लेता। अरे नहीं ओ ओ ओ | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-29T08:00:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=nN5kt0mQ5U8",
       "media": null,
       "note": ""
@@ -259,10 +259,6 @@
     "2026-11-29": 1
   },
   "missing_slots": [
-    "2026-11-29T04:00:00Z",
-    "2026-11-29T05:30:00Z",
-    "2026-11-29T07:00:00Z",
-    "2026-11-29T08:30:00Z",
     "2026-11-29T10:00:00Z",
     "2026-11-29T11:30:00Z",
     "2026-11-29T13:00:00Z",
@@ -287,19 +283,23 @@
     "2026-12-01T11:30:00Z",
     "2026-12-01T13:00:00Z",
     "2026-12-01T14:30:00Z",
-    "2026-12-01T16:00:00Z"
+    "2026-12-01T16:00:00Z",
+    "2026-12-02T02:30:00Z",
+    "2026-12-02T04:00:00Z",
+    "2026-12-02T05:30:00Z",
+    "2026-12-02T07:00:00Z",
+    "2026-12-02T08:30:00Z",
+    "2026-12-02T10:00:00Z",
+    "2026-12-02T11:30:00Z",
+    "2026-12-02T13:00:00Z",
+    "2026-12-02T14:30:00Z",
+    "2026-12-02T16:00:00Z"
   ],
   "worker": {
-    "state": "buffer_incomplete",
-    "at": "2026-11-28T12:05:26.114502Z",
-    "mode": "run",
-    "last_cycle": {
-      "attempted": 3,
-      "unfilled_slots": 29,
-      "at": "2026-11-28T12:05:26.089182Z"
-    },
+    "state": "initializing_local_model",
+    "at": "2026-11-29T06:01:24.637117Z",
     "deployment": "windows_scheduled_batches",
-    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
+    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
   },
   "learning": {
     "escape": {
@@ -316,25 +316,29 @@
     }
   },
   "last_clip_error": {
-    "clip": "30f1f58b685c8f0f",
+    "clip": "7f6807e0ca44515d",
     "reason": "editorial_quality_rejected",
-    "at": "2026-11-28T12:04:02.421455Z"
+    "at": "2026-11-29T05:42:41.380888Z"
   },
   "source_errors": [
     {
-      "source": "pZaKwuPHu_U",
+      "source": "cszkwxJLtpY",
       "reason": "HTTPError"
     },
     {
-      "source": "vYTFTe6IBr0",
+      "source": "0W2ZqeiPS0M",
       "reason": "HTTPError"
     },
     {
-      "source": "81dKIhejsvU",
+      "source": "MojxbbUYI1Y",
       "reason": "HTTPError"
     },
     {
-      "source": "C0vKuXvkW9c",
+      "source": "CujUkzta4T8",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "MNqCvRjStMg",
       "reason": "HTTPError"
     }
   ],
