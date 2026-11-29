@@ -4,7 +4,7 @@
   "platform": "YouTube + Facebook",
   "public": "https://www.youtube.com/@BrandKiFileHindi",
   "repo": "LOKESHBAGADE07/brand-ki-file",
-  "updated": "2026-11-30T02:02:06.794845+05:30",
+  "updated": "2026-11-30T04:14:58.111747+05:30",
   "cadence": "Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.",
   "warnings": [
     "Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.",
@@ -17,8 +17,8 @@
       "name": "Brand Ki File publishing",
       "status": "completed",
       "conclusion": "failure",
-      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/46268289480",
-      "created_at": "2026-11-29T13:35:43Z"
+      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/46319455715",
+      "created_at": "2026-11-29T22:44:29Z"
     },
     {
       "name": "Brand Ki File production",
