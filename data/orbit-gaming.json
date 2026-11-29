@@ -4,10 +4,10 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-29T13:23:33.226759Z",
+  "updated": "2026-11-29T13:29:03.251546Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
-    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 1}",
+    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2}",
     "A target is not a confirmed schedule. Check each row and the last worker result.",
     "[Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).",
     "Selection learns from comparable 24–30 hour view snapshots; retention data is not connected."
@@ -252,7 +252,7 @@
       "title": "जमीन की धजिया उड़ा दी। शिट इसको प्लीज | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-11-29T18:30:00+05:30",
-      "status": "YouTube processing",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=L4kOgkoPbmU",
       "media": null,
       "note": ""
@@ -265,7 +265,7 @@
     "2026-11-25": 3,
     "2026-11-26": 1,
     "2026-11-28": 1,
-    "2026-11-29": 1
+    "2026-11-29": 2
   },
   "missing_slots": [
     "2026-11-30T02:30:00Z",
@@ -300,10 +300,16 @@
     "2026-12-02T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-11-29T13:23:33.187736Z",
+    "state": "buffer_incomplete",
+    "at": "2026-11-29T13:29:03.244550Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 30,
+      "at": "2026-11-29T13:29:03.241393Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -320,29 +326,25 @@
     }
   },
   "last_clip_error": {
-    "clip": "937d7936f6059ec7",
+    "clip": "b96af8c7bef57a8d",
     "reason": "editorial_quality_rejected",
-    "at": "2026-11-29T08:06:20.088092Z"
+    "at": "2026-11-29T13:27:44.097444Z"
   },
   "source_errors": [
     {
-      "source": "cszkwxJLtpY",
+      "source": "pZaKwuPHu_U",
       "reason": "HTTPError"
     },
     {
-      "source": "0W2ZqeiPS0M",
+      "source": "vYTFTe6IBr0",
       "reason": "HTTPError"
     },
     {
-      "source": "MojxbbUYI1Y",
+      "source": "81dKIhejsvU",
       "reason": "HTTPError"
     },
     {
-      "source": "CujUkzta4T8",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "MNqCvRjStMg",
+      "source": "C0vKuXvkW9c",
       "reason": "HTTPError"
     }
   ],
