@@ -1,24 +1,24 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 28 Nov 2026, 17:35 IST
+Updated: 29 Nov 2026, 11:31 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
-Worker: windows_scheduled_batches · buffer_incomplete
+Worker: windows_scheduled_batches · initializing_local_model
 
-Unfilled target slots in the next three days: **29**
+Unfilled target slots in the next three days: **35**
 
 | Date (IST) | YouTube-confirmed | Daily target |
 |---|---:|---:|
-| 2026-11-28 | 1 | 10 |
 | 2026-11-29 | 1 | 10 |
 | 2026-11-30 | 0 | 10 |
 | 2026-12-01 | 0 | 10 |
+| 2026-12-02 | 0 | 10 |
 
 | Time (IST) | Video | State |
 |---|---|---|
-| 28 Nov 21:30 | [ये देखो। / Gaming #Shorts](https://www.youtube.com/watch?v=wmRZ7mZt6wg) | YouTube scheduled |
-| 29 Nov 08:00 | [वरना कार ही नहीं ले लेता। अरे नहीं ओ ओ ओ / Gaming #Shorts](https://www.youtube.com/watch?v=nN5kt0mQ5U8) | YouTube scheduled |
+| 28 Nov 21:30 | [ये देखो। / Gaming #Shorts](https://www.youtube.com/watch?v=wmRZ7mZt6wg) | Published |
+| 29 Nov 08:00 | [वरना कार ही नहीं ले लेता। अरे नहीं ओ ओ ओ / Gaming #Shorts](https://www.youtube.com/watch?v=nN5kt0mQ5U8) | Published |
 
 Only **YouTube scheduled / Published** rows are confirmed. Missing slots are not uploads.
 Views-based ranking starts only after enough comparable-age results; no claim of guaranteed views or revenue.
@@ -31,6 +31,6 @@ Batch progress: **24_Nov_ten_confirmed**.
 The Windows task checks every hour and at sign-in. Generation requires this laptop to be awake, plugged in, signed in and online. Already scheduled uploads publish on YouTube with the laptop off.
 No paid hosting or paid model API. A three-day buffer is a target, not a promise of ready videos.
 
-Latest worker issue: `Some target slots still have no confirmed upload; see clip/source errors.`.
+Latest worker issue: `First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip.`.
 
 Latest skipped clip: `editorial_quality_rejected`.
