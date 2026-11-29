@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-11-29T17:01:23.892705Z",
+  "updated": "2026-11-29T17:05:13.774829Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2}",
@@ -300,10 +300,16 @@
     "2026-12-02T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-11-29T17:01:23.882670Z",
+    "state": "buffer_incomplete",
+    "at": "2026-11-29T17:05:13.773119Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 30,
+      "at": "2026-11-29T17:05:13.772317Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -324,9 +330,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "d1fadced5eaaecc2",
+    "clip": "5c77249c5d9ff864",
     "reason": "editorial_quality_rejected",
-    "at": "2026-11-29T16:03:50.837217Z"
+    "at": "2026-11-29T17:04:02.337922Z"
   },
   "source_errors": [
     {
