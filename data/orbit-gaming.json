@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-01T08:12:57.552816Z",
+  "updated": "2026-12-01T08:18:33.794275Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2}",
@@ -304,10 +304,16 @@
     "2026-12-04T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-01T08:12:57.529423Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-01T08:18:33.792186Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 34,
+      "at": "2026-12-01T08:18:33.791163Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -328,33 +334,29 @@
     }
   },
   "last_clip_error": {
-    "clip": "543e05157fbd4262",
+    "clip": "8e48c273209e5f49",
     "reason": "editorial_quality_rejected",
-    "at": "2026-11-30T13:03:28.154694Z"
+    "at": "2026-12-01T08:17:27.070081Z"
   },
   "source_errors": [
     {
-      "source": "IZLoPZe9HIw",
+      "source": "GhpdVirWp3Q",
       "reason": "HTTPError"
     },
     {
-      "source": "-Zor8iVIMyI",
+      "source": "2On85aZ8joM",
       "reason": "HTTPError"
     },
     {
-      "source": "BhhH6HKE6PQ",
+      "source": "TNsEPkCPqfI",
       "reason": "HTTPError"
     },
     {
-      "source": "bZpWH1eSUE4",
+      "source": "AOcnLQGQP20",
       "reason": "HTTPError"
     },
     {
-      "source": "CxPdVkNG9hQ",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "4v7poogaAOY",
+      "source": "lxzY-6NhHSg",
       "reason": "HTTPError"
     }
   ],
