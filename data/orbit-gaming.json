@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-02T07:01:27.126141Z",
+  "updated": "2026-12-02T07:02:07.864714Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2}",
@@ -304,10 +304,10 @@
     "2026-12-05T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-02T07:01:27.119362Z",
-    "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "state": "needs_attention",
+    "reason": "ConnectionError",
+    "at": "2026-12-02T07:02:07.859264Z",
+    "deployment": "windows_scheduled_batches"
   },
   "learning": {
     "escape": {
