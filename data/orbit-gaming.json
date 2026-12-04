@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-04T09:17:45.450148Z",
+  "updated": "2026-12-04T09:33:05.875064Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2}",
@@ -256,6 +256,15 @@
       "url": "https://www.youtube.com/watch?v=L4kOgkoPbmU",
       "media": null,
       "note": ""
+    },
+    {
+      "title": "क्यों तोड़ता है बे? आ लग गई पुलिस। टू | Gaming #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-12-04T20:00:00+05:30",
+      "status": "YouTube processing",
+      "url": "https://www.youtube.com/watch?v=sglvfXQ_HOc",
+      "media": null,
+      "note": ""
     }
   ],
   "daily_target": 10,
@@ -269,7 +278,6 @@
   },
   "missing_slots": [
     "2026-12-04T13:00:00Z",
-    "2026-12-04T14:30:00Z",
     "2026-12-04T16:00:00Z",
     "2026-12-05T02:30:00Z",
     "2026-12-05T04:00:00Z",
@@ -303,10 +311,16 @@
     "2026-12-07T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-04T09:17:45.436869Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-04T09:33:05.871515Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 32,
+      "at": "2026-12-04T09:33:05.870375Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -327,32 +341,11 @@
     }
   },
   "last_clip_error": {
-    "clip": "c66157d1507d21ef",
+    "clip": "6ef502c46d616e03",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-01T09:03:50.989961Z"
+    "at": "2026-12-04T09:31:35.259158Z"
   },
-  "source_errors": [
-    {
-      "source": "GhpdVirWp3Q",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "2On85aZ8joM",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "TNsEPkCPqfI",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "AOcnLQGQP20",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "lxzY-6NhHSg",
-      "reason": "HTTPError"
-    }
-  ],
+  "source_errors": [],
   "requested_batch": {
     "description": "24 Nov: six existing + four new = 10. Fifth new clip: 25 Nov 08:00 IST. Continue targeting ten daily.",
     "state": "24_Nov_ten_confirmed",
