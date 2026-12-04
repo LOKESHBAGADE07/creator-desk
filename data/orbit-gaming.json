@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-04T16:30:06.685518Z",
+  "updated": "2026-12-04T16:35:14.527219Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1}",
@@ -261,7 +261,7 @@
       "title": "क्यों तोड़ता है बे? आ लग गई पुलिस। टू | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-12-04T20:00:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=sglvfXQ_HOc",
       "media": null,
       "note": ""
@@ -310,10 +310,16 @@
     "2026-12-07T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-04T16:30:06.676565Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-04T16:35:14.524956Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 30,
+      "at": "2026-12-04T16:35:14.523999Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -334,9 +340,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "15ee9a5296d10881",
+    "clip": "966511d95a1380b8",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-04T10:04:26.658528Z"
+    "at": "2026-12-04T16:34:07.960034Z"
   },
   "source_errors": [],
   "requested_batch": {
