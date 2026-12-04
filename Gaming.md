@@ -1,19 +1,19 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 02 Dec 2026, 12:32 IST
+Updated: 04 Dec 2026, 14:47 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
-Worker: windows_scheduled_batches · needs_attention
+Worker: windows_scheduled_batches · initializing_local_model
 
-Unfilled target slots in the next three days: **34**
+Unfilled target slots in the next three days: **33**
 
 | Date (IST) | YouTube-confirmed | Daily target |
 |---|---:|---:|
-| 2026-12-02 | 0 | 10 |
-| 2026-12-03 | 0 | 10 |
 | 2026-12-04 | 0 | 10 |
 | 2026-12-05 | 0 | 10 |
+| 2026-12-06 | 0 | 10 |
+| 2026-12-07 | 0 | 10 |
 
 | Time (IST) | Video | State |
 |---|---|---|
@@ -29,6 +29,6 @@ Batch progress: **24_Nov_ten_confirmed**.
 The Windows task checks every hour and at sign-in. Generation requires this laptop to be awake, plugged in, signed in and online. Already scheduled uploads publish on YouTube with the laptop off.
 No paid hosting or paid model API. A three-day buffer is a target, not a promise of ready videos.
 
-Latest worker issue: `ConnectionError`.
+Latest worker issue: `First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip.`.
 
 Latest skipped clip: `editorial_quality_rejected`.
