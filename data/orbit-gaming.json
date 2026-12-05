@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-05T10:46:13.559561Z",
+  "updated": "2026-12-05T10:54:37.130728Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3}",
@@ -279,7 +279,7 @@
       "title": "अरे तो यार इतनी तो ठुक गई यार। मैं क्या | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-12-05T11:00:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=BC1YgnB2o4Y",
       "media": null,
       "note": ""
@@ -288,7 +288,7 @@
       "title": "लग रही है लग रही है यहीं से कूद जा यहीं | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-12-05T15:30:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=hRzA4ygRTpY",
       "media": null,
       "note": ""
@@ -340,10 +340,16 @@
     "2026-12-08T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-05T10:46:13.443046Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-05T10:54:37.127659Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 32,
+      "at": "2026-12-05T10:54:37.125966Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -364,9 +370,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "dc8e30d41f628c4f",
+    "clip": "95d01350028fc85e",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-05T05:03:49.512753Z"
+    "at": "2026-12-05T10:52:46.291249Z"
   },
   "source_errors": [],
   "requested_batch": {
