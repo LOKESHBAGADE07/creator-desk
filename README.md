@@ -10,8 +10,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 05 Dec 2026, 02:22 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 05 Dec 2026, 02:19 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 04 Dec 2026, 22:45 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 05 Dec 2026, 02:19 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 05 Dec 2026, 10:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 05 Dec 2026, 13:14 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -25,8 +25,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 29 Nov 2026, 19:30 | Brand Ki File | Taash Se Video Games Tak: Nintendo Ka Format Change | Overdue · check workflow |
 | 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
-| 05 Dec 2026, 08:00 | Orbit Desk Gaming | यार सामने वो पुलिस है बस उसकी दिक्कत है / Gaming #Shorts | YouTube scheduled |
-| 05 Dec 2026, 11:00 | Orbit Desk Gaming | अरे तो यार इतनी तो ठुक गई यार। मैं क्या / Gaming #Shorts | YouTube processing |
+| 05 Dec 2026, 11:00 | Orbit Desk Gaming | अरे तो यार इतनी तो ठुक गई यार। मैं क्या / Gaming #Shorts | YouTube scheduled |
+| 05 Dec 2026, 15:30 | Orbit Desk Gaming | लग रही है लग रही है यहीं से कूद जा यहीं / Gaming #Shorts | YouTube scheduled |
 | 05 Dec 2026, 18:30 | Orbit Desk | Taare ki roshni ghati: naya grah mila ya dhokha? | YouTube scheduled |
 | 06 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
 
@@ -132,10 +132,11 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | वरना कार ही नहीं ले लेता। अरे नहीं ओ ओ ओ / Gaming #Shorts | Short · original voice / yellow subtitles | 29 Nov 2026, 08:00 | Published | [Watch](https://www.youtube.com/watch?v=nN5kt0mQ5U8) |
 | जमीन की धजिया उड़ा दी। शिट इसको प्लीज / Gaming #Shorts | Short · original voice / yellow subtitles | 29 Nov 2026, 18:30 | Published | [Watch](https://www.youtube.com/watch?v=L4kOgkoPbmU) |
 | क्यों तोड़ता है बे? आ लग गई पुलिस। टू / Gaming #Shorts | Short · original voice / yellow subtitles | 04 Dec 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=sglvfXQ_HOc) |
-| यार सामने वो पुलिस है बस उसकी दिक्कत है / Gaming #Shorts | Short · original voice / yellow subtitles | 05 Dec 2026, 08:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=18lTWYgoLCs) |
-| अरे तो यार इतनी तो ठुक गई यार। मैं क्या / Gaming #Shorts | Short · original voice / yellow subtitles | 05 Dec 2026, 11:00 | YouTube processing | [Watch](https://www.youtube.com/watch?v=BC1YgnB2o4Y) |
+| यार सामने वो पुलिस है बस उसकी दिक्कत है / Gaming #Shorts | Short · original voice / yellow subtitles | 05 Dec 2026, 08:00 | Published | [Watch](https://www.youtube.com/watch?v=18lTWYgoLCs) |
+| अरे तो यार इतनी तो ठुक गई यार। मैं क्या / Gaming #Shorts | Short · original voice / yellow subtitles | 05 Dec 2026, 11:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=BC1YgnB2o4Y) |
+| लग रही है लग रही है यहीं से कूद जा यहीं / Gaming #Shorts | Short · original voice / yellow subtitles | 05 Dec 2026, 15:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=hRzA4ygRTpY) |
 
-- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 1}
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3}
 - A target is not a confirmed schedule. Check each row and the last worker result.
 - [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
 - Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
@@ -179,7 +180,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
