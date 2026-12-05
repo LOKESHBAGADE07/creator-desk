@@ -11,7 +11,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 05 Dec 2026, 19:01 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 05 Dec 2026, 13:14 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 05 Dec 2026, 17:35 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 05 Dec 2026, 17:16 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 05 Dec 2026, 23:53 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -25,7 +25,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 29 Nov 2026, 19:30 | Brand Ki File | Taash Se Video Games Tak: Nintendo Ka Format Change | Overdue · check workflow |
 | 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
-| 05 Dec 2026, 18:30 | Orbit Desk | Taare ki roshni ghati: naya grah mila ya dhokha? | YouTube scheduled |
+| 05 Dec 2026, 18:30 | Orbit Desk | Taare ki roshni ghati: naya grah mila ya dhokha? | Awaiting publication confirmation |
 | 06 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
 | 08 Dec 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-12-08 | Automatic research + render at slot |
 | 11 Dec 2026, 19:30 | Brand Ki File | IKEA · automatic documentary slot | Automatic research + render pending |
@@ -145,8 +145,8 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/47553308235) — completed / failure · 05 Dec 2026, 23:52
 - [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/47516164172) — completed / success · 05 Dec 2026, 17:16
-- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/47396227338) — completed / failure · 04 Dec 2026, 23:47
 - [Orbit Desk weekly Short](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/47136747534) — completed / success · 03 Dec 2026, 20:47
 
 | Video | Format | Target time (IST) | State | Open |
@@ -159,7 +159,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | VIKRAM vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-vikram-v3) |
 | Webb ko thande space mein bhi fridge kyun chahiye? | Long film | 29 Nov 2026, 02:19 | Published | [Watch](https://www.youtube.com/watch?v=HkUXmG7J87w) |
 | WEBB-COLD vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-webb-cold) |
-| Taare ki roshni ghati: naya grah mila ya dhokha? | Long film | 05 Dec 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=Kgr0EY0kBUs) |
+| Taare ki roshni ghati: naya grah mila ya dhokha? | Long film | 05 Dec 2026, 18:30 | Awaiting publication confirmation | [Watch](https://www.youtube.com/watch?v=Kgr0EY0kBUs) |
 | EXOPLANET-DIP vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-exoplanet-dip) |
 | Mars par halka helicopter udana itna mushkil kyun tha? | Long film | 12 Dec 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=fnK8f6OWhNw) |
 | INGENUITY-THIN-AIR vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-ingenuity-thin-air) |
@@ -180,7 +180,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
