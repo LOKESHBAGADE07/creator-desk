@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 05 Dec 2026, 13:18 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 05 Dec 2026, 15:17 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 05 Dec 2026, 13:14 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 05 Dec 2026, 10:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 05 Dec 2026, 13:14 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
@@ -34,8 +34,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/47406324907) — completed / failure · 05 Dec 2026, 00:45
-- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/47252349582) — completed / success · 04 Dec 2026, 08:02
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/47506019528) — in_progress / pending · 05 Dec 2026, 15:17
+- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/47505976274) — completed / failure · 05 Dec 2026, 15:16
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
