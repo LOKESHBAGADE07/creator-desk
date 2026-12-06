@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 06 Dec 2026, 19:14 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 07 Dec 2026, 02:02 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 07 Dec 2026, 02:00 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 05 Dec 2026, 17:35 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 07 Dec 2026, 01:59 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
@@ -25,7 +25,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 29 Nov 2026, 19:30 | Brand Ki File | Taash Se Video Games Tak: Nintendo Ka Format Change | Overdue · check workflow |
 | 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
-| 06 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Automatic research + render pending |
+| 06 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 08 Dec 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-12-08 | Automatic research + render at slot |
 | 11 Dec 2026, 19:30 | Brand Ki File | IKEA · automatic documentary slot | Automatic research + render pending |
 | 11 Dec 2026, 20:00 | Brand Ki File | IKEA · automatic documentary slot | Automatic research + render pending |
@@ -53,7 +53,7 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | Taash Se Video Games Tak: Nintendo Ka Format Change | YouTube Short | 29 Nov 2026, 19:30 | Overdue · check workflow | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-004) |
 | LEGO · automatic documentary slot | YouTube Film | 04 Dec 2026, 19:30 | Overdue · check workflow | — |
 | LEGO · automatic documentary slot | Facebook Reel | 04 Dec 2026, 20:00 | Overdue · check workflow | — |
-| LEGO · automatic documentary slot | YouTube Short | 06 Dec 2026, 19:30 | Automatic research + render pending | — |
+| LEGO · automatic documentary slot | YouTube Short | 06 Dec 2026, 19:30 | Overdue · check workflow | — |
 | IKEA · automatic documentary slot | YouTube Film | 11 Dec 2026, 19:30 | Automatic research + render pending | — |
 | IKEA · automatic documentary slot | Facebook Reel | 11 Dec 2026, 20:00 | Automatic research + render pending | — |
 | IKEA · automatic documentary slot | YouTube Short | 13 Dec 2026, 19:30 | Automatic research + render pending | — |

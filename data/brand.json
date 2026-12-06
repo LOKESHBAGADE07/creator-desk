@@ -4,7 +4,7 @@
   "platform": "YouTube + Facebook",
   "public": "https://www.youtube.com/@BrandKiFileHindi",
   "repo": "LOKESHBAGADE07/brand-ki-file",
-  "updated": "2026-12-06T19:14:38.423935+05:30",
+  "updated": "2026-12-07T02:02:43.890371+05:30",
   "cadence": "Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.",
   "warnings": [
     "Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.",
@@ -159,7 +159,7 @@
       "title": "LEGO · automatic documentary slot",
       "format": "YouTube Short",
       "when": "2026-12-06T19:30:00+05:30",
-      "status": "Automatic research + render pending",
+      "status": "Overdue · check workflow",
       "url": null,
       "media": null,
       "note": "Cloud target; content is not yet uploaded"
