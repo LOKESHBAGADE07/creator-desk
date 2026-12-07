@@ -8,9 +8,9 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 07 Dec 2026, 13:45 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 07 Dec 2026, 16:01 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 07 Dec 2026, 13:37 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 05 Dec 2026, 17:35 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 07 Dec 2026, 15:39 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 07 Dec 2026, 13:37 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -26,16 +26,16 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 06 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
-| 08 Dec 2026, 18:00 | Orbit Desk | JPL asteroid weekly edition · 2026-12-08 | Automatic research + render at slot |
-| 11 Dec 2026, 19:30 | Brand Ki File | IKEA · automatic documentary slot | Automatic research + render pending |
-| 11 Dec 2026, 20:00 | Brand Ki File | IKEA · automatic documentary slot | Automatic research + render pending |
+| 07 Dec 2026, 18:30 | Orbit Desk Gaming | कैसे आई ओके ओके अरे आगे मोड़ अरे आगे मोड़े / Gaming #Shorts | YouTube scheduled |
+| 07 Dec 2026, 20:00 | Orbit Desk Gaming | का क्या सीन है? आ पकड़ लिया। पकड़ लिया। / Gaming #Shorts | YouTube scheduled |
+| 07 Dec 2026, 21:30 | Orbit Desk Gaming | कहां है? ओ ये रहा। ओ अरे बहुत तेज भाग / Gaming #Shorts | YouTube scheduled |
 
 ## Brand Ki File · YouTube + Facebook
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/47712474379) — completed / failure · 07 Dec 2026, 04:19
-- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/47633239969) — completed / failure · 06 Dec 2026, 14:57
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/47801055435) — in_progress / pending · 07 Dec 2026, 16:01
+- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/47800965680) — completed / failure · 07 Dec 2026, 16:01
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -135,8 +135,12 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | यार सामने वो पुलिस है बस उसकी दिक्कत है / Gaming #Shorts | Short · original voice / yellow subtitles | 05 Dec 2026, 08:00 | Published | [Watch](https://www.youtube.com/watch?v=18lTWYgoLCs) |
 | अरे तो यार इतनी तो ठुक गई यार। मैं क्या / Gaming #Shorts | Short · original voice / yellow subtitles | 05 Dec 2026, 11:00 | Published | [Watch](https://www.youtube.com/watch?v=BC1YgnB2o4Y) |
 | लग रही है लग रही है यहीं से कूद जा यहीं / Gaming #Shorts | Short · original voice / yellow subtitles | 05 Dec 2026, 15:30 | Published | [Watch](https://www.youtube.com/watch?v=hRzA4ygRTpY) |
+| कैसे आई ओके ओके अरे आगे मोड़ अरे आगे मोड़े / Gaming #Shorts | Short · original voice / yellow subtitles | 07 Dec 2026, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=vX5HM4hjdww) |
+| का क्या सीन है? आ पकड़ लिया। पकड़ लिया। / Gaming #Shorts | Short · original voice / yellow subtitles | 07 Dec 2026, 20:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=mvwD5rdJXEg) |
+| कहां है? ओ ये रहा। ओ अरे बहुत तेज भाग / Gaming #Shorts | Short · original voice / yellow subtitles | 07 Dec 2026, 21:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=F0xW0C6eiNY) |
+| अरे नहीं। अरे नहीं टाइम भी हो गया। अरे / Gaming #Shorts | Short · original voice / yellow subtitles | 08 Dec 2026, 09:30 | YouTube processing | [Watch](https://www.youtube.com/watch?v=oO9UEJvFGPs) |
 
-- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3}
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3}
 - A target is not a confirmed schedule. Check each row and the last worker result.
 - [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
 - Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
