@@ -1,12 +1,12 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 10 Dec 2026, 11:31 IST
+Updated: 10 Dec 2026, 11:39 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
-Worker: windows_scheduled_batches · initializing_local_model
+Worker: windows_scheduled_batches · buffer_incomplete
 
-Unfilled target slots in the next three days: **35**
+Unfilled target slots in the next three days: **34**
 
 | Date (IST) | YouTube-confirmed | Daily target |
 |---|---:|---:|
@@ -17,6 +17,7 @@ Unfilled target slots in the next three days: **35**
 
 | Time (IST) | Video | State |
 |---|---|---|
+| 10 Dec 17:00 | [चलो और गाइस साइकिल चुराने पे कोई पुलिस / Gaming #Shorts](https://www.youtube.com/watch?v=xnitXvvZN9g) | YouTube processing |
 
 Only **YouTube scheduled / Published** rows are confirmed. Missing slots are not uploads.
 Views-based ranking starts only after enough comparable-age results; no claim of guaranteed views or revenue.
@@ -29,6 +30,6 @@ Batch progress: **24_Nov_ten_confirmed**.
 The Windows task checks every hour and at sign-in. Generation requires this laptop to be awake, plugged in, signed in and online. Already scheduled uploads publish on YouTube with the laptop off.
 No paid hosting or paid model API. A three-day buffer is a target, not a promise of ready videos.
 
-Latest worker issue: `First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip.`.
+Latest worker issue: `Some target slots still have no confirmed upload; see clip/source errors.`.
 
 Latest skipped clip: `editorial_quality_rejected`.
