@@ -11,7 +11,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 11 Dec 2026, 04:17 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 11 Dec 2026, 04:10 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 10 Dec 2026, 14:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 11 Dec 2026, 04:10 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 11 Dec 2026, 08:21 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -154,8 +154,8 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/48701337780) — completed / failure · 11 Dec 2026, 08:21
 - [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/48610604240) — completed / success · 10 Dec 2026, 23:28
-- [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/48586907356) — completed / failure · 10 Dec 2026, 21:28
 - [Orbit Desk weekly Short](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/48465641407) — completed / success · 10 Dec 2026, 09:06
 
 | Video | Format | Target time (IST) | State | Open |
@@ -190,7 +190,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
