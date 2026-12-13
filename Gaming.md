@@ -1,24 +1,25 @@
 # Orbit Desk Gaming · daily queue
 
-Updated: 12 Dec 2026, 17:34 IST
+Updated: 13 Dec 2026, 13:17 IST
 
 **Target: 10 Shorts every day.** 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30 IST.
 
 Worker: windows_scheduled_batches · buffer_incomplete
 
-Unfilled target slots in the next three days: **30**
+Unfilled target slots in the next three days: **33**
 
 | Date (IST) | YouTube-confirmed | Daily target |
 |---|---:|---:|
-| 2026-12-12 | 1 | 10 |
 | 2026-12-13 | 1 | 10 |
 | 2026-12-14 | 0 | 10 |
 | 2026-12-15 | 0 | 10 |
+| 2026-12-16 | 0 | 10 |
 
 | Time (IST) | Video | State |
 |---|---|---|
-| 12 Dec 20:00 | [नहीं भाग। अरे भाग भाग भाग भाग भाग भाग / Gaming #Shorts](https://www.youtube.com/watch?v=oZIjoUWRKCg) | YouTube scheduled |
-| 13 Dec 08:00 | [घंटे में तो मैं मस्ती कराऊंगा पूरी। देखो / Gaming #Shorts](https://www.youtube.com/watch?v=NvzZKzxofrY) | YouTube scheduled |
+| 12 Dec 20:00 | [नहीं भाग। अरे भाग भाग भाग भाग भाग भाग / Gaming #Shorts](https://www.youtube.com/watch?v=oZIjoUWRKCg) | Published |
+| 13 Dec 08:00 | [घंटे में तो मैं मस्ती कराऊंगा पूरी। देखो / Gaming #Shorts](https://www.youtube.com/watch?v=NvzZKzxofrY) | Published |
+| 13 Dec 20:00 | [कितना 126 अरे ये तो बढ़िया दे रहा है 29 / Gaming #Shorts](https://www.youtube.com/watch?v=uyOIRtSur2k) | YouTube processing |
 
 Only **YouTube scheduled / Published** rows are confirmed. Missing slots are not uploads.
 Views-based ranking starts only after enough comparable-age results; no claim of guaranteed views or revenue.
