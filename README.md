@@ -8,9 +8,9 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 13 Dec 2026, 09:58 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 13 Dec 2026, 20:30 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 13 Dec 2026, 11:34 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 12 Dec 2026, 17:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 13 Dec 2026, 16:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 13 Dec 2026, 10:36 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -28,14 +28,14 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 06 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 11 Dec 2026, 19:30 | Brand Ki File | IKEA · automatic documentary slot | Overdue · check workflow |
 | 11 Dec 2026, 20:00 | Brand Ki File | IKEA · automatic documentary slot | Overdue · check workflow |
-| 12 Dec 2026, 20:00 | Orbit Desk Gaming | नहीं भाग। अरे भाग भाग भाग भाग भाग भाग / Gaming #Shorts | YouTube scheduled |
+| 13 Dec 2026, 19:30 | Brand Ki File | IKEA · automatic documentary slot | Overdue · check workflow |
 
 ## Brand Ki File · YouTube + Facebook
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/49018785274) — completed / failure · 13 Dec 2026, 01:22
-- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/48995241459) — completed / failure · 12 Dec 2026, 21:34
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/49124965524) — in_progress / pending · 13 Dec 2026, 20:30
+- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/49124907173) — completed / failure · 13 Dec 2026, 20:30
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | LEGO · automatic documentary slot | YouTube Short | 06 Dec 2026, 19:30 | Overdue · check workflow | — |
 | IKEA · automatic documentary slot | YouTube Film | 11 Dec 2026, 19:30 | Overdue · check workflow | — |
 | IKEA · automatic documentary slot | Facebook Reel | 11 Dec 2026, 20:00 | Overdue · check workflow | — |
-| IKEA · automatic documentary slot | YouTube Short | 13 Dec 2026, 19:30 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | YouTube Short | 13 Dec 2026, 19:30 | Overdue · check workflow | — |
 | Costco · automatic documentary slot | YouTube Film | 18 Dec 2026, 19:30 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | Facebook Reel | 18 Dec 2026, 20:00 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | YouTube Short | 20 Dec 2026, 19:30 | Automatic research + render pending | — |
@@ -144,10 +144,11 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | अरे नहीं। अरे नहीं टाइम भी हो गया। अरे / Gaming #Shorts | Short · original voice / yellow subtitles | 08 Dec 2026, 09:30 | Published | [Watch](https://www.youtube.com/watch?v=oO9UEJvFGPs) |
 | ठीक है? एक सेकंड। यह देखो। मैंने यहीं / Gaming #Shorts | Short · original voice / yellow subtitles | 08 Dec 2026, 11:00 | Published | [Watch](https://www.youtube.com/watch?v=0Gsl9y0menI) |
 | चलो और गाइस साइकिल चुराने पे कोई पुलिस / Gaming #Shorts | Short · original voice / yellow subtitles | 10 Dec 2026, 17:00 | Published | [Watch](https://www.youtube.com/watch?v=xnitXvvZN9g) |
-| नहीं भाग। अरे भाग भाग भाग भाग भाग भाग / Gaming #Shorts | Short · original voice / yellow subtitles | 12 Dec 2026, 20:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=oZIjoUWRKCg) |
-| घंटे में तो मैं मस्ती कराऊंगा पूरी। देखो / Gaming #Shorts | Short · original voice / yellow subtitles | 13 Dec 2026, 08:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=NvzZKzxofrY) |
+| नहीं भाग। अरे भाग भाग भाग भाग भाग भाग / Gaming #Shorts | Short · original voice / yellow subtitles | 12 Dec 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=oZIjoUWRKCg) |
+| घंटे में तो मैं मस्ती कराऊंगा पूरी। देखो / Gaming #Shorts | Short · original voice / yellow subtitles | 13 Dec 2026, 08:00 | Published | [Watch](https://www.youtube.com/watch?v=NvzZKzxofrY) |
+| कितना 126 अरे ये तो बढ़िया दे रहा है 29 / Gaming #Shorts | Short · original voice / yellow subtitles | 13 Dec 2026, 20:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=uyOIRtSur2k) |
 
-- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 1}
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 2}
 - A target is not a confirmed schedule. Check each row and the last worker result.
 - [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
 - Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
