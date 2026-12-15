@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-15T03:28:30.735063Z",
+  "updated": "2026-12-15T04:01:31.972340Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2}",
@@ -392,7 +392,6 @@
     "2026-12-13": 2
   },
   "missing_slots": [
-    "2026-12-15T07:00:00Z",
     "2026-12-15T08:30:00Z",
     "2026-12-15T10:00:00Z",
     "2026-12-15T11:30:00Z",
@@ -431,16 +430,10 @@
     "2026-12-18T16:00:00Z"
   ],
   "worker": {
-    "state": "buffer_incomplete",
-    "at": "2026-12-15T03:28:30.693725Z",
-    "mode": "run",
-    "last_cycle": {
-      "attempted": 3,
-      "unfilled_slots": 37,
-      "at": "2026-12-15T03:28:30.691944Z"
-    },
+    "state": "initializing_local_model",
+    "at": "2026-12-15T04:01:31.957214Z",
     "deployment": "windows_scheduled_batches",
-    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
+    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
   },
   "learning": {
     "escape": {
