@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-12-15T12:29:41.867629+05:30",
+  "updated": "2026-12-15T19:25:22.256688+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -192,15 +192,6 @@
       "note": ""
     },
     {
-      "title": "JPL asteroid weekly edition · 2026-12-15",
-      "format": "Short",
-      "when": "2026-12-15T18:00:00+05:30",
-      "status": "Automatic research + render at slot",
-      "url": null,
-      "media": null,
-      "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
-    },
-    {
       "title": "JPL asteroid weekly edition · 2026-12-22",
       "format": "Short",
       "when": "2026-12-22T18:00:00+05:30",
@@ -222,6 +213,15 @@
       "title": "JPL asteroid weekly edition · 2027-01-05",
       "format": "Short",
       "when": "2027-01-05T18:00:00+05:30",
+      "status": "Automatic research + render at slot",
+      "url": null,
+      "media": null,
+      "note": "Topic and footage are generated at runtime; this is a recurring slot, not an uploaded video."
+    },
+    {
+      "title": "JPL asteroid weekly edition · 2027-01-12",
+      "format": "Short",
+      "when": "2027-01-12T18:00:00+05:30",
       "status": "Automatic research + render at slot",
       "url": null,
       "media": null,

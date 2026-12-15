@@ -10,8 +10,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 15 Dec 2026, 02:45 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 14 Dec 2026, 19:32 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 15 Dec 2026, 11:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 15 Dec 2026, 12:29 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 15 Dec 2026, 12:34 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 15 Dec 2026, 19:25 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -180,10 +180,10 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | Weekly space Short · 2026-11-24 | Short | 24 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/CSHTxT3ryWo) |
 | Weekly space Short · 2026-12-01 | Short | 01 Dec 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/DTWuapsdPPY) |
 | Weekly space Short · 2026-12-08 | Short | 08 Dec 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/3DIhacNQ1UY) |
-| JPL asteroid weekly edition · 2026-12-15 | Short | 15 Dec 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-12-22 | Short | 22 Dec 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-12-29 | Short | 29 Dec 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2027-01-05 | Short | 05 Jan 2027, 18:00 | Automatic research + render at slot | — |
+| JPL asteroid weekly edition · 2027-01-12 | Short | 12 Jan 2027, 18:00 | Automatic research + render at slot | — |
 
 - Only rows marked YouTube scheduled have a confirmed platform publication time.
 - Automatic research reads current NASA articles and a primary-source bank, drafts original Hindi scripts and runs a separate editorial critique. The free Gemini API quota, source availability and checks can delay new episodes; no paid fallback is enabled.
