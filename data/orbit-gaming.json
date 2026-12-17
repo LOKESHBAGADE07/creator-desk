@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-16T13:04:44.666547Z",
+  "updated": "2026-12-17T08:45:01.941691Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2}",
@@ -392,13 +392,6 @@
     "2026-12-13": 2
   },
   "missing_slots": [
-    "2026-12-17T02:30:00Z",
-    "2026-12-17T04:00:00Z",
-    "2026-12-17T05:30:00Z",
-    "2026-12-17T07:00:00Z",
-    "2026-12-17T08:30:00Z",
-    "2026-12-17T10:00:00Z",
-    "2026-12-17T11:30:00Z",
     "2026-12-17T13:00:00Z",
     "2026-12-17T14:30:00Z",
     "2026-12-17T16:00:00Z",
@@ -421,19 +414,23 @@
     "2026-12-19T11:30:00Z",
     "2026-12-19T13:00:00Z",
     "2026-12-19T14:30:00Z",
-    "2026-12-19T16:00:00Z"
+    "2026-12-19T16:00:00Z",
+    "2026-12-20T02:30:00Z",
+    "2026-12-20T04:00:00Z",
+    "2026-12-20T05:30:00Z",
+    "2026-12-20T07:00:00Z",
+    "2026-12-20T08:30:00Z",
+    "2026-12-20T10:00:00Z",
+    "2026-12-20T11:30:00Z",
+    "2026-12-20T13:00:00Z",
+    "2026-12-20T14:30:00Z",
+    "2026-12-20T16:00:00Z"
   ],
   "worker": {
-    "state": "buffer_incomplete",
-    "at": "2026-12-16T13:04:44.664588Z",
-    "mode": "run",
-    "last_cycle": {
-      "attempted": 3,
-      "unfilled_slots": 30,
-      "at": "2026-12-16T13:04:44.663494Z"
-    },
+    "state": "initializing_local_model",
+    "at": "2026-12-17T08:45:01.872664Z",
     "deployment": "windows_scheduled_batches",
-    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
+    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
   },
   "learning": {
     "escape": {
