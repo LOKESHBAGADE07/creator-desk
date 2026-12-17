@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-17T08:45:01.941691Z",
+  "updated": "2026-12-17T08:48:59.282820Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2}",
@@ -427,10 +427,16 @@
     "2026-12-20T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-17T08:45:01.872664Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-17T08:48:59.280607Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 33,
+      "at": "2026-12-17T08:48:59.279773Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -451,11 +457,32 @@
     }
   },
   "last_clip_error": {
-    "clip": "54947fa2db083de3",
+    "clip": "1c5ff849d9426459",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-16T13:03:42.415711Z"
+    "at": "2026-12-17T08:47:42.072560Z"
   },
-  "source_errors": [],
+  "source_errors": [
+    {
+      "source": "PyJhRdYH_u0",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "_JaV9-xOUQk",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "Dczbf7I0ldk",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "vKqkzJbRwgI",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "eZpsZlNTYYQ",
+      "reason": "HTTPError"
+    }
+  ],
   "requested_batch": {
     "description": "24 Nov: six existing + four new = 10. Fifth new clip: 25 Nov 08:00 IST. Continue targeting ten daily.",
     "state": "24_Nov_ten_confirmed",
