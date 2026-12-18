@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-18T14:33:53.548527Z",
+  "updated": "2026-12-18T14:43:05.016451Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2}",
@@ -373,6 +373,15 @@
       "url": "https://www.youtube.com/watch?v=uyOIRtSur2k",
       "media": null,
       "note": ""
+    },
+    {
+      "title": "यह। अंदर कैसे चिपक गया यह? नीचे आ गया। | Gaming #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-12-19T09:30:00+05:30",
+      "status": "YouTube processing",
+      "url": "https://www.youtube.com/watch?v=_s_I_YSFydk",
+      "media": null,
+      "note": ""
     }
   ],
   "daily_target": 10,
@@ -393,7 +402,6 @@
   },
   "missing_slots": [
     "2026-12-19T02:30:00Z",
-    "2026-12-19T04:00:00Z",
     "2026-12-19T05:30:00Z",
     "2026-12-19T07:00:00Z",
     "2026-12-19T08:30:00Z",
@@ -424,10 +432,16 @@
     "2026-12-21T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-18T14:33:53.532663Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-18T14:43:05.014263Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 29,
+      "at": "2026-12-18T14:43:05.013329Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -448,32 +462,11 @@
     }
   },
   "last_clip_error": {
-    "clip": "3d0925d7640fcf66",
+    "clip": "1cfabdf8e4dcc30b",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-17T09:04:25.977079Z"
+    "at": "2026-12-18T14:42:00.655141Z"
   },
-  "source_errors": [
-    {
-      "source": "PyJhRdYH_u0",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "_JaV9-xOUQk",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "Dczbf7I0ldk",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "vKqkzJbRwgI",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "eZpsZlNTYYQ",
-      "reason": "HTTPError"
-    }
-  ],
+  "source_errors": [],
   "requested_batch": {
     "description": "24 Nov: six existing + four new = 10. Fifth new clip: 25 Nov 08:00 IST. Continue targeting ten daily.",
     "state": "24_Nov_ten_confirmed",
