@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 18 Dec 2026, 10:55 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 18 Dec 2026, 12:52 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 18 Dec 2026, 10:51 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 17 Dec 2026, 14:35 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 18 Dec 2026, 10:51 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
@@ -26,16 +26,16 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | 04 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 04 Dec 2026, 20:00 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
 | 06 Dec 2026, 19:30 | Brand Ki File | LEGO · automatic documentary slot | Overdue · check workflow |
-| 11 Dec 2026, 19:30 | Brand Ki File | IKEA · automatic documentary slot | Overdue · check workflow |
-| 11 Dec 2026, 20:00 | Brand Ki File | IKEA · automatic documentary slot | Overdue · check workflow |
-| 13 Dec 2026, 19:30 | Brand Ki File | IKEA · automatic documentary slot | Overdue · check workflow |
+| 11 Dec 2026, 19:30 | Brand Ki File | IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai? | Overdue · check workflow |
+| 11 Dec 2026, 20:00 | Brand Ki File | IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai? | Overdue · check workflow |
+| 13 Dec 2026, 19:30 | Brand Ki File | IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai? | Overdue · check workflow |
 
 ## Brand Ki File · YouTube + Facebook
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50152361521) — completed / failure · 18 Dec 2026, 02:08
-- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50003530164) — completed / failure · 17 Dec 2026, 13:15
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50247629135) — in_progress / pending · 18 Dec 2026, 12:52
+- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50245998593) — completed / success · 18 Dec 2026, 12:41
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | LEGO · automatic documentary slot | YouTube Film | 04 Dec 2026, 19:30 | Overdue · check workflow | — |
 | LEGO · automatic documentary slot | Facebook Reel | 04 Dec 2026, 20:00 | Overdue · check workflow | — |
 | LEGO · automatic documentary slot | YouTube Short | 06 Dec 2026, 19:30 | Overdue · check workflow | — |
-| IKEA · automatic documentary slot | YouTube Film | 11 Dec 2026, 19:30 | Overdue · check workflow | — |
-| IKEA · automatic documentary slot | Facebook Reel | 11 Dec 2026, 20:00 | Overdue · check workflow | — |
-| IKEA · automatic documentary slot | YouTube Short | 13 Dec 2026, 19:30 | Overdue · check workflow | — |
+| IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai? | YouTube Film | 11 Dec 2026, 19:30 | Overdue · check workflow | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-006) |
+| IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai? | Facebook Reel | 11 Dec 2026, 20:00 | Overdue · check workflow | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-006) |
+| IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai? | YouTube Short | 13 Dec 2026, 19:30 | Overdue · check workflow | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-006) |
 | Costco · automatic documentary slot | YouTube Film | 18 Dec 2026, 19:30 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | Facebook Reel | 18 Dec 2026, 20:00 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | YouTube Short | 20 Dec 2026, 19:30 | Automatic research + render pending | — |

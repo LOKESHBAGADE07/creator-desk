@@ -4,7 +4,7 @@
   "platform": "YouTube + Facebook",
   "public": "https://www.youtube.com/@BrandKiFileHindi",
   "repo": "LOKESHBAGADE07/brand-ki-file",
-  "updated": "2026-12-18T10:55:00.514429+05:30",
+  "updated": "2026-12-18T12:52:57.388543+05:30",
   "cadence": "Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.",
   "warnings": [
     "Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.",
@@ -15,17 +15,17 @@
   "runs": [
     {
       "name": "Brand Ki File publishing",
-      "status": "completed",
-      "conclusion": "failure",
-      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50152361521",
-      "created_at": "2026-12-17T20:38:53Z"
+      "status": "in_progress",
+      "conclusion": null,
+      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50247629135",
+      "created_at": "2026-12-18T07:22:51Z"
     },
     {
       "name": "Brand Ki File production",
       "status": "completed",
-      "conclusion": "failure",
-      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50003530164",
-      "created_at": "2026-12-17T07:45:16Z"
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50245998593",
+      "created_at": "2026-12-18T07:11:07Z"
     }
   ],
   "rows": [
@@ -165,30 +165,30 @@
       "note": "Cloud target; content is not yet uploaded"
     },
     {
-      "title": "IKEA · automatic documentary slot",
+      "title": "IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai?",
       "format": "YouTube Film",
       "when": "2026-12-11T19:30:00+05:30",
       "status": "Overdue · check workflow",
       "url": null,
-      "media": null,
+      "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-006",
       "note": "Cloud target; content is not yet uploaded"
     },
     {
-      "title": "IKEA · automatic documentary slot",
+      "title": "IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai?",
       "format": "Facebook Reel",
       "when": "2026-12-11T20:00:00+05:30",
       "status": "Overdue · check workflow",
       "url": null,
-      "media": null,
+      "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-006",
       "note": "Cloud target; content is not yet uploaded"
     },
     {
-      "title": "IKEA · automatic documentary slot",
+      "title": "IKEA Ka Packaging Design: Drawing Board Par Shipping Constraint Kyun Hai?",
       "format": "YouTube Short",
       "when": "2026-12-13T19:30:00+05:30",
       "status": "Overdue · check workflow",
       "url": null,
-      "media": null,
+      "media": "https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-006",
       "note": "Cloud target; content is not yet uploaded"
     },
     {
