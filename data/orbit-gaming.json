@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-20T19:10:28.979077Z",
+  "updated": "2026-12-20T19:19:45.304534Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2, \"2026-12-19\": 1, \"2026-12-20\": 1}",
@@ -391,6 +391,15 @@
       "url": "https://www.youtube.com/watch?v=PYmDjZDb140",
       "media": null,
       "note": ""
+    },
+    {
+      "title": "यहां पकड़ के दियो जरा इधर ला। इसमें यहां | Gaming #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-12-21T09:30:00+05:30",
+      "status": "YouTube processing",
+      "url": "https://www.youtube.com/watch?v=Egwb-JsqBpk",
+      "media": null,
+      "note": ""
     }
   ],
   "daily_target": 10,
@@ -413,7 +422,6 @@
   },
   "missing_slots": [
     "2026-12-21T02:30:00Z",
-    "2026-12-21T04:00:00Z",
     "2026-12-21T05:30:00Z",
     "2026-12-21T07:00:00Z",
     "2026-12-21T08:30:00Z",
@@ -454,10 +462,16 @@
     "2026-12-24T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-20T19:10:28.954792Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-20T19:19:45.300329Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 39,
+      "at": "2026-12-20T19:19:45.297541Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -478,9 +492,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "8a1fbd0c3bc8d3c5",
+    "clip": "20826395ad24d83c",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-20T13:04:44.397897Z"
+    "at": "2026-12-20T19:18:17.336562Z"
   },
   "source_errors": [],
   "requested_batch": {
