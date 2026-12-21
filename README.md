@@ -8,9 +8,9 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 21 Dec 2026, 11:12 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 21 Dec 2026, 13:23 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 21 Dec 2026, 11:09 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 21 Dec 2026, 00:49 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 21 Dec 2026, 12:35 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 21 Dec 2026, 11:08 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -34,8 +34,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50674161215) — completed / failure · 21 Dec 2026, 01:41
-- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50594456750) — completed / failure · 20 Dec 2026, 12:34
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50755063460) — in_progress / pending · 21 Dec 2026, 13:23
+- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/50754998929) — completed / failure · 21 Dec 2026, 13:22
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -152,9 +152,9 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | कितना 126 अरे ये तो बढ़िया दे रहा है 29 / Gaming #Shorts | Short · original voice / yellow subtitles | 13 Dec 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=uyOIRtSur2k) |
 | यह। अंदर कैसे चिपक गया यह? नीचे आ गया। / Gaming #Shorts | Short · original voice / yellow subtitles | 19 Dec 2026, 09:30 | Published | [Watch](https://www.youtube.com/watch?v=_s_I_YSFydk) |
 | करेगा। अरे रुक इसे भरना है। ले ले ले ले / Gaming #Shorts | Short · original voice / yellow subtitles | 20 Dec 2026, 11:00 | Published | [Watch](https://www.youtube.com/watch?v=PYmDjZDb140) |
-| यहां पकड़ के दियो जरा इधर ला। इसमें यहां / Gaming #Shorts | Short · original voice / yellow subtitles | 21 Dec 2026, 09:30 | YouTube processing | [Watch](https://www.youtube.com/watch?v=Egwb-JsqBpk) |
+| यहां पकड़ के दियो जरा इधर ला। इसमें यहां / Gaming #Shorts | Short · original voice / yellow subtitles | 21 Dec 2026, 09:30 | Published | [Watch](https://www.youtube.com/watch?v=Egwb-JsqBpk) |
 
-- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 2, "2026-12-19": 1, "2026-12-20": 1}
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 2, "2026-12-19": 1, "2026-12-20": 1, "2026-12-21": 1}
 - A target is not a confirmed schedule. Check each row and the last worker result.
 - [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
 - Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
