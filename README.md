@@ -10,8 +10,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 21 Dec 2026, 13:23 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 21 Dec 2026, 11:09 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 21 Dec 2026, 12:35 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 21 Dec 2026, 13:25 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 21 Dec 2026, 15:37 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 21 Dec 2026, 15:53 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -153,6 +153,7 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | यह। अंदर कैसे चिपक गया यह? नीचे आ गया। / Gaming #Shorts | Short · original voice / yellow subtitles | 19 Dec 2026, 09:30 | Published | [Watch](https://www.youtube.com/watch?v=_s_I_YSFydk) |
 | करेगा। अरे रुक इसे भरना है। ले ले ले ले / Gaming #Shorts | Short · original voice / yellow subtitles | 20 Dec 2026, 11:00 | Published | [Watch](https://www.youtube.com/watch?v=PYmDjZDb140) |
 | यहां पकड़ के दियो जरा इधर ला। इसमें यहां / Gaming #Shorts | Short · original voice / yellow subtitles | 21 Dec 2026, 09:30 | Published | [Watch](https://www.youtube.com/watch?v=Egwb-JsqBpk) |
+| गंदे लोग हैं यार जब देखो जब ये आ जाते / Gaming #Shorts | Short · original voice / yellow subtitles | 21 Dec 2026, 20:00 | YouTube processing | [Watch](https://www.youtube.com/watch?v=w9BVkpKpew4) |
 
 - Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 2, "2026-12-19": 1, "2026-12-20": 1, "2026-12-21": 1}
 - A target is not a confirmed schedule. Check each row and the last worker result.
@@ -163,8 +164,8 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/50779647495) — completed / success · 21 Dec 2026, 15:53
 - [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/50755237567) — completed / failure · 21 Dec 2026, 13:24
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/50658609208) — completed / success · 20 Dec 2026, 23:15
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
