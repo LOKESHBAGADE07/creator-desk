@@ -4,10 +4,10 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-21T17:26:45.713610Z",
+  "updated": "2026-12-21T17:34:22.265844Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
-    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2, \"2026-12-19\": 1, \"2026-12-20\": 1, \"2026-12-21\": 1}",
+    "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2, \"2026-12-19\": 1, \"2026-12-20\": 1, \"2026-12-21\": 2}",
     "A target is not a confirmed schedule. Check each row and the last worker result.",
     "[Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).",
     "Selection learns from comparable 24–30 hour view snapshots; retention data is not connected."
@@ -405,10 +405,19 @@
       "title": "गंदे लोग हैं यार जब देखो जब ये आ जाते | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-12-21T20:00:00+05:30",
-      "status": "YouTube processing",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=w9BVkpKpew4",
       "media": null,
       "note": "media_generation_failed"
+    },
+    {
+      "title": "ऐसे ये ले। और कौन है? अरे अरे लग गई | Gaming #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-12-22T11:00:00+05:30",
+      "status": "YouTube processing",
+      "url": "https://www.youtube.com/watch?v=IGg4hdBwXUA",
+      "media": null,
+      "note": ""
     }
   ],
   "daily_target": 10,
@@ -428,12 +437,11 @@
     "2026-12-13": 2,
     "2026-12-19": 1,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 2
   },
   "missing_slots": [
     "2026-12-22T02:30:00Z",
     "2026-12-22T04:00:00Z",
-    "2026-12-22T05:30:00Z",
     "2026-12-22T07:00:00Z",
     "2026-12-22T08:30:00Z",
     "2026-12-22T10:00:00Z",
@@ -463,10 +471,16 @@
     "2026-12-24T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-21T17:26:45.696811Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-21T17:34:22.264177Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 29,
+      "at": "2026-12-21T17:34:22.263366Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -487,9 +501,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "bc2467592dca9b40",
+    "clip": "43d409c6105e785b",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-21T10:06:32.845328Z"
+    "at": "2026-12-21T17:28:19.196987Z"
   },
   "source_errors": [],
   "requested_batch": {
