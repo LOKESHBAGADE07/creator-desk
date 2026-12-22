@@ -11,7 +11,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 22 Dec 2026, 17:20 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 22 Dec 2026, 06:04 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 22 Dec 2026, 12:44 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 22 Dec 2026, 15:31 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 22 Dec 2026, 19:28 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -189,10 +189,10 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | Weekly space Short · 2026-12-01 | Short | 01 Dec 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/DTWuapsdPPY) |
 | Weekly space Short · 2026-12-08 | Short | 08 Dec 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/3DIhacNQ1UY) |
 | Weekly space Short · 2026-12-15 | Short | 15 Dec 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/m-v5VqOkUMM) |
-| JPL asteroid weekly edition · 2026-12-22 | Short | 22 Dec 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2026-12-29 | Short | 29 Dec 2026, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2027-01-05 | Short | 05 Jan 2027, 18:00 | Automatic research + render at slot | — |
 | JPL asteroid weekly edition · 2027-01-12 | Short | 12 Jan 2027, 18:00 | Automatic research + render at slot | — |
+| JPL asteroid weekly edition · 2027-01-19 | Short | 19 Jan 2027, 18:00 | Automatic research + render at slot | — |
 
 - Only rows marked YouTube scheduled have a confirmed platform publication time.
 - Automatic research reads current NASA articles and a primary-source bank, drafts original Hindi scripts and runs a separate editorial critique. The free Gemini API quota, source availability and checks can delay new episodes; no paid fallback is enabled.
@@ -201,7 +201,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
