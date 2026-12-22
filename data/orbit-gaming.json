@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-22T14:24:27.753552Z",
+  "updated": "2026-12-22T14:31:53.402951Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2, \"2026-12-19\": 1, \"2026-12-20\": 1, \"2026-12-21\": 2, \"2026-12-22\": 1}",
@@ -418,6 +418,15 @@
       "url": "https://www.youtube.com/watch?v=IGg4hdBwXUA",
       "media": null,
       "note": ""
+    },
+    {
+      "title": "गाइस। मैं सरकता हुआ जा रहा हूं। अरे अरे | Gaming #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-12-23T08:00:00+05:30",
+      "status": "YouTube processing",
+      "url": "https://www.youtube.com/watch?v=tIqwtw3hkpI",
+      "media": null,
+      "note": ""
     }
   ],
   "daily_target": 10,
@@ -441,7 +450,6 @@
     "2026-12-22": 1
   },
   "missing_slots": [
-    "2026-12-23T02:30:00Z",
     "2026-12-23T04:00:00Z",
     "2026-12-23T05:30:00Z",
     "2026-12-23T07:00:00Z",
@@ -473,10 +481,16 @@
     "2026-12-25T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-22T14:24:27.746688Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-22T14:31:53.401330Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 29,
+      "at": "2026-12-22T14:31:53.400546Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -497,9 +511,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "289e4a0a3f626cc5",
+    "clip": "2b19d661cff4f303",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-22T07:13:54.936454Z"
+    "at": "2026-12-22T14:30:57.309529Z"
   },
   "source_errors": [],
   "requested_batch": {
