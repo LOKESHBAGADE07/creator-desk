@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-22T06:01:23.802704Z",
+  "updated": "2026-12-22T06:04:25.838205Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2, \"2026-12-19\": 1, \"2026-12-20\": 1, \"2026-12-21\": 2, \"2026-12-22\": 1}",
@@ -414,7 +414,7 @@
       "title": "ऐसे ये ले। और कौन है? अरे अरे लग गई | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-12-22T11:00:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=IGg4hdBwXUA",
       "media": null,
       "note": ""
@@ -478,10 +478,16 @@
     "2026-12-25T16:00:00Z"
   ],
   "worker": {
-    "state": "initializing_local_model",
-    "at": "2026-12-22T06:01:23.798180Z",
+    "state": "buffer_incomplete",
+    "at": "2026-12-22T06:04:25.836161Z",
+    "mode": "run",
+    "last_cycle": {
+      "attempted": 3,
+      "unfilled_slots": 35,
+      "at": "2026-12-22T06:04:25.835200Z"
+    },
     "deployment": "windows_scheduled_batches",
-    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
+    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
   },
   "learning": {
     "escape": {
@@ -502,9 +508,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "03e49bc6d0c9258e",
+    "clip": "0b9cfe0ccf92b035",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-22T05:03:47.992428Z"
+    "at": "2026-12-22T06:03:26.813456Z"
   },
   "source_errors": [],
   "requested_batch": {
