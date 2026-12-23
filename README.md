@@ -34,7 +34,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/51279960254) — in_progress / pending · 23 Dec 2026, 13:20
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/51279960254) — completed / failure · 23 Dec 2026, 13:20
 - [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/51279879822) — completed / failure · 23 Dec 2026, 13:19
 
 | Video | Format | Target time (IST) | State | Open |
