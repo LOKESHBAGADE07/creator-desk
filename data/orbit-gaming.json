@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-23T08:09:34.533546Z",
+  "updated": "2026-12-24T09:33:46.783329Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2, \"2026-12-19\": 1, \"2026-12-20\": 1, \"2026-12-21\": 2, \"2026-12-22\": 1, \"2026-12-23\": 1}",
@@ -423,7 +423,7 @@
       "title": "गाइस। मैं सरकता हुआ जा रहा हूं। अरे अरे | Gaming #Shorts",
       "format": "Short · original voice / yellow subtitles",
       "when": "2026-12-23T08:00:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Published",
       "url": "https://www.youtube.com/watch?v=tIqwtw3hkpI",
       "media": null,
       "note": ""
@@ -451,17 +451,6 @@
     "2026-12-23": 1
   },
   "missing_slots": [
-    "2026-12-23T11:30:00Z",
-    "2026-12-23T13:00:00Z",
-    "2026-12-23T14:30:00Z",
-    "2026-12-23T16:00:00Z",
-    "2026-12-24T02:30:00Z",
-    "2026-12-24T04:00:00Z",
-    "2026-12-24T05:30:00Z",
-    "2026-12-24T07:00:00Z",
-    "2026-12-24T08:30:00Z",
-    "2026-12-24T10:00:00Z",
-    "2026-12-24T11:30:00Z",
     "2026-12-24T13:00:00Z",
     "2026-12-24T14:30:00Z",
     "2026-12-24T16:00:00Z",
@@ -484,11 +473,21 @@
     "2026-12-26T11:30:00Z",
     "2026-12-26T13:00:00Z",
     "2026-12-26T14:30:00Z",
-    "2026-12-26T16:00:00Z"
+    "2026-12-26T16:00:00Z",
+    "2026-12-27T02:30:00Z",
+    "2026-12-27T04:00:00Z",
+    "2026-12-27T05:30:00Z",
+    "2026-12-27T07:00:00Z",
+    "2026-12-27T08:30:00Z",
+    "2026-12-27T10:00:00Z",
+    "2026-12-27T11:30:00Z",
+    "2026-12-27T13:00:00Z",
+    "2026-12-27T14:30:00Z",
+    "2026-12-27T16:00:00Z"
   ],
   "worker": {
     "state": "initializing_local_model",
-    "at": "2026-12-23T08:09:34.521765Z",
+    "at": "2026-12-24T09:33:46.769791Z",
     "deployment": "windows_scheduled_batches",
     "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
   },
@@ -498,7 +497,7 @@
       "multiplier": 1.0
     },
     "surprise": {
-      "samples": 6,
+      "samples": 7,
       "multiplier": 1.0
     },
     "challenge": {
@@ -511,9 +510,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "5547ed0b4c161428",
-    "reason": "editorial_quality_rejected",
-    "at": "2026-12-22T18:02:08.335134Z"
+    "clip": "697a49bd5d2ad401",
+    "reason": "media_generation_failed",
+    "at": "2026-12-23T08:10:53.960565Z"
   },
   "source_errors": [],
   "requested_batch": {
