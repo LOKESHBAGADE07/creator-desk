@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 24 Dec 2026, 19:24 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 25 Dec 2026, 02:51 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 25 Dec 2026, 02:20 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 24 Dec 2026, 15:11 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 24 Dec 2026, 22:20 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
@@ -34,7 +34,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/51577983034) — completed / failure · 24 Dec 2026, 17:14
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/51669115644) — completed / failure · 25 Dec 2026, 02:51
 - [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/51539810687) — completed / failure · 24 Dec 2026, 13:21
 
 | Video | Format | Target time (IST) | State | Open |
@@ -72,6 +72,9 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | LEGO · automatic documentary slot | YouTube Film | 15 Jan 2027, 19:30 | Automatic research + render pending | — |
 | LEGO · automatic documentary slot | Facebook Reel | 15 Jan 2027, 20:00 | Automatic research + render pending | — |
 | LEGO · automatic documentary slot | YouTube Short | 17 Jan 2027, 19:30 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | YouTube Film | 22 Jan 2027, 19:30 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | Facebook Reel | 22 Jan 2027, 20:00 | Automatic research + render pending | — |
+| IKEA · automatic documentary slot | YouTube Short | 24 Jan 2027, 19:30 | Automatic research + render pending | — |
 
 - Human approval disabled by user. Source, rights and technical checks still run automatically. Failed checks retry; they do not silently publish.
 - Facebook Page: https://www.facebook.com/profile.php?id=61596424252057
