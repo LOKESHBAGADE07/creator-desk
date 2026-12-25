@@ -9,8 +9,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 25 Dec 2026, 04:26 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
-| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 25 Dec 2026, 04:23 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 24 Dec 2026, 15:11 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 25 Dec 2026, 11:28 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 25 Dec 2026, 10:48 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 25 Dec 2026, 04:23 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
@@ -159,8 +159,10 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | गंदे लोग हैं यार जब देखो जब ये आ जाते / Gaming #Shorts | Short · original voice / yellow subtitles | 21 Dec 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=w9BVkpKpew4) |
 | ऐसे ये ले। और कौन है? अरे अरे लग गई / Gaming #Shorts | Short · original voice / yellow subtitles | 22 Dec 2026, 11:00 | Published | [Watch](https://www.youtube.com/watch?v=IGg4hdBwXUA) |
 | गाइस। मैं सरकता हुआ जा रहा हूं। अरे अरे / Gaming #Shorts | Short · original voice / yellow subtitles | 23 Dec 2026, 08:00 | Published | [Watch](https://www.youtube.com/watch?v=tIqwtw3hkpI) |
+| हां बढ़िया बढ़िया। अरे सेट है। परफेक्ट। / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Dec 2026, 14:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=J0Le5W_1fZ8) |
+| धीरे धीरे ओए ब्रेक। अरे ब्रेक लगा। अरे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Dec 2026, 15:30 | YouTube processing | [Watch](https://www.youtube.com/watch?v=jERDY2a_ejM) |
 
-- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 2, "2026-12-19": 1, "2026-12-20": 1, "2026-12-21": 2, "2026-12-22": 1, "2026-12-23": 1}
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 2, "2026-12-19": 1, "2026-12-20": 1, "2026-12-21": 2, "2026-12-22": 1, "2026-12-23": 1, "2026-12-25": 1}
 - A target is not a confirmed schedule. Check each row and the last worker result.
 - [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
 - Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
