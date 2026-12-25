@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2026-12-25T19:14:42.335109+05:30",
+  "updated": "2026-12-25T22:25:10.560536+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -15,17 +15,17 @@
   "runs": [
     {
       "name": "Orbit Desk long films",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/51769165900",
-      "created_at": "2026-12-25T10:17:15Z"
+      "status": "in_progress",
+      "conclusion": null,
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/51817841708",
+      "created_at": "2026-12-25T16:54:57Z"
     },
     {
       "name": "Orbit Desk topic research",
       "status": "completed",
-      "conclusion": "failure",
-      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/51628167436",
-      "created_at": "2026-12-24T16:48:33Z"
+      "conclusion": "success",
+      "html_url": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/51817047599",
+      "created_at": "2026-12-25T16:48:20Z"
     },
     {
       "name": "Orbit Desk weekly Short",
@@ -142,6 +142,24 @@
       "status": "Rendered · destination not connected",
       "url": null,
       "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-ingenuity-thin-air",
+      "note": "No Facebook publication is scheduled."
+    },
+    {
+      "title": "Tara Aur Grah: Kya Chumbakiya Kshetra Vayumandal Ko Khinchta Hai?",
+      "format": "Long film",
+      "when": "2027-01-02T18:30:00+05:30",
+      "status": "Source script ready · automatic render pending",
+      "url": null,
+      "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/blob/main/longform/scripts/exoplanet-atmosphere-strip.txt",
+      "note": "Pending cloud upload; no native schedule confirmed yet."
+    },
+    {
+      "title": "EXOPLANET-ATMOSPHERE-STRIP vertical companion",
+      "format": "Facebook-ready cut",
+      "when": null,
+      "status": "Script ready · render pending",
+      "url": null,
+      "media": null,
       "note": "No Facebook publication is scheduled."
     },
     {
