@@ -10,8 +10,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 |---|---|---|---|
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 26 Dec 2026, 13:19 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 26 Dec 2026, 11:21 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
-| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 25 Dec 2026, 10:48 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 26 Dec 2026, 11:21 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 26 Dec 2026, 14:40 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 26 Dec 2026, 15:15 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -159,10 +159,10 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 | गंदे लोग हैं यार जब देखो जब ये आ जाते / Gaming #Shorts | Short · original voice / yellow subtitles | 21 Dec 2026, 20:00 | Published | [Watch](https://www.youtube.com/watch?v=w9BVkpKpew4) |
 | ऐसे ये ले। और कौन है? अरे अरे लग गई / Gaming #Shorts | Short · original voice / yellow subtitles | 22 Dec 2026, 11:00 | Published | [Watch](https://www.youtube.com/watch?v=IGg4hdBwXUA) |
 | गाइस। मैं सरकता हुआ जा रहा हूं। अरे अरे / Gaming #Shorts | Short · original voice / yellow subtitles | 23 Dec 2026, 08:00 | Published | [Watch](https://www.youtube.com/watch?v=tIqwtw3hkpI) |
-| हां बढ़िया बढ़िया। अरे सेट है। परफेक्ट। / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Dec 2026, 14:00 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=J0Le5W_1fZ8) |
-| धीरे धीरे ओए ब्रेक। अरे ब्रेक लगा। अरे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Dec 2026, 15:30 | YouTube processing | [Watch](https://www.youtube.com/watch?v=jERDY2a_ejM) |
+| हां बढ़िया बढ़िया। अरे सेट है। परफेक्ट। / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Dec 2026, 14:00 | Published | [Watch](https://www.youtube.com/watch?v=J0Le5W_1fZ8) |
+| धीरे धीरे ओए ब्रेक। अरे ब्रेक लगा। अरे / Gaming #Shorts | Short · original voice / yellow subtitles | 25 Dec 2026, 15:30 | Published | [Watch](https://www.youtube.com/watch?v=jERDY2a_ejM) |
 
-- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 2, "2026-12-19": 1, "2026-12-20": 1, "2026-12-21": 2, "2026-12-22": 1, "2026-12-23": 1, "2026-12-25": 1}
+- Confirmed daily totals: {"2026-11-23": 10, "2026-11-24": 10, "2026-11-25": 3, "2026-11-26": 1, "2026-11-28": 1, "2026-11-29": 2, "2026-12-04": 1, "2026-12-05": 3, "2026-12-07": 3, "2026-12-08": 2, "2026-12-10": 1, "2026-12-12": 1, "2026-12-13": 2, "2026-12-19": 1, "2026-12-20": 1, "2026-12-21": 2, "2026-12-22": 1, "2026-12-23": 1, "2026-12-25": 2}
 - A target is not a confirmed schedule. Check each row and the last worker result.
 - [Gaming daily totals and worker status](https://github.com/LOKESHBAGADE07/creator-desk/blob/main/Gaming.md).
 - Selection learns from comparable 24–30 hour view snapshots; retention data is not connected.
@@ -171,7 +171,7 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/51817841708) — completed / success · 25 Dec 2026, 22:24
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/51930029104) — completed / success · 26 Dec 2026, 15:14
 - [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/51817047599) — completed / success · 25 Dec 2026, 22:18
 
 | Video | Format | Target time (IST) | State | Open |
@@ -210,7 +210,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
