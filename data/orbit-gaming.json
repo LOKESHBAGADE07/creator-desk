@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "repo": "LOKESHBAGADE07/orbit-desk-gaming",
   "public": "https://www.youtube.com/@OrbitDeskGaming",
-  "updated": "2026-12-26T09:10:14.377725Z",
+  "updated": "2026-12-26T13:12:24.566756Z",
   "cadence": "Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.",
   "warnings": [
     "Confirmed daily totals: {\"2026-11-23\": 10, \"2026-11-24\": 10, \"2026-11-25\": 3, \"2026-11-26\": 1, \"2026-11-28\": 1, \"2026-11-29\": 2, \"2026-12-04\": 1, \"2026-12-05\": 3, \"2026-12-07\": 3, \"2026-12-08\": 2, \"2026-12-10\": 1, \"2026-12-12\": 1, \"2026-12-13\": 2, \"2026-12-19\": 1, \"2026-12-20\": 1, \"2026-12-21\": 2, \"2026-12-22\": 1, \"2026-12-23\": 1, \"2026-12-25\": 2}",
@@ -445,6 +445,15 @@
       "url": "https://www.youtube.com/watch?v=jERDY2a_ejM",
       "media": null,
       "note": "media_generation_failed"
+    },
+    {
+      "title": "गया आ गया धीरे धीरे कर रे कर रोक रोक दे | Gaming #Shorts",
+      "format": "Short · original voice / yellow subtitles",
+      "when": "2026-12-26T20:00:00+05:30",
+      "status": "YouTube processing",
+      "url": "https://www.youtube.com/watch?v=JfgwDzeqRFs",
+      "media": null,
+      "note": "media_generation_failed"
     }
   ],
   "daily_target": 10,
@@ -470,9 +479,6 @@
     "2026-12-25": 2
   },
   "missing_slots": [
-    "2026-12-26T13:00:00Z",
-    "2026-12-26T14:30:00Z",
-    "2026-12-26T16:00:00Z",
     "2026-12-27T02:30:00Z",
     "2026-12-27T04:00:00Z",
     "2026-12-27T05:30:00Z",
@@ -505,16 +511,10 @@
     "2026-12-29T16:00:00Z"
   ],
   "worker": {
-    "state": "buffer_incomplete",
-    "at": "2026-12-26T09:10:14.372203Z",
-    "mode": "run",
-    "last_cycle": {
-      "attempted": 3,
-      "unfilled_slots": 33,
-      "at": "2026-12-26T09:10:14.369486Z"
-    },
+    "state": "initializing_local_model",
+    "at": "2026-12-26T13:12:24.559918Z",
     "deployment": "windows_scheduled_batches",
-    "reason": "Some target slots still have no confirmed upload; see clip/source errors."
+    "reason": "First-use free model download/check is in progress. No new schedule is confirmed until YouTube accepts a clip."
   },
   "learning": {
     "escape": {
@@ -522,7 +522,7 @@
       "multiplier": 1.0
     },
     "surprise": {
-      "samples": 8,
+      "samples": 9,
       "multiplier": 1.0
     },
     "challenge": {
@@ -535,9 +535,9 @@
     }
   },
   "last_clip_error": {
-    "clip": "60447de7cc0428d2",
+    "clip": "9976a92c10a33ca8",
     "reason": "editorial_quality_rejected",
-    "at": "2026-12-26T09:07:53.459362Z"
+    "at": "2026-12-26T11:19:17.858102Z"
   },
   "source_errors": [],
   "requested_batch": {
