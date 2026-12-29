@@ -11,7 +11,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 29 Dec 2026, 18:21 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 29 Dec 2026, 12:34 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 26 Dec 2026, 18:54 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 29 Dec 2026, 23:13 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 30 Dec 2026, 01:26 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -173,7 +173,7 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/52577671179) — in_progress / pending · 29 Dec 2026, 23:12
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/52577671179) — completed / success · 29 Dec 2026, 23:12
 - [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/52575198497) — completed / success · 29 Dec 2026, 22:59
 
 | Video | Format | Target time (IST) | State | Open |
@@ -192,8 +192,8 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | INGENUITY-THIN-AIR vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-ingenuity-thin-air) |
 | Tara Aur Grah: Kya Chumbakiya Kshetra Vayumandal Ko Khinchta Hai? | Long film | 02 Jan 2027, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=xe1SVsKwey0) |
 | EXOPLANET-ATMOSPHERE-STRIP vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-exoplanet-atmosphere-strip) |
-| Dhool Ke Paar: Infrared Wave Physics Aur NGC 602 Ke Chhipe Taare | Long film | 09 Jan 2027, 18:30 | Source script ready · automatic render pending | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/blob/main/longform/scripts/webb-hidden-stars.txt) |
-| WEBB-HIDDEN-STARS vertical companion | Facebook-ready cut | Not scheduled | Script ready · render pending | — |
+| Dhool Ke Paar: Infrared Wave Physics Aur NGC 602 Ke Chhipe Taare | Long film | 09 Jan 2027, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=Mqwl8RDlVFA) |
+| WEBB-HIDDEN-STARS vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-webb-hidden-stars) |
 | Weekly space Short · 2026-11-03 | Short | 03 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/BCJtwS0ICoc) |
 | Weekly space Short · 2026-11-10 | Short | 10 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/2iQGaw_PIqk) |
 | Weekly space Short · 2026-11-17 | Short | 17 Nov 2026, 18:00 | Published | [Watch](https://www.youtube.com/shorts/eUhbS07ICLA) |
