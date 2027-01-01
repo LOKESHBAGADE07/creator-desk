@@ -8,7 +8,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 | Channel / Page | Platform | Queue updated | Publisher |
 |---|---|---|---|
-| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 01 Jan 2027, 12:26 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
+| [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 01 Jan 2027, 14:40 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 01 Jan 2027, 12:22 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 26 Dec 2026, 18:54 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
 | [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 01 Jan 2027, 12:22 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
@@ -34,8 +34,8 @@ A green workflow means its task finished. Only a publication receipt means a vid
 
 Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30. Automatic production stages a week ahead; publishing retries three times daily.
 
-- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/53044881591) — completed / failure · 01 Jan 2027, 03:28
-- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/52932445317) — completed / failure · 31 Dec 2026, 14:05
+- [Brand Ki File publishing](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/53117439244) — in_progress / pending · 01 Jan 2027, 14:40
+- [Brand Ki File production](https://github.com/LOKESHBAGADE07/brand-ki-file/actions/runs/53115787503) — completed / success · 01 Jan 2027, 14:24
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -60,9 +60,9 @@ Films Friday 19:30 IST; Facebook Reels Friday 20:00; YouTube Shorts Sunday 19:30
 | Costco · automatic documentary slot | YouTube Film | 18 Dec 2026, 19:30 | Overdue · check workflow | — |
 | Costco · automatic documentary slot | Facebook Reel | 18 Dec 2026, 20:00 | Overdue · check workflow | — |
 | Costco · automatic documentary slot | YouTube Short | 20 Dec 2026, 19:30 | Overdue · check workflow | — |
-| IKEA · automatic documentary slot | YouTube Film | 25 Dec 2026, 19:30 | Overdue · check workflow | — |
-| IKEA · automatic documentary slot | Facebook Reel | 25 Dec 2026, 20:00 | Overdue · check workflow | — |
-| IKEA · automatic documentary slot | YouTube Short | 27 Dec 2026, 19:30 | Overdue · check workflow | — |
+| Flatpack Packaging Ka Asli Business Model: Logistical Efficiency Aur Customer Labor | YouTube Film | 25 Dec 2026, 19:30 | Overdue · check workflow | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-008) |
+| Flatpack Packaging Ka Asli Business Model: Logistical Efficiency Aur Customer Labor | Facebook Reel | 25 Dec 2026, 20:00 | Overdue · check workflow | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-008) |
+| Flatpack Packaging Ka Asli Business Model: Logistical Efficiency Aur Customer Labor | YouTube Short | 27 Dec 2026, 19:30 | Overdue · check workflow | [Open files](https://github.com/LOKESHBAGADE07/brand-ki-file/releases/tag/episode-008) |
 | Costco · automatic documentary slot | YouTube Film | 01 Jan 2027, 19:30 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | Facebook Reel | 01 Jan 2027, 20:00 | Automatic research + render pending | — |
 | Costco · automatic documentary slot | YouTube Short | 03 Jan 2027, 19:30 | Automatic research + render pending | — |
