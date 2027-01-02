@@ -11,7 +11,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 02 Jan 2027, 23:54 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 02 Jan 2027, 19:12 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 26 Dec 2026, 18:54 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 02 Jan 2027, 22:02 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 03 Jan 2027, 00:23 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -176,8 +176,8 @@ Target: 10 Shorts daily, 08:00–21:30 IST, every 90 minutes.
 
 Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.
 
+- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/53342298704) — completed / success · 03 Jan 2027, 00:23
 - [Orbit Desk topic research](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/53325147935) — completed / failure · 02 Jan 2027, 22:01
-- [Orbit Desk long films](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions/runs/53282889594) — completed / success · 02 Jan 2027, 15:41
 
 | Video | Format | Target time (IST) | State | Open |
 |---|---|---|---|---|
@@ -193,7 +193,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | EXOPLANET-DIP vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-exoplanet-dip) |
 | Mars par halka helicopter udana itna mushkil kyun tha? | Long film | 12 Dec 2026, 23:29 | Published | [Watch](https://www.youtube.com/watch?v=fnK8f6OWhNw) |
 | INGENUITY-THIN-AIR vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-ingenuity-thin-air) |
-| Tara Aur Grah: Kya Chumbakiya Kshetra Vayumandal Ko Khinchta Hai? | Long film | 02 Jan 2027, 18:30 | Awaiting publication confirmation | [Watch](https://www.youtube.com/watch?v=xe1SVsKwey0) |
+| Tara Aur Grah: Kya Chumbakiya Kshetra Vayumandal Ko Khinchta Hai? | Long film | 03 Jan 2027, 00:23 | Published | [Watch](https://www.youtube.com/watch?v=xe1SVsKwey0) |
 | EXOPLANET-ATMOSPHERE-STRIP vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-exoplanet-atmosphere-strip) |
 | Dhool Ke Paar: Infrared Wave Physics Aur NGC 602 Ke Chhipe Taare | Long film | 09 Jan 2027, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=Mqwl8RDlVFA) |
 | WEBB-HIDDEN-STARS vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-webb-hidden-stars) |
@@ -218,7 +218,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
