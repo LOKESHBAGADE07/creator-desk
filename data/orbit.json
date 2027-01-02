@@ -4,7 +4,7 @@
   "platform": "YouTube",
   "public": "https://www.youtube.com/@OrbitDeskHindi",
   "repo": "LOKESHBAGADE07/orbit-desk-studio",
-  "updated": "2027-01-02T15:41:33.543431+05:30",
+  "updated": "2027-01-02T19:12:04.357684+05:30",
   "cadence": "Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thursday 07:15 IST, plus a daily 15:10 catch-up, maintains five future dossiers. Daily production stages films within 21 days of their target date.",
   "warnings": [
     "Only rows marked YouTube scheduled have a confirmed platform publication time.",
@@ -148,7 +148,7 @@
       "title": "Tara Aur Grah: Kya Chumbakiya Kshetra Vayumandal Ko Khinchta Hai?",
       "format": "Long film",
       "when": "2027-01-02T18:30:00+05:30",
-      "status": "YouTube scheduled",
+      "status": "Awaiting publication confirmation",
       "url": "https://www.youtube.com/watch?v=xe1SVsKwey0",
       "media": "https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-exoplanet-atmosphere-strip",
       "note": "Exact native YouTube time; uploaded and processed"

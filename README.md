@@ -11,7 +11,7 @@ A green workflow means its task finished. Only a publication receipt means a vid
 | [Brand Ki File](https://www.youtube.com/@BrandKiFileHindi) | YouTube + Facebook | 02 Jan 2027, 17:08 | [Runs](https://github.com/LOKESHBAGADE07/brand-ki-file/actions) |
 | [Ghar Ka Cut](https://www.facebook.com/profile.php?id=61596157083305) | Facebook | 02 Jan 2027, 11:40 | [Runs](https://github.com/LOKESHBAGADE07/ghar-ka-cut/actions) |
 | [Orbit Desk Gaming](https://www.youtube.com/@OrbitDeskGaming) | YouTube | 26 Dec 2026, 18:54 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-gaming/actions) |
-| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 02 Jan 2027, 15:41 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
+| [Orbit Desk](https://www.youtube.com/@OrbitDeskHindi) | YouTube | 02 Jan 2027, 19:12 | [Runs](https://github.com/LOKESHBAGADE07/orbit-desk-studio/actions) |
 
 ## Coming up
 
@@ -194,7 +194,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 | EXOPLANET-DIP vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-exoplanet-dip) |
 | Mars par halka helicopter udana itna mushkil kyun tha? | Long film | 12 Dec 2026, 23:29 | Published | [Watch](https://www.youtube.com/watch?v=fnK8f6OWhNw) |
 | INGENUITY-THIN-AIR vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-ingenuity-thin-air) |
-| Tara Aur Grah: Kya Chumbakiya Kshetra Vayumandal Ko Khinchta Hai? | Long film | 02 Jan 2027, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=xe1SVsKwey0) |
+| Tara Aur Grah: Kya Chumbakiya Kshetra Vayumandal Ko Khinchta Hai? | Long film | 02 Jan 2027, 18:30 | Awaiting publication confirmation | [Watch](https://www.youtube.com/watch?v=xe1SVsKwey0) |
 | EXOPLANET-ATMOSPHERE-STRIP vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-exoplanet-atmosphere-strip) |
 | Dhool Ke Paar: Infrared Wave Physics Aur NGC 602 Ke Chhipe Taare | Long film | 09 Jan 2027, 18:30 | YouTube scheduled | [Watch](https://www.youtube.com/watch?v=Mqwl8RDlVFA) |
 | WEBB-HIDDEN-STARS vertical companion | Facebook-ready cut | Not scheduled | Rendered · destination not connected | [Open files](https://github.com/LOKESHBAGADE07/orbit-desk-studio/releases/tag/film-webb-hidden-stars) |
@@ -219,7 +219,7 @@ Shorts Tuesday 18:00 IST. Long films Saturday 18:30 IST. Research Monday and Thu
 
 ## Controls and performance
 
-Brand Ki File: automatic production and publication after machine checks. Orbit Desk and Ghar Ka Cut keep their existing independent policies. Publishing credentials are isolated by destination repository.
+Brand Ki File and Orbit Desk: automatic production and publication of ready dossiers after machine checks. Ghar Ka Cut keeps its existing independent policy. Publishing credentials are isolated by destination repository.
 
 [YouTube Studio](https://studio.youtube.com/) · [Meta Business Suite](https://business.facebook.com/latest/home). Select the channel/Page to view actual reach, retention and monetization status. This queue does not claim live analytics or guaranteed views.
 
